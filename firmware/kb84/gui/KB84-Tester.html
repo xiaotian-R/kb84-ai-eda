@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>KB84 · 按键测试台</title>
+<style>
+:root{--bg:#15181c;--face:#202429;--line:#353a40;--ink:#f3f4f2;--muted:#a1abb7;--gold:#ffd065;--pass:#7cdeae;--down:#73c9ff;--bad:#ff967e;--mono:Consolas,'SFMono-Regular',monospace;font:15px/1.5 'Segoe UI','Microsoft YaHei UI','Microsoft YaHei',sans-serif;color:var(--ink);background:var(--bg)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 33%,#252a30aa,transparent 67%)}
+.shell{width:min(1180px,93vw);margin:auto}
+button,summary{font:inherit;color:inherit;cursor:pointer;user-select:none}
+button{background:none;border:0;padding:0;white-space:nowrap;touch-action:manipulation}
+button:focus-visible,summary:focus-visible{outline:3px solid #82cfff;outline-offset:4px}
+button:disabled{opacity:.4;cursor:default}
+button:not(:disabled):active:not(.cap){transform:translateY(1px)}
+svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+[hidden]{display:none!important}
+header{border-bottom:1px solid #ffffff14;background:#16191de6}
+.nav,.row,.btn,.brand,.connection,.modes,.legend,.dot,.mark,.meta,.tool,.controls{display:flex;align-items:center}
+.nav{height:78px;gap:22px}
+.brand{gap:11px}
+.mark{width:39px;height:39px;border-radius:11px;background:var(--gold);justify-content:center;color:#232420;box-shadow:inset 0 -3px #0002}
+.mark svg{width:28px;height:28px;stroke-width:1.65}
+.brand strong{letter-spacing:-1.2px;font:900 25px/1 Arial,sans-serif}
+h1{font-size:17px;font-weight:550;line-height:1.25;margin:0 0 0 6px;padding-left:17px;border-left:1px solid #484b50;letter-spacing:.05em}
+.spacer{flex:1}
+.btn,.tool{gap:7px;justify-content:center;border-radius:9px;font-weight:550;font-size:14px;line-height:1.4}
+.btn{padding:11px 17px;border:1px solid #ffffff24;background:#ffffff06}
+.btn:hover:not(:disabled){background:#ffffff12;border-color:#ffffff42}
+.btn.primary{color:#25221b;background:var(--gold);border-color:transparent;font-weight:700}
+.btn.primary:hover:not(:disabled){background:#ffda82}
+.tool{color:#bac2ca;padding:8px 4px}
+.tool:hover:not(:disabled){color:white}
+.connection{font-size:13px;gap:9px;color:#bdc4ce}
+.connection:before{content:"";width:7px;height:7px;border-radius:50%;background:#89929e;box-shadow:0 0 0 4px #8798ad13}
+.connection.online{color:var(--pass)}
+.connection.online:before{background:var(--pass);box-shadow:0 0 0 4px #7cdeae16}
+main{padding:clamp(23px,4.1vh,44px) 0 24px}
+.row{gap:14px}
+.metric{display:flex;align-items:baseline;gap:8px;white-space:nowrap}
+.metric b{font:650 42px/1 'Segoe UI',sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-1.7px}
+.metric em{font-style:normal;font-size:22px;font-weight:500;color:#868e98}
+.metric span{font-size:14px;color:#c2c8cf;margin-left:2px}
+#meter{flex:1;display:flex;gap:3px;height:22px;margin:3px 4px 0 9px;max-width:490px}
+#meter i{flex:1;background:#40454d;border-radius:2px}
+#meter i.pass{background:var(--pass)}
+#meter i.check{background:var(--bad)}
+#meter i.now{background:var(--gold)}
+#meter i.held{background:var(--down)}
+#percent{font:600 16px var(--mono);color:#b4bdc6}
+.modes{padding:4px;border-radius:11px;background:#101316;gap:2px;border:1px solid #ffffff14}
+.modes button{color:var(--muted);font-size:14px;line-height:1.2;font-weight:550;padding:10px 17px;border-radius:8px}
+.modes button[aria-pressed=true]{background:#393f46;color:#fff;box-shadow:0 1px 4px #0003}
+.modes button:hover{color:white}
+.boardScroll{margin:23px -6px 0;padding:4px 6px 19px;overflow:auto;scrollbar-color:#444b55 transparent}
+.board{--u:min(calc((93vw - 42px) / 16),71px);--gap:clamp(2.5px,.27vw,3.6px);position:relative;isolation:isolate;padding:19px 18px 20px;border-radius:21px;border:1px solid #697077;box-shadow:0 1px 0 1px #111416,0 5px 0 #292e33,0 6px 0 #0c0f11,0 12px 15px #0006,inset 0 1px #ffffff36;background:linear-gradient(165deg,#51575d,#3f454b 55%,#363c42);min-width:748px}
+.board:before{position:absolute;content:"";inset:16px 15px 17px;border:2px solid #23262b;background:#191b1f;border-radius:11px;box-shadow:0 -1px #282c2f,0 1px #ffffff33;z-index:-1}
+.bolt{position:absolute;width:6px;height:6px;border-radius:50%;background:linear-gradient(135deg,#232628 38%,#52595d 38% 60%,#232628 60%);box-shadow:0 1px #ffffff2e,0 -1px #0007}
+.bolt:nth-child(1){left:10px;top:9px}.bolt:nth-child(2){right:10px;top:9px}.bolt:nth-child(3){bottom:10px;left:10px}.bolt:nth-child(4){bottom:10px;right:10px}
+.keyrow{display:grid;grid-template-columns:repeat(64,minmax(0,1fr));height:clamp(44px,calc(var(--u)*.91),65px)}
+.cap{grid-column:span var(--size);margin:var(--gap);position:relative;border-radius:8px;box-shadow:0 2px 1px #000a,0 3px 4px #0006,inset 0 0 0 1px #0002;background:linear-gradient(105deg,var(--edge1),var(--edge2));--edge1:#c3c4bf;--edge2:#9fa3a1;--a:#f6f6ef;--b:#e3e5e0;color:#262d31;--depth:5px;transition:transform .06s,box-shadow .1s}
+.cap.grey{--a:#d4d9de;--b:#bac1c8;--edge1:#969fa8;--edge2:#828a94}
+.cap.dark{--a:#737d87;--b:#5b646e;--edge1:#4a535d;--edge2:#353d46;color:#f5f6f8}
+.face{position:absolute;inset:1px 2px var(--depth);border-radius:7px;background:linear-gradient(167deg,var(--a),var(--b));box-shadow:inset 0 1px 1px #ffffff8a,inset 0 -1px #00000010,0 1px 1px #0002;display:flex;align-items:center;justify-content:center;gap:5px;font-family:Arial,'Microsoft YaHei',sans-serif;font-size:clamp(14px,1.3vw,18px);font-weight:650;line-height:1}
+.cap.small .face{font-size:clamp(10px,1.02vw,14px)}
+.cap .face svg{width:1.15em;height:1.15em;stroke-width:2.2}
+.face .secondary{opacity:.65;font-size:.76em}
+.cap.selected{--a:#ffda7f;--b:#ffbe4f;--edge1:#dea03e;--edge2:#af752d;color:#352608;box-shadow:0 0 0 2px #ffce6380,0 2px 8px #0009}
+.cap.pass{--a:#a0eecb;--b:#73d6ae;--edge1:#53b694;--edge2:#30876d;color:#113f32}
+.cap.check{--a:#ffb3a4;--b:#fa8972;--edge1:#d96e5c;--edge2:#ad4739;color:#561c13}
+.cap.held{--a:#99dcff;--b:#5bbaff;--edge1:#3d94c3;--edge2:#2977a9;color:#09364c;transform:translateY(3px);--depth:2px;box-shadow:0 0 12px #61c2ff5c}
+.cap.selected.pass,.cap.selected.check{box-shadow:0 0 0 2px #ffce63}
+.cap.check:after,.cap.pass:after{position:absolute;top:3px;right:6px;font-size:10px;content:"✓";font-weight:800}
+.cap.check:after{content:"!"}
+.cap:hover{filter:brightness(1.08);outline:2px solid #ffffff9c;outline-offset:1px}
+.cap:focus-visible{z-index:2}
+.cap .code{font:600 clamp(10px,1.1vw,14px) var(--mono)}
+#board.codes .face{padding-bottom:8px}
+#board.codes .face:after{position:absolute;bottom:3px;content:attr(data-ref);opacity:.75;font:10px var(--mono)}
+.legend{gap:21px;color:#aab3bc;font-size:13px;flex-wrap:wrap;margin-top:0}
+.dot{gap:7px}
+.dot:before{content:"";width:10px;height:10px;border-radius:3px;background:var(--c)}
+.legend button{font-size:13px}
+.switcher{display:flex;align-items:center;gap:8px}
+.switcher i{border:1px solid #555d68;width:27px;height:16px;padding:2px;border-radius:9px;background:#30353a}
+.switcher i:after{content:"";display:block;height:10px;width:10px;border-radius:50%;background:#b6c0c9}
+.switcher[aria-pressed=true] i{background:var(--gold);border-color:var(--gold)}
+.switcher[aria-pressed=true] i:after{transform:translateX(11px);background:#272521}
+.panel{margin-top:20px;background:linear-gradient(108deg,#272c32,#21252a);border:1px solid #3d434b;box-shadow:0 2px 3px #0001;border-radius:16px;padding:22px 24px;gap:20px}
+.focusTile{position:relative;display:grid;place-items:center;min-width:68px;padding:0 12px;height:62px;background:#171b20;color:var(--gold);font:600 22px Arial,sans-serif;box-shadow:inset 0 1px 4px #0004,0 1px #ffffff1a;border:1px solid #12161b;border-radius:10px}
+.focusTile svg{width:34px;height:34px}
+.panelCopy{flex:1;min-width:0}
+.panel h2{font-size:19px;letter-spacing:.01em;margin:0 0 5px;font-weight:600;line-height:1.5}
+.panel p{margin:0;color:#acb5c0;font-size:14px;overflow-wrap:anywhere}
+#meta{margin-top:6px;gap:14px;color:#b3bdc7;font:13px var(--mono);flex-wrap:wrap}
+#meta span{color:#768190}
+.controls{gap:10px}
+.controls .btn{font-size:13px;padding:10px 14px}
+footer{display:flex;align-items:center;gap:18px;margin-top:16px;color:#919ba6;font-size:13px}
+footer .tool{font-size:13px}
+#hint{display:flex;align-items:center;gap:7px}
+#issue{color:var(--bad);margin:10px 0}
+dialog{border-radius:18px;border:1px solid #4a5159;color:var(--ink);width:min(525px,94vw);background:#24292e;box-shadow:0 25px 80px #0009;padding:25px 27px}
+dialog::backdrop{background:#080b11b0;backdrop-filter:blur(5px)}
+dialog h2{margin:0;font-size:20px}
+dialog p,dialog li{line-height:1.75;color:#c1c9d1;font-size:14px}
+dialog ol{padding-left:22px}
+dialog li{margin-bottom:10px}
+dialog strong{color:var(--ink)}
+dialog .controls{justify-content:flex-end;margin-top:18px}
+#nolist{max-height:45vh;overflow:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;padding:3px}
+#nolist button{background:#161a1f;border:1px solid #414850;border-radius:6px;color:#e3e7e9;padding:7px 2px;font-size:13px;white-space:normal}
+#nolist button.review{color:var(--bad)}
+#nolist button:hover{border-color:var(--gold)}
+#notice{font-size:14px;color:var(--gold);padding:10px 0 0}
+#remaining i{font:14px var(--mono)}
+#remaining:hover{color:white}
+@media (min-width:940px) and (max-height:825px){
+ .nav{height:64px}main{padding:20px 0 14px}.panel{margin-top:12px;padding:15px 20px}.boardScroll{margin-top:14px;padding-bottom:16px}
+ .keyrow{height:min(5.25vw,7.65vh)}.cap{--depth:4px}.metric b{font-size:36px}footer{margin-top:10px}
+}
+@media(max-width:950px){.shell{width:95vw}.legend{gap:14px}.nav{gap:14px}.row{gap:11px}.panel{gap:16px}.nav .tool span{display:none}.panel{padding:18px}.cap{--depth:4px}.controls .btn{padding:9px 11px}.nav{height:66px}#meter{gap:2px}.metric b{font-size:35px}}
+@media(max-width:780px){
+ .shell{width:94vw}.nav{gap:10px}.brand{gap:7px}.mark{height:31px;width:31px;border-radius:8px}.brand strong{font-size:20px}.nav h1{font-size:14px;margin-left:0;padding-left:8px}.connection{font-size:0;gap:0}.nav .btn{padding:10px;font-size:13px}.nav .btn svg{width:15px;height:15px}.nav .tool{padding:6px}.metric b{font-size:31px}.metric em{font-size:18px}
+ main{padding-top:20px}.progress{flex-wrap:wrap}.modes button{font-size:13px;padding:8px 11px}
+ #meter{max-width:none;flex:1 1 72%;order:4;height:10px;gap:1px;margin-left:0}#percent{order:5;font-size:13px}
+ .legend{gap:9px 16px;font-size:12px;margin-top:4px}.legend .spacer{display:none}.legend .switcher{margin-left:auto}.panel{flex-wrap:wrap;gap:12px;padding:16px}.panel h2{font-size:16px}.panel p{font-size:13px}.focusTile{font-size:17px;min-width:54px;height:51px}.controls{flex-wrap:wrap}.panel .controls{width:100%}.panel .controls .btn{flex:1}
+ .boardScroll{margin-top:13px;padding-bottom:14px}.board{padding:15px 14px 16px;min-width:726px}.board:before{inset:13px 12px 14px}.face{font-size:14px}.bolt{width:4px;height:4px}footer{gap:8px 13px;flex-wrap:wrap}#hint{order:3;width:100%;font-size:12px}#meta{font-size:11px;gap:7px}
+}
+@media(max-width:390px){.nav h1{display:none}.modes button{padding:8px}.btn{padding:9px 10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg aria-hidden="true" style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="logo" viewBox="0 0 28 28"><path d="m4 9 10-5 10 5-10 5zM4 9l-1 9 11 6 11-6-1-9M14 14v10M9 6.5l10 5M8 16l2 1"/></symbol>
+<symbol id="usb" viewBox="0 0 24 24"><path d="M8 7V2h8v5M6 7h12v7a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4zM12 18v4M10 11h4"/></symbol>
+<symbol id="question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4 2.8q-1 .3-1 2.2M12 17h.01"/></symbol>
+<symbol id="downfile" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="resetIcon" viewBox="0 0 24 24"><path d="M3.5 5v6h6M4 10a8.5 8.5 0 1 1 2.1 8"/></symbol>
+<symbol id="boardLogo" viewBox="0 0 32 32"><rect x="1.5" y="6" width="29" height="20" rx="4"/><path d="M7 12h.1m4.4 0h.1m4.4 0h.1m4.4 0h.1m4.4 0h.1M7 16h.1m4.4 0h.1m4.4 0h.1m4.4 0h.1m4.4 0h.1M11 21h10"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="M4 12h13m-5-5 5 5-5 5M21 5v14"/></symbol>
+<symbol id="flag" viewBox="0 0 24 24"><path d="M5 21V4c5-4 9 4 15-1v11c-6 5-10-3-15 1"/></symbol>
+<symbol id="list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.1M4 12h.1M4 18h.1"/></symbol>
+<symbol id="checkmark" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+<symbol id="enter" viewBox="0 0 24 24"><path d="M20 5v10H4m5-5-5 5 5 5"/></symbol>
+<symbol id="shift" viewBox="0 0 24 24"><path d="M3 13 12 4l9 9h-5v7H8v-7z"/></symbol>
+<symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 3h9v8H2zm11 0h9v8h-9zM2 13h9v8H2zm11 0h9v8h-9z"/></symbol>
+<symbol id="space" viewBox="0 0 24 24"><path d="M2 9v6h20V9"/></symbol>
+<symbol id="tab" viewBox="0 0 24 24"><path d="M3 12h14m-6-6 6 6-6 6M21 5v14"/></symbol>
+</defs></svg>
+<header><div class="nav shell">
+<div class="brand"><div class="mark"><svg><use href="#logo"/></svg></div><strong>KB84</strong><h1>按键测试台</h1></div>
+<div class="spacer"></div>
+<button id="help" class="tool" aria-label="测试说明"><svg><use href="#question"/></svg><span>测试说明</span></button>
+<span class="connection" id="state" role="status">未连接</span>
+<button class="btn primary" id="connect"><svg><use href="#usb"/></svg><span>连接键盘</span></button>
+</div></header>
+<main class="shell">
+<div class="row progress">
+<div class="metric" aria-label="按键通过数"><b id="passed">0</b><em>/ 84</em><span>已通过</span></div>
+<div id="meter" role="progressbar" aria-label="按键测试进度" aria-valuemin="0" aria-valuemax="84" aria-valuenow="0"></div>
+<span id="percent">0%</span>
+<div class="spacer"></div>
+<div class="modes" role="group" aria-label="测试模式"><button id="guided" aria-pressed="true">逐键引导</button><button id="free" aria-pressed="false">自由测试</button></div>
+</div>
+<div class="boardScroll" id="scroll">
+<div class="board" id="board" role="group" aria-label="KB84 实体键盘布局，点选可定位复测">
+<i class="bolt"></i><i class="bolt"></i><i class="bolt"></i><i class="bolt"></i>
+</div>
+</div>
+<div class="legend">
+<span class="dot" style="--c:#c6cbd0">待测</span><span class="dot" style="--c:var(--gold)">目标键</span><span class="dot" style="--c:var(--down)">按下</span><span class="dot" style="--c:var(--pass)">通过</span><span class="dot" style="--c:var(--bad)">需复查</span>
+<span class="spacer"></span>
+<button class="switcher" id="codes" aria-pressed="false"><i></i>显示位号</button>
+</div>
+<section class="panel row">
+<div id="tile" class="focusTile" aria-hidden="true"><svg><use href="#boardLogo"/></svg></div>
+<div class="panelCopy" role="status" aria-live="polite" aria-atomic="true">
+<h2 id="title">连接键盘，开始测试</h2>
+<p id="message">选择 KB84 N32 Keyboard。看到“已隔离”后再按键。</p>
+<div id="meta" class="meta" hidden></div>
+</div>
+<div class="controls">
+<button class="btn" id="isolate" hidden><svg><use href="#flag"/></svg>暂时跳过卡键</button>
+<button class="btn" id="mark" hidden><svg><use href="#flag"/></svg>标记复查</button>
+<button class="btn" id="skip" hidden><svg><use href="#next"/></svg>跳过</button>
+<button class="btn" id="remaining"><svg><use href="#list"/></svg>未通过清单<i id="num">84</i></button>
+</div></section>
+<p id="issue" role="alert" hidden></p>
+<div id="notice" role="status" hidden></div>
+<footer>
+<span id="hint">请先松开所有按键，等待固件确认隔离。</span>
+<span class="spacer"></span>
+<button class="tool" id="export"><svg><use href="#downfile"/></svg>导出报告</button>
+<button class="tool" id="reset" disabled><svg><use href="#resetIcon"/></svg>重新测试</button>
+</footer>
+</main>
+<dialog id="guideDialog">
+<h2>如何测试 KB84</h2>
+<ol>
+<li>请使用 RevC 固件并关闭其他配置工具和测试页。松开全部按键，在桌面版 Edge 或 Chrome 中点击<strong>连接键盘</strong>，选择 <strong>KB84 N32 Keyboard</strong>。看到<strong>已隔离</strong>后再按键。测试期间仅这块 KB84 暂停向系统发送按键。</li>
+<li><strong>逐键引导</strong>从 Esc 开始。按住黄色键约 0.2 秒，等它变蓝再松开。变绿表示该位置完成了一次有效按压。多个键同时按下时，请松开重测。</li>
+<li>按错键不会推进。无响应时可以<strong>标记复查</strong>，也可以<strong>跳过</strong>留待最后。点任意键帽可重新指定目标。自由测试支持自选顺序，也请一次只按一键。</li>
+<li>键位持续按下 3 秒时，可用<strong>暂时跳过卡键</strong>标记复查，继续测试其余键。该键一旦松开就会重新参与检测。</li>
+<li>这里读取的是已去抖的物理开关状态，包括 Fn。通过只表示能按下和释放，不能判定键帽字符、映射输出或触点抖动是否正常。</li>
+</ol>
+<p>切到后台或打开说明时暂停计分，页面继续请求隔离。浏览器休眠、断线或长时间无响应会中断隔离，请返回前台确认状态后再按键。</p>
+<p>完成后请松开所有按键，点击<strong>结束测试</strong>恢复输入。若浏览器意外退出，固件会在最后一次请求后约 8 秒自动退出隔离，所有键松开后才恢复输入。</p>
+<p>进度仅保存在本标签页的会话中。更换键盘时请重新测试。所有数据在本机处理，网页不改键、不写入固件。</p>
+<div class="controls"><button class="btn primary" data-close>知道了</button></div>
+</dialog>
+<dialog id="listDialog"><h2>未通过清单</h2><p id="listSummary"></p><div id="nolist"></div><div class="controls"><button class="btn primary" data-close>返回测试</button></div></dialog>
+<dialog id="resetDialog"><h2>清空本轮测试进度？</h2><p>所有键位的通过次数和复查标记都会清零。键盘中的配置保持不变。</p><div class="controls"><button class="btn" data-close>取消</button><button class="btn primary" id="clear">重新测试</button></div></dialog>
+
+<script id="protocol">
+'use strict';
+// RevC: command 8 renews the keyboard-output mute and returns the matrix.
+// Command 9 releases it. Neither command writes configuration or Flash.
+class KB84Reader {
+  constructor(dev) { this.dev=dev; this.seq=0; this.pending=null; this.ending=null; }
+  async exchange(op) {
+    if(op!==8&&op!==9)throw Error('测试命令无效。');
+    const req=new Uint8Array(64);
+    const seq=this.seq=(this.seq+1)&255;
+    req.set([0x84,1,op,seq]);
+    await this.dev.sendFeatureReport(0,req);
+    const view=await this.dev.receiveFeatureReport(0);
+    let r=new Uint8Array(view.buffer,view.byteOffset,view.byteLength);
+    if(r.length===65 && r[0]===0) r=r.slice(1);
+    if(r.length!==64 || !req.subarray(0,6).every((v,i)=>v===r[i]))
+      throw Error('键盘回复不匹配，请关闭其他配置工具后重新连接。');
+    if(op===9){
+      if(r[6]||r[7])throw Error('键盘未确认结束测试。');
+      return;
+    }
+    if(r[7]||!(r[10]&0x80))throw Error('键盘未确认隔离，请升级至 RevC 固件。');
+    if(r[6]!==15||r[8]!==44||r[9]!==3||(r[22]&240))
+      throw Error('键盘状态格式不匹配，请检查 RevC 固件。');
+    return r.slice(12,23);
+  }
+  async read() {
+    if(this.ending||this.pending)throw Error('测试已结束或仍在等待回复。');
+    this.pending=this.exchange(8);
+    try{return await this.pending;}finally{this.pending=null;}
+  }
+  release() {
+    // Finish the current SET/GET pair first, so its reply cannot overwrite
+    // the acknowledgement for release. On pagehide, send immediately if idle.
+    if(!this.ending)this.ending=this.pending
+      ? this.pending.catch(()=>{}).then(()=>this.exchange(9))
+      : this.exchange(9);
+    return this.ending;
+  }
+}
+</script>
+<script id="model">
+'use strict';
+const rows=[
+[["Esc",41,4,0],["F1",58,4,1],["F2",59,4,2],["F3",60,4,3],["F4",61,4,4],["F5",62,4,5],["F6",63,4,6],["F7",64,4,7],["F8",65,4,8],["F9",66,4,9],["F10",67,4,10],["F11",68,4,11],["F12",69,4,12],["PrtSc",70,4,13],["ScrLk",71,4,15],["Del",76,4,16]],
+[["` ~",53,4,17],["1",30,4,18],["2",31,4,19],["3",32,4,20],["4",33,4,21],["5",34,4,22],["6",35,4,23],["7",36,4,24],["8",37,4,25],["9",38,4,26],["0",39,4,27],["- _",45,4,28],["= +",46,4,29],["Backspace",42,8,31],["Home",74,4,32]],
+[["Tab",43,6,34],["Q",20,4,35],["W",26,4,36],["E",8,4,37],["R",21,4,38],["T",23,4,39],["Y",28,4,40],["U",24,4,41],["I",12,4,42],["O",18,4,43],["P",19,4,44],["[ {",47,4,45],["] }",48,4,46],["\\ |",49,6,47],["PgUp",75,4,49]],
+[["Caps",57,7,50],["A",4,4,51],["S",22,4,52],["D",7,4,53],["F",9,4,54],["G",10,4,55],["H",11,4,56],["J",13,4,57],["K",14,4,58],["L",15,4,59],["; :",51,4,60],["' \"",52,4,61],["Enter",40,9,63],["PgDn",78,4,65]],
+[["LShift",225,9,66],["Z",29,4,67],["X",27,4,68],["C",6,4,69],["V",25,4,70],["B",5,4,71],["N",17,4,72],["M",16,4,73],[", <",54,4,74],[". >",55,4,75],["/ ?",56,4,77],["RShift",229,7,78],["Up",82,4,81],["End",77,4,82]],
+[["LCtrl",224,5,83],["Win",227,5,84],["LAlt",226,5,85],["Space",44,25,87],["RAlt",230,4,89],["Fn",2,4,90],["RCtrl",228,4,91],["Left",80,4,93],["Down",81,4,94],["Right",79,4,95]]
+];
+const leds=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,31,30,29,28,27,26,25,24,23,22,21,20,19,18,17,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,60,59,58,57,56,55,54,53,52,51,50,49,48,47,61,62,63,64,65,66,67,68,69,70,71,72,73,74,84,83,82,81,80,79,78,77,76,75];
+const keys=rows.flat().map(([name,hid,width,pos],i)=>({name,hid,width,pos,i,sw:'SW'+(i+1),row:pos>>4,col:pos&15,led:leds[i]}));
+const label=k=>({LShift:'左 Shift',RShift:'右 Shift',LCtrl:'左 Ctrl',RCtrl:'右 Ctrl',LAlt:'左 Alt',RAlt:'右 Alt',Space:'空格',Up:'↑',Down:'↓',Left:'←',Right:'→',Caps:'Caps Lock'}[k.name]||k.name);
+const blank=()=>Array.from({length:84},()=>({count:0,why:'',skipped:false}));
+const passed=r=>r.count>0&&!r.why;
+class TestRun {
+  constructor(){this.data=blank();this.mode='guided';this.target=0;this.recent=-1;this.warn='';this.isolated=new Set();this.interrupt();}
+  interrupt(){this.down=[];this.wait=true;this.trial=-1;this.reason='';this.warn='';this.heldSince=new Map();this.stuck=[];}
+  save(){return {data:this.data,mode:this.mode,target:this.target};}
+  restore(s){
+    if(!s || !['guided','free'].includes(s.mode) || !Number.isInteger(s.target) || s.target< -1 || s.target>83 ||
+       !Array.isArray(s.data) || s.data.length!==84 || !s.data.every(x=>x&&Number.isSafeInteger(x.count)&&x.count>=0&&
+       ['','手动标记','长按未释放'].includes(x.why)&&typeof x.skipped==='boolean'))return;
+    this.data=s.data; this.mode=s.mode; this.target=s.mode==='guided'?s.target:-1;
+    if(this.target<0 && this.mode==='guided') this.target=this.next(-1);
+  }
+  next(start){
+    const order=Array.from({length:84},(_,i)=>(start+1+i)%84);
+    for(const match of [r=>!r.why&&!r.skipped&&!r.count,r=>!r.why&&!r.count,r=>!!r.why]){
+      const n=order.find(i=>!this.isolated.has(i)&&match(this.data[i]));
+      if(n!==undefined)return n;
+    }
+    return -1;
+  }
+  select(target){
+    this.interrupt(); this.mode='guided';this.target=target;this.recent=-1;
+  }
+  free(){this.interrupt();this.mode='free';this.target=-1;this.recent=-1;}
+  skip(flag){
+    const i=this.target;
+    if(i<0||this.down.length)return;
+    if(flag)this.data[i].why='手动标记';
+    else if(!passed(this.data[i]))this.data[i].skipped=true;
+    this.recent=-1; this.warn='';this.target=this.next(i);
+    if(this.target===i)this.warn='只剩这个位置尚未通过。修复后可以在这里重新测试。';
+  }
+  isolate(){
+    if(!this.stuck.length)return;
+    for(const i of this.stuck){
+      this.data[i].why='长按未释放';this.isolated.add(i);
+    }
+    if(this.isolated.has(this.target))this.target=this.next(this.target);
+    this.interrupt();this.recent=-1;
+  }
+  sample(bits,now){
+    const on=[],stuck=[];
+    let released=false;
+    for(let i=0;i<84;i++){
+      if(!(bits[i>>3]&(1<<(i&7)))){
+        this.heldSince.delete(i);
+        if(this.isolated.delete(i))released=true;
+      }else if(!this.isolated.has(i)){
+        on.push(i);
+        if(!this.heldSince.has(i))this.heldSince.set(i,now);
+        if(now-this.heldSince.get(i)>=3000)stuck.push(i);
+      }
+    }
+    if(released&&this.mode==='guided'&&this.target<0)this.target=this.next(-1);
+    const changed=released||stuck.length!==this.stuck.length||on.length!==this.down.length||on.some((v,i)=>v!==this.down[i]);
+    this.stuck=stuck;
+    this.down=on;
+    // A fresh connection or focus change cannot turn a held key into a pass.
+    if(this.wait){
+      if(!on.length){this.wait=false;return 'view';}
+      return changed?'view':'';
+    }
+    if(!on.length){
+      if(!changed)return '';
+      const i=this.trial,why=this.reason;
+      this.trial=-1;this.reason='';
+      if(i<0)return 'view';
+      if(why==='long'||(!why&&now-this.since>=3000)){
+        this.data[i].why='长按未释放';
+        this.warn=label(keys[i])+' 持续按下超过 3 秒，已标记复查。请短按再松开。';
+        if(this.mode==='guided')this.target=i;
+        this.recent=i;
+        return 'save';
+      }
+      if(why)return 'view';
+      const r=this.data[i];r.count++;r.why='';r.skipped=false;this.warn='';this.recent=i;
+      if(this.mode==='guided')this.target=this.next(i);
+      return 'save';
+    }
+    if(this.trial<0){
+      this.trial=on[0];this.since=now;this.warn='';
+      if(this.mode==='guided' && this.target!==-1 && this.target!==this.trial){
+        this.reason='other';this.warn='检测到 '+label(keys[this.trial])+'（'+keys[this.trial].sw+'），请按目标键 '+label(keys[this.target])+'。';
+      }
+    }
+    if(on.length!==1||on[0]!==this.trial){
+      this.reason='multi';this.warn='检测到重叠按键，本次不计。请全部松开后逐个测试。';
+    }
+    if(!this.reason&&now-this.since>=3000){
+      this.reason='long';this.warn='按住已超过 3 秒。请松开并检查轴体是否回弹。';return 'view';
+    }
+    return changed?'view':'';
+  }
+}
+</script>
+
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const run=new TestRun(),caps=[],ticks=[];
+const saveKey='KB84-V1.5-keytest-1';
+const filter={vendorId:0x1209,productId:1,usagePage:0xff60,usage:0x61};
+const ico=(id,deg=0)=>'<svg aria-hidden="true" style="transform:rotate('+deg+'deg)"><use href="#'+id+'"/></svg>';
+let dev=null,online=false,busy=false,epoch=0,visibilityEpoch=0,noticeTimer,showCodes=false,lastTarget=-1;
+let reader=null,closing=false,lastConfirmed=0,wakePoll=null;
+const blocked=()=>document.hidden||!document.hasFocus()||!!document.querySelector('dialog[open]');
+// End the session well before the firmware's 8 second fail-safe. Date.now()
+// also catches a suspended PC where the monotonic clock may have paused.
+const expired=()=>online&&(Date.now()-lastConfirmed>3500||Date.now()<lastConfirmed);
+const storage=()=>{try{sessionStorage.setItem(saveKey,JSON.stringify(run.save()));}catch{}};
+const progress=()=>run.data.some(r=>r.count||r.why||r.skipped);
+function notice(text){
+  clearTimeout(noticeTimer);$('notice').textContent=text;$('notice').hidden=!text;
+  if(text)noticeTimer=setTimeout(()=>{$('notice').hidden=true;},3500);
+}
+function problem(s){$('issue').textContent=s;$('issue').hidden=!s;}
+function meta(i){
+  const k=keys[i];
+  $('meta').hidden=!k;
+  if(k)$('meta').textContent=[k.sw,'ROW'+k.row,'COL'+k.col,'D'+(i+1),'LED'+k.led].join('  ·  ');
+}
+function legend(k,b){
+  const n=k.name, face=document.createElement('span');
+  face.className='face';face.dataset.ref=k.sw;
+  const arrows={Up:0,Right:90,Down:180,Left:270};
+  if(n in arrows)face.innerHTML=ico('arrow',arrows[n]);
+  else if(n==='Win')face.innerHTML=ico('win');
+  else if(n==='Space')face.innerHTML=ico('space');
+  else if(/Shift/.test(n))face.innerHTML=ico('shift')+' Shift';
+  else if(n==='Enter')face.innerHTML='Enter '+ico('enter');
+  else if(n==='Tab')face.innerHTML=ico('tab')+' Tab';
+  else if(n==='Backspace')face.innerHTML=ico('arrow',270)+' Backspace';
+  else{
+    const names=n.split(' ');
+    const sym='!@#$%^&*()';
+    if(k.i>=17&&k.i<=26)names[1]=sym[k.i-17];
+    face.textContent=names[0].replace(/^[LR](Ctrl|Alt)$/,'$1');
+    if(names[1]){
+      const tiny=document.createElement('span');tiny.className='secondary';tiny.textContent=names[1];face.append(tiny);
+    }
+  }
+  if(n.length>=3&&!n.includes(' ')||k.i<16) b.classList.add('small');
+  if([0,5,6,7,8,13,14,15,29,30,31,45,46,59,60,71,73,74,75,76,78,79,80].includes(k.i))b.classList.add('grey');
+  if([58,72,81,82,83].includes(k.i))b.classList.add('dark');
+  if(n==='Space')face.querySelector('svg').style.width='38px';
+  b.append(face);
+}
+function select(i){
+  if(run.isolated.has(i)){notice(keys[i].sw+' 仍被按住，松开后即可复测。');return;}
+  run.select(i); storage(); render();
+}
+for(const row of rows){
+  const el=document.createElement('div');el.className='keyrow';
+  for(const key of row){
+    const i=caps.length,k=keys[i],b=document.createElement('button'),t=document.createElement('i');
+    b.type='button';b.className='cap';b.id=k.sw;b.style.setProperty('--size',k.width);
+    legend(k,b);
+    b.onclick=()=>select(i);
+    el.append(b);caps.push(b);ticks.push(t);$('meter').append(t);
+  }
+  $('board').append(el);
+}
+function describe(tile,title,msg,i=-1,tone='var(--gold)'){
+  $('tile').style.color=tone;
+  if(tile==='@')$('tile').innerHTML=ico('boardLogo');
+  else if(tile==='+')$('tile').innerHTML=ico('checkmark');
+  else $('tile').textContent=tile;
+  $('tile').style.fontSize=tile.length>=7?'15px':'';
+  $('title').textContent=title;
+  $('message').textContent=msg;
+  meta(i);
+}
+function render(){
+  if(expired()){closePort('隔离状态已过期，请停止按键并重新连接。');return;}
+  const count=run.data.filter(passed).length;
+  const target=run.target,guide=run.mode==='guided',held=run.down.length>0;
+  const review=run.data.filter(x=>x.why).length;
+  const testing=online&&!blocked();
+  $('state').textContent=online?'已隔离':closing?'结束中':busy?'确认中':'未连接';
+  $('state').classList.toggle('online',online);
+  $('connect').disabled=busy;$('connect').classList.toggle('primary',!online);
+  $('connect').querySelector('span').textContent=online?'结束测试':closing?'正在结束':busy?'正在连接':'连接键盘';
+  $('passed').textContent=count;$('percent').textContent=Math.floor(count*100/84)+'%';
+  $('meter').setAttribute('aria-valuenow',count);
+  $('num').textContent=84-count;
+  $('guided').setAttribute('aria-pressed',guide);$('free').setAttribute('aria-pressed',!guide);
+  $('reset').disabled=!progress();
+  $('skip').hidden=$('mark').hidden=!testing||target<0;
+  $('isolate').hidden=!testing||!run.stuck.length;
+  if(run.stuck.length)$('skip').hidden=$('mark').hidden=true;
+  $('skip').disabled=$('mark').disabled=held||run.wait;
+  for(const k of keys){
+    const b=caps[k.i],r=run.data[k.i],current=testing&&target===k.i,down=run.down.includes(k.i);
+    const kind=down?'held':r.why?'check':passed(r)?'pass':current?'now':'';
+    for(const c of ['check','held','pass'])b.classList.toggle(c,c===kind);
+    b.classList.toggle('selected',current);
+    ticks[k.i].className=kind;
+    const stat=down?'按下':r.why?'需复查 · '+r.why:passed(r)?'通过 '+r.count+' 次':r.skipped?'已跳过':'待测';
+    b.title=label(k)+'  ·  '+k.sw+'  ·  ROW'+k.row+' / COL'+k.col+'  ·  '+stat;
+    b.setAttribute('aria-label',b.title+(current?'，目标键':''));
+  }
+  if(target!==lastTarget && target>=0){
+    const v=$('scroll'),a=caps[target].getBoundingClientRect(),s=v.getBoundingClientRect();
+    if(a.left<s.left||a.right>s.right)v.scrollLeft+=a.left-s.left-s.width/2+a.width/2;
+  }
+  lastTarget=target;
+  const t=keys[target],d=keys[run.down[0]];
+  $('hint').textContent=online?'已隔离 KB84 的电脑输入。松开全部按键并点击“结束测试”即可恢复。':'仅适用于 KB84 RevC 固件。连接前请先松开所有按键。';
+  if(run.isolated.size)$('hint').textContent='暂时跳过 '+Array.from(run.isolated,i=>keys[i].sw).join('、')+'。松开后请重新测试。';
+  if(!online){
+    describe('@',closing?'正在退出隔离…':busy?'正在确认隔离…':progress()?'进度已保留，连接后继续':'连接键盘，开始测试',
+      closing?'请松开所有按键。':'选择 KB84 N32 Keyboard。看到“已隔离”后再按键。',t&&target!==0?target:-1);
+  }else if(!testing){
+    describe('@','已暂停计分','请返回测试页并确认隔离状态后再按键。');
+  }else if(run.stuck.length){
+    describe('!', '检测到长按，请确认是否卡住',run.stuck.map(i=>keys[i].sw+' '+label(keys[i])).join('、')+' 持续按下超过 3 秒。松开后请复测。',run.stuck[0],'var(--bad)');
+  }else if(run.wait&&held){
+    describe('!', '请先松开所有按键',run.down.map(i=>label(keys[i])).join('、')+' 仍处于按下状态。',d.i,'var(--bad)');
+  }else if(held){
+    const problemKey=!!run.reason;
+    describe(label(d),problemKey?'请松开后重试':'已按下 '+label(d)+'，请松开',
+      problemKey?run.warn:'松开后才会记为通过。',d.i,problemKey?'var(--bad)':'var(--down)');
+  }else if(t){
+    const r=run.data[target];
+    describe(label(t),(r.why||r.count?'请复测 ':'请按下 ')+label(t),
+      run.warn||(r.why?'此前标记为复查，正常按下并松开后可清除标记。':(run.recent>=0?'上一个通过 '+label(keys[run.recent])+'。':'')+'按住约 0.2 秒，变蓝后松开。'),target,run.warn||r.why?'var(--bad)':'var(--gold)');
+  }else if(run.isolated.size&&count+run.isolated.size===84){
+    describe('!', '请复查跳过的卡键','修复后请松开卡键，再次按下并释放，确认所有位置通过。',-1,'var(--bad)');
+  }else if(count===84){
+    describe('+','84 个键位全部通过','全部位置均已检测到按下和释放。可导出报告或点选单键复测。',-1,'var(--pass)');
+  }else{
+    const prev=keys[run.recent];
+    describe(prev?label(prev):'@',run.warn?'请重试':prev?label(prev)+' 已通过':'请按任意一个键',
+      run.warn||'自由测试中，每次按一个键，变蓝后松开。',prev?prev.i:-1,run.warn?'var(--bad)':prev?'var(--pass)':'var(--gold)');
+  }
+  if(review)$('num').textContent=(84-count)+' · 复查 '+review;
+}
+function pause(){
+  visibilityEpoch++;run.interrupt();render();wakePoll?.();
+}
+function show(id){
+  $(id).showModal();pause();
+}
+for(const dialog of document.querySelectorAll('dialog')){
+  dialog.onclose=()=>{pause();if(online)$('board').focus({preventScroll:true});};
+  dialog.querySelector('[data-close]').onclick=()=>dialog.close();
+}
+$('help').onclick=()=>show('guideDialog');
+$('remaining').onclick=()=>{
+  const left=keys.filter(k=>!passed(run.data[k.i]));
+  const flagged=left.filter(k=>run.data[k.i].why).length;
+  $('listSummary').textContent=left.length?'待测 '+(left.length-flagged)+' 个，需复查 '+flagged+' 个。选择位置进入逐键引导。':'全部 84 个位置均已通过。';
+  $('nolist').replaceChildren();
+  left.sort((a,b)=>Number(!!run.data[b.i].why)-Number(!!run.data[a.i].why));
+  for(const k of left){
+    const b=document.createElement('button'),r=run.data[k.i];
+    b.textContent=k.sw+' · '+label(k)+(r.skipped&&!r.why?'（跳过）':'');
+    if(r.why){b.className='review';b.title=r.why;}
+    b.onclick=()=>{$('listDialog').close();select(k.i);};
+    $('nolist').append(b);
+  }
+  show('listDialog');
+};
+$('reset').onclick=()=>show('resetDialog');
+$('clear').onclick=()=>{
+  const mode=run.mode;Object.assign(run,new TestRun());
+  if(mode==='free')run.free();
+  $('resetDialog').close();storage();render();notice('已开始新一轮测试。');
+};
+$('mark').onclick=()=>{run.skip(true);storage();render();};
+$('isolate').onclick=()=>{run.isolate();storage();render();};
+$('skip').onclick=()=>{run.skip(false);storage();render();};
+$('codes').onclick=()=>{showCodes=!showCodes;$('codes').setAttribute('aria-pressed',showCodes);$('board').classList.toggle('codes',showCodes);};
+$('guided').onclick=()=>{if(run.mode!=='guided')select(run.next(-1));};
+$('free').onclick=()=>{if(run.mode!=='free'){run.free();storage();render();}};
+function csvLine(row){
+  return row.map(v=>{let s=String(v);if(/^[=+@\-\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';}).join(',');
+}
+$('export').onclick=()=>{
+  const when=new Date().toLocaleString('zh-CN',{hour12:false});
+  const table=[['导出时间','物理位号','默认键帽','行网络','列网络','二极管','灯珠','当前结果','完整按放次数','备注']];
+  for(const k of keys){
+    const r=run.data[k.i],held=run.down.includes(k.i);
+    table.push([when,k.sw,label(k),'ROW'+k.row,'COL'+k.col,'D'+(k.i+1),'LED'+k.led,
+      held?'未释放':r.why?'需复查':passed(r)?'通过':r.skipped?'已跳过':'待测',r.count,r.why]);
+  }
+  const blob=new Blob(['\ufeff'+table.map(csvLine).join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);a.download='KB84_按键测试_'+when.replace(/\D/g,'')+'.csv';document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),8000);
+};
+function limit(p,ms=2000){
+  let t;
+  return Promise.race([p,new Promise((_,reject)=>{t=setTimeout(()=>reject(Error('键盘响应超时，请重新连接。')),ms);})]).finally(()=>clearTimeout(t));
+}
+async function closePort(message=''){
+  if(closing)return;
+  ++epoch;wakePoll?.();
+  const old=dev,oldReader=reader,wasOnline=online;
+  dev=reader=null;online=false;busy=closing=!!old;
+  // Start the release immediately, including when leaving the page.
+  const release=oldReader&&old?.opened?oldReader.release():null;
+  run.isolated.clear();run.interrupt();
+  if(run.mode==='guided'&&run.target<0)run.target=run.next(-1);
+  problem(message);render();
+  if(release)try{
+    await limit(release,1500);
+    if(wasOnline&&!message)notice('已结束测试。全部按键松开后恢复正常输入。');
+  }catch{
+    problem(message+' 未收到退出确认。请松开全部按键，等待约 8 秒后再使用。');
+  }
+  if(old?.opened)try{await limit(old.close());}catch{}
+  busy=closing=false;render();
+}
+async function renew(session,token){
+  const start=Date.now();
+  if(expired())throw Error('隔离确认已过期，请重新连接。');
+  const bits=await limit(session.read());
+  if(token!==epoch)return null;
+  if(expired()||Date.now()-start>2000||Date.now()<start)
+    throw Error('隔离确认超时，请重新连接。');
+  lastConfirmed=start;
+  return bits;
+}
+async function poll(session,token){
+  let last=0;
+  while(online&&token===epoch){
+    const v=visibilityEpoch;
+    try{
+      const bits=await renew(session,token);
+      if(token!==epoch)return;
+      // Even in a modal or background tab the mute needs a heartbeat.
+      // Discard those samples. Never score a press across a focus change.
+      if(v===visibilityEpoch&&!blocked()){
+        const now=performance.now();
+        if(last && now-last>300){run.interrupt();render();}
+        last=now;
+        const change=run.sample(bits,now);
+        if(change==='save')storage();
+        if(change)render();
+      }
+    }catch(e){
+      if(token===epoch)await closePort('隔离中断，请停止按键。'+e.message);
+      return;
+    }
+    await new Promise(resolve=>{
+      const resume=()=>{clearTimeout(timer);wakePoll=null;resolve();};
+      const timer=setTimeout(resume,blocked()?500:9);
+      wakePoll=resume;
+    });
+  }
+}
+$('connect').onclick=async()=>{
+  if(busy)return;
+  if(online){await closePort();return;}
+  if(!navigator.hid||!window.isSecureContext){
+    problem('当前环境不支持 WebHID。请将 HTML 保存到本机，用桌面版 Chrome 或 Edge 直接打开。');return;
+  }
+  busy=true;notice('');problem('');render();
+  const token=++epoch;
+  try{
+    const [d]=await navigator.hid.requestDevice({filters:[filter]});
+    if(token!==epoch)return;
+    if(!d){busy=false;render();notice('未选择设备。请使用数据线连接 KB84 后重试。');return;}
+    if(d.vendorId!==filter.vendorId||d.productId!==filter.productId||d.productName!=='KB84 N32 Keyboard'||
+       !d.collections.some(c=>c.usagePage===filter.usagePage&&c.usage===filter.usage))
+      throw Error('设备与 KB84 不匹配，已停止读取。');
+    dev=d;
+    if(!d.opened)await limit(d.open().then(async()=>{
+      if(token!==epoch&&d!==dev&&d.opened)await d.close();
+    }),4000);
+    if(token!==epoch)return;
+    reader=new KB84Reader(d);
+    await renew(reader,token);
+    if(token!==epoch)return;
+    online=true;busy=false;run.interrupt();render();
+    poll(reader,token);
+  }catch(e){
+    if(token===epoch)await closePort('未开启隔离，请勿测试。'+e.message);
+  }
+};
+if(navigator.hid)navigator.hid.addEventListener('disconnect',e=>{if(e.device===dev)closePort('键盘已拔出。重新连接并确认已隔离后再继续测试。');});
+document.addEventListener('visibilitychange',pause);
+window.addEventListener('blur',()=>{if(online)pause();});
+window.addEventListener('focus',()=>{if(online)pause();});
+document.addEventListener('freeze',()=>{storage();closePort('页面休眠已结束测试，请重新连接。');});
+window.addEventListener('pagehide',()=>{storage();closePort();});
+setInterval(()=>{if(expired())closePort('隔离状态已过期，请停止按键并重新连接。');},500);
+try{run.restore(JSON.parse(sessionStorage.getItem(saveKey)));}catch{}
+$('board').tabIndex=-1;
+render();
+if(!window.isSecureContext||!navigator.hid)problem('请在桌面版 Chrome 或 Edge 中打开此文件以使用 WebHID。');
+</script>
+</body>
+</html>
+

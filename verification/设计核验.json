@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "nativePcbDrc": 0,
+  "nativeSchematicDrc": 0,
+  "ratlines": 0,
+  "electricalPins": 1054,
+  "nets": 222,
+  "components": 393,
+  "officialFootprintInstances": 393,
+  "originalLibraryFootprints": 17,
+  "smtSocketCount": 84,
+  "smtSocketCode": "C41430893",
+  "originalSocketSymbolVerified": true,
+  "externalMcu": "U1",
+  "projectFiles": {
+    "BOM.csv": "42c802debb671fb56ed7346e7b2ff226ac19a35701e8ff0761e8cb08cc858680",
+    "matrix_layout.json": "531f11310aa830b150cc9c07acdf9b88750db9a92773d4150baa48b8e78c9034",
+    "N32H473_KB84_PCB_V1_5.eprj3": "b0c9d74dd2b0267ccaed428c4f318003d67a40b5676a349ab78bd921b379df45",
+    "netlist.json": "4d9c9088d6b08cdf66823de5f3776f4d3693e4b9eb69f8bb673b4abfae882b60",
+    "pcb/PCB1.epcb2": "8805912fc023358a7435ecc25ac76e2e53324968b2dc8419fc07405f2180e842",
+    "sch/Keyboard/Keyboard.ecfg": "bdc676af9d8ac65896fc67068c9d09671d102e7c864ed4c4051905d8234298c7",
+    "sch/Keyboard/Keyboard.evar": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sch/Keyboard/P01_USB_INTERFACE.esch2": "4afc0e5dba43ef24f6eedf54cce0e4a6b1e134864cb108516046f408e2b7c282",
+    "sch/Keyboard/P02_POWER.esch2": "14bcec8855f7e67f0b0cb5ea1c202b65b249217f3c47774be92c986a70fda6ad",
+    "sch/Keyboard/P03_MCU.esch2": "fcf5f9bdf6f89ece9cd8b8187d56ebc3418ee1c8c159b85322cb79d454b60f07",
+    "sch/Keyboard/P04_KEY_MATRIX.esch2": "cda16b0afda213ee037f16fcf4608134118a412e49c07ee9235a0523e9611e8f",
+    "sch/Keyboard/P05_RGB_CONTROL.esch2": "f043497753a045671f1d344f9344ced9ac68392c5c0cdefc2d3f9b09405b46b6",
+    "sch/Keyboard/P06_RGB_A.esch2": "4299aaa6f69cbf3d5216d46367d6920fb76e01da836db3c5159ec9967183ae3c",
+    "sch/Keyboard/P07_RGB_B.esch2": "f3e8cf860991fc69604b96630515a08db7595dbe58ac42bce3ddb667c992acf8"
+  },
+  "manufacturingFilesSha256": {
+    "KB84_V1_5_BOM.csv": "be179c0a0214fa0cec699d93746ca0291a8c0e21c63da3b8127eab2802ebf17d",
+    "KB84_V1_5_CPL.csv": "2b4a7026ae4c33445c2bb026618b34387415bc7a789f8ff81a079251f410c906",
+    "KB84_PCB_V1_5_Gerber.zip": "c4a7fbd2a34df36749698c903e2c66f06d2313fde4175eaf5c46de90b6495c2e"
+  },
+  "camVerification": "PASS",
+  "socketGeometry": {
+    "socketCount": 84,
+    "boardKeyAxisAndGuideNpth": 252,
+    "officialSeatFillNpth": 168,
+    "maxKeyPitchDeltaMm": 0.0,
+    "verifiedBottomGerberPads": 168
+  },
+  "assemblyCounts": {
+    "smt": 391,
+    "bottomSockets": 84,
+    "throughHoleHeaders": 2,
+    "customerSuppliedMcu": 1
+  },
+  "reviewEvidenceSha256": {
+    "saved_angles.json": "bf2e4b42e8bd76b3a0b8cb0acfe382824bad526d20c23383804e77822c7bfe87",
+    "saved_centers.json": "94874023aeeeb253b51c1b0f73ed7c0acffb9df5dc9d6ebc1b25f7e929a48c2e",
+    "saved_body_crossings.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "saved_other_two_pad.json": "3cc8a3d7863bb5ee4a117643d7eb0a58f884f0f7c93d95f493a763dad153453a",
+    "saved_planes.json": "0bf1a83e7188a3d55268342db6b1de9436e56ee2c951481463efd3fc84497e3e",
+    "new_cam_audit.json": "55e14437adf835d70a49c123e8194a0e96a0847933933c012271cf46f180e68a",
+    "power_polygons_final.json": "27b020009682e47d6e6e424cd2b455b82f5c61335d2cd60214937b08b433b23c",
+    "selected_stock.json": "f34a2b5b9c0a355208f6f764067fa812f0fbc86fd80107656e23ca839eae96da"
+  },
+  "reviewSummarySha256": "30ccc36e074ee33364a2670c82dc15be9172b8b60b722cf2a9aa3c1791565212"
+}

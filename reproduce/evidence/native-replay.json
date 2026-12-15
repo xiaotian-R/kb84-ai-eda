@@ -1,0 +1,117 @@
+{
+  "status": "PASS",
+  "inputManifest": "N32H473_KB84_PCB_V1_5.eprj3",
+  "inputFiles": {
+    "BOM.csv": "42c802debb671fb56ed7346e7b2ff226ac19a35701e8ff0761e8cb08cc858680",
+    "matrix_layout.json": "531f11310aa830b150cc9c07acdf9b88750db9a92773d4150baa48b8e78c9034",
+    "N32H473_KB84_PCB_V1_5.eprj3": "b0c9d74dd2b0267ccaed428c4f318003d67a40b5676a349ab78bd921b379df45",
+    "netlist.json": "4d9c9088d6b08cdf66823de5f3776f4d3693e4b9eb69f8bb673b4abfae882b60",
+    "pcb/PCB1.epcb2": "8805912fc023358a7435ecc25ac76e2e53324968b2dc8419fc07405f2180e842",
+    "sch/Keyboard/Keyboard.ecfg": "bdc676af9d8ac65896fc67068c9d09671d102e7c864ed4c4051905d8234298c7",
+    "sch/Keyboard/Keyboard.evar": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sch/Keyboard/P01_USB_INTERFACE.esch2": "4afc0e5dba43ef24f6eedf54cce0e4a6b1e134864cb108516046f408e2b7c282",
+    "sch/Keyboard/P02_POWER.esch2": "14bcec8855f7e67f0b0cb5ea1c202b65b249217f3c47774be92c986a70fda6ad",
+    "sch/Keyboard/P03_MCU.esch2": "fcf5f9bdf6f89ece9cd8b8187d56ebc3418ee1c8c159b85322cb79d454b60f07",
+    "sch/Keyboard/P04_KEY_MATRIX.esch2": "cda16b0afda213ee037f16fcf4608134118a412e49c07ee9235a0523e9611e8f",
+    "sch/Keyboard/P05_RGB_CONTROL.esch2": "f043497753a045671f1d344f9344ced9ac68392c5c0cdefc2d3f9b09405b46b6",
+    "sch/Keyboard/P06_RGB_A.esch2": "4299aaa6f69cbf3d5216d46367d6920fb76e01da836db3c5159ec9967183ae3c",
+    "sch/Keyboard/P07_RGB_B.esch2": "f3e8cf860991fc69604b96630515a08db7595dbe58ac42bce3ddb667c992acf8"
+  },
+  "repourRequested": true,
+  "repour": {
+    "rebuilt": 2
+  },
+  "electrical": {
+    "components": 393,
+    "nets": 222,
+    "numberedPins": 1054,
+    "unconnectedNumberedPins": 13
+  },
+  "inputUnchanged": true,
+  "exports": {
+    "KB84_PCB_V1_5_Gerber.zip": "8650b1c3b9574dbefc9c3e5ed70f876f654098db200f369a0613f18e3e09d223",
+    "KB84_V1_5_BOM.csv": "be179c0a0214fa0cec699d93746ca0291a8c0e21c63da3b8127eab2802ebf17d",
+    "KB84_V1_5_CPL.csv": "2b4a7026ae4c33445c2bb026618b34387415bc7a789f8ff81a079251f410c906"
+  },
+  "native": {
+    "copperLayers": 4,
+    "schDrc": 0,
+    "pcbDrc": 0,
+    "ratlines": 0,
+    "pcbBoolean": true,
+    "pages": [
+      "P01_USB_INTERFACE",
+      "P02_POWER",
+      "P03_MCU",
+      "P04_KEY_MATRIX",
+      "P05_RGB_CONTROL",
+      "P06_RGB_A",
+      "P07_RGB_B"
+    ]
+  },
+  "originalClientVersion": "4.1.117",
+  "testClientVersion": "4.1.126",
+  "testedAtLocal": "2026-12-07T15:37:53.387257+08:00",
+  "pythonStandardLibraryOnlyForNativeReplay": true,
+  "toolFilesSha256": {
+    "native_replay.py": "3d4c8c84f30131b9cd88d608c75d932c7cbdd38ba8274486f965285ff501da83",
+    "native.js": "a7293f9ddfaaf014cbedae75d2a24380494fad7f43e5a72d5a4b132441edc040",
+    "v15-electrical.json": "acdba3e7cd75d1c509cdb92f9721888a9a3975bd1eeb72614e676283214e153a"
+  },
+  "filesChangedOnlyInRepouredWorkCopy": [
+    "N32H473_KB84_PCB_V1_5.eprj3",
+    "pcb/PCB1.epcb2"
+  ],
+  "baselineExportsSha256": {
+    "KB84_PCB_V1_5_Gerber.zip": "c4a7fbd2a34df36749698c903e2c66f06d2313fde4175eaf5c46de90b6495c2e",
+    "KB84_V1_5_BOM.csv": "be179c0a0214fa0cec699d93746ca0291a8c0e21c63da3b8127eab2802ebf17d",
+    "KB84_V1_5_CPL.csv": "2b4a7026ae4c33445c2bb026618b34387415bc7a789f8ff81a079251f410c906"
+  },
+  "exactExportByteMatches": {
+    "KB84_PCB_V1_5_Gerber.zip": false,
+    "KB84_V1_5_BOM.csv": true,
+    "KB84_V1_5_CPL.csv": true
+  },
+  "coldCopyPcbSha256": "7794cf772afb05ade74b34ea5b447f5b559d948f265a08e570daf51e7c7fa776",
+  "gerberMemberSetsEqual": true,
+  "gerberMemberCount": 18,
+  "drillInstructionsEqualWithoutComments": {
+    "Drill_PTH_Through.DRL": true,
+    "Drill_NPTH_Through.DRL": true,
+    "Drill_PTH_Through_Via.DRL": true
+  },
+  "limitations": "Counts/DRC/netlist/export availability and original evidence are distinct from physical operation, brightness/current/thermal verification and fabrication signoff.",
+  "supplementaryGerberPolygonComparison": [
+    {
+      "layer": "Gerber_TopLayer.GTL",
+      "status": "MEASURED",
+      "originalAreaMm2": 3248.36960845877,
+      "reexportAreaMm2": 3248.36960845877,
+      "symmetricDifferenceAreaMm2": 0.0
+    },
+    {
+      "layer": "Gerber_BottomLayer.GBL",
+      "status": "MEASURED",
+      "originalAreaMm2": 3970.858719433569,
+      "reexportAreaMm2": 3970.858719433569,
+      "symmetricDifferenceAreaMm2": 0.0
+    },
+    {
+      "layer": "Gerber_InnerLayer1.G1",
+      "status": "INCONCLUSIVE",
+      "reason": "Non-simple Gerber primitive requires separate CAM interpretation"
+    },
+    {
+      "layer": "Gerber_InnerLayer2.G2",
+      "status": "INCONCLUSIVE",
+      "reason": "Non-simple Gerber primitive requires separate CAM interpretation"
+    },
+    {
+      "layer": "Gerber_BoardOutlineLayer.GKO",
+      "status": "MEASURED",
+      "originalAreaMm2": 90.68495089922362,
+      "reexportAreaMm2": 90.68495089922362,
+      "symmetricDifferenceAreaMm2": 0.0
+    }
+  ]
+}

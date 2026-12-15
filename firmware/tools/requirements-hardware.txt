@@ -1,0 +1,2 @@
+pylink-square==1.7.0
+hidapi==0.15.0

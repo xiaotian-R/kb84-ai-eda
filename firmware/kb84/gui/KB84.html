@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>KB84 · 键盘工作台</title>
+<style>
+:root{font-family:"Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;color:#183638;background:#f1f4f3;font-size:14px;--ink:#153637;--sub:#576d70;--line:#dae2e0;--green:#006d60;--mint:#d9f7ed;--focus:#1278d8;--mono:Consolas,monospace}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}body{min-height:100vh}button,input,select,summary{font:inherit;color:inherit}button,select,summary,input[type=color],input[type=range]{cursor:pointer}button,select,input:not([type=color],[type=checkbox],[type=range]),summary{border:1px solid var(--line);border-radius:8px;padding:9px 13px;background:white;min-width:0}button,summary{display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:550;white-space:nowrap;transition:background .12s,border-color .12s}button:enabled:hover,summary:hover{background:#eaf3f0;border-color:#accbc3}button:disabled{opacity:.48;cursor:not-allowed}button.primary{background:var(--green);border-color:var(--green);color:white}button.primary:enabled:hover{background:#005347;border-color:#005347}button.soft,button[aria-pressed=true]{color:#006655;border-color:#a9dfd0;background:var(--mint)}button.plain{background:none;border-color:transparent;color:var(--green)}button.small{font-size:13px;padding:7px 10px}button.bad{color:#a53826}button:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--focus);outline-offset:2px}input[type=checkbox],input[type=range]{accent-color:var(--green)}a{color:var(--green)}svg{height:18px;width:18px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linejoin:round;stroke-linecap:round;flex:none}h1{font-size:19px;letter-spacing:-.35px}h2{font-size:16px}p{line-height:1.65}.sub{font-size:13px;color:var(--sub)}.mono{font:13px var(--mono);letter-spacing:.04em}.row,.spread,.group{display:flex;gap:10px;align-items:center}.group{flex-wrap:wrap;gap:8px}.spread{justify-content:space-between}.column{display:grid;gap:14px;align-content:start}.wrap{width:min(1170px,94%);margin:auto}.hidden,[hidden]{display:none!important}.mast{background:white;border-bottom:1px solid var(--line)}.mast>.wrap{min-height:72px;padding:12px 0}.brand{display:grid;gap:2px}.logo{border-radius:11px;background:#123c3a;display:grid;place-content:center;color:#81efc8;width:40px;height:40px}.logo svg{width:28px;height:28px}.device{font-size:13px;color:var(--sub)}.device:before,.legend:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#a5b2b5;margin-right:7px}.device.on:before{background:#10a675;box-shadow:0 0 0 3px #d3f6e9}.device.on{color:var(--green)}
+main.wrap{margin:20px auto 0}.bar{min-height:42px;margin-bottom:14px;gap:12px}.tabs{display:flex;gap:5px}.tabs button{padding:10px 16px;border:0;background:transparent;color:#506568}.tabs button[aria-pressed=true]{background:#153a39;color:white;box-shadow:0 2px 4px #173d3917}.tabs button[aria-pressed=true]:hover{background:#1a4645}.segment{display:inline-flex;padding:3px;background:#e1e8e6;border-radius:9px}.segment button{background:transparent;border:0;padding:7px 15px;font-size:13px;color:var(--sub)}.segment button[aria-pressed=true]{background:white;color:var(--ink);box-shadow:0 1px 3px #0f30252b}
+.keyboard{padding:clamp(10px,1.3vw,18px);background:linear-gradient(132deg,#304343,#192b2d 75%);border-radius:19px;box-shadow:inset 0 2px 1px #fff2,inset 0 -5px #122123,0 8px 18px #1328271c;min-width:670px}.keyboardGrid{display:grid;grid-template-columns:repeat(64,minmax(0,1fr));grid-auto-rows:clamp(45px,min(5.28vw,6.7vh),67px)}.scroller{overflow-x:auto;padding-bottom:10px}.cap{position:relative;padding:0;margin:clamp(2px,.23vw,3.5px);border:1px solid #0d2324;border-bottom-width:2px;border-radius:8px;font:600 clamp(11px,1vw,14px) "Segoe UI",sans-serif;background:#dce4e3;color:#263d40;box-shadow:inset 0 -4px 0 #acbbbd,inset 0 1px 1px #fff,0 2px 2px #0003;overflow:hidden;padding-bottom:4px}.cap.special{background:#b9cdca;box-shadow:inset 0 -4px #889f9e,inset 0 1px 1px #fff9,0 2px 2px #0003}.cap:enabled:hover{background:#e8faf6;border-color:#092020}.cap.changed:before{content:"";position:absolute;top:4px;right:5px;background:#018973;width:5px;height:5px;border-radius:50%}.cap.inherit{background:#586c6c;color:#edf6f5;box-shadow:inset 0 -4px #415558,inset 0 1px #ffffff21}.cap.inherit:hover{background:#495e5e}.cap[aria-pressed=true]{border:1px solid #1a302d;background:#6ff1c3;color:#073e34;box-shadow:inset 0 -4px #37b893,inset 0 1px 1px #c6ffef,0 0 0 2px #b9fbe7}.cap[aria-pressed=true]:hover{background:#8af1d0}.cap.compact{font-size:clamp(9px,.87vw,12px)}.cap.focus{outline:1px solid white}.keyboardGrid.lights .cap{color:#f5fbfb;background:#31454a;box-shadow:inset 0 -4px #14262a,inset 0 1px 1px #ffffff1f}.keyboardGrid.lights .cap:after{content:"";position:absolute;inset:auto 15% 13% 15%;height:3px;border-radius:2px;background:var(--led);box-shadow:0 0 11px 2px var(--led)}.keyboardGrid.lights .cap[aria-pressed=true]{border-color:white;outline:2px solid white;outline-offset:-2px}.keyboardGrid.test .cap.seen{background:#a6e2cb;box-shadow:inset 0 -4px #7cb59f}.keyboardGrid.test .cap.down{background:#ffbb67;box-shadow:inset 0 -1px #d6863d;transform:translateY(2px)}.under{padding:0 3px 13px;min-height:34px;gap:14px}.legend:before{border-radius:2px;background:var(--bg,#0ba88b)}
+.panel{background:white;border:1px solid var(--line);box-shadow:0 3px 10px #13282705;border-radius:16px;display:grid;grid-template-columns:minmax(254px,27%) 1fr;overflow:hidden;min-width:0}.panel>.part{padding:20px 23px;min-width:0;align-content:start}.panel>.part+.part{border-left:1px solid var(--line)}.panel .part:first-child{background:#fbfcfb}.where{background:#eaf0ef;border-radius:5px;padding:4px 8px;font-size:12px;color:#536967}.assignment{font-size:23px;line-height:1.3;color:var(--green);font-weight:650;padding:2px 0}.range{display:grid;grid-template-columns:52px minmax(80px,1fr) 44px;gap:10px;align-items:center}.range output{font:14px var(--mono);text-align:right}.range input{width:100%;margin:0}.search{font-size:13px;width:185px}.filters{gap:4px}.filters button{font-weight:500;padding:6px 9px;border:1px solid transparent;background:transparent;color:var(--sub);font-size:13px}.filters button[aria-pressed=true]{background:#e0f4ed;color:var(--green);font-weight:650}.choices{display:flex;flex-wrap:wrap;gap:6px;max-height:190px;overflow-y:auto;padding:3px}.choices button{min-width:38px;font-size:13px;padding:7px 10px}.slot{min-width:39px;min-height:34px}.slot.filled:after{content:"";width:5px;height:5px;border-radius:50%;background:var(--green)}.steps{display:flex;align-items:stretch;gap:6px;flex-wrap:wrap}.steps button{display:grid;justify-items:start;padding:9px 12px;gap:5px}.steps button span{font-size:11px;color:var(--sub);font-weight:400}.editstep{display:flex;flex-wrap:wrap;align-items:center;gap:9px}.editstep input{width:92px}.mods label{position:relative;cursor:pointer;border-radius:5px;color:var(--sub);font-size:13px;display:flex;align-items:center}.mods label:has(input:checked){color:var(--green);font-weight:600}.mods input{margin:0 5px 0 0}.swatch{height:32px;width:32px;padding:0;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #cae0d9}.swatch:hover{outline:2px solid #709892}.swatch.chosen{outline:2px solid var(--green);outline-offset:1px}.color{width:44px;height:38px;padding:0;border:0;background:none}.hex{width:103px;font:14px var(--mono)}.detail{min-height:20px;color:var(--sub);font-size:13px}.warn{color:#9c5514}.done{color:var(--green)}
+.footer{position:sticky;bottom:0;z-index:4;background:#f1f4f3f5;border-top:1px solid var(--line);padding:13px 0;margin-top:18px}.status{max-width:480px;font-size:13px}.status[data-kind=error]{color:#a3301e}.status[data-kind=ok]{color:#006650}.status:not([data-kind]){color:var(--sub)}.dirty{color:#99530f;font-size:12px;white-space:nowrap}#tools{position:relative}#tools summary{list-style:none}#tools[open] summary{background:#ecf2f1}#tools>div{position:absolute;right:0;top:calc(100% + 7px);border:1px solid var(--line);border-radius:12px;background:white;box-shadow:0 8px 30px #102e3026;z-index:6;min-width:160px;padding:6px;display:grid;gap:3px}#tools button{border:0;justify-content:start;font-size:13px}body.busy main, body.busy #tools{pointer-events:none;opacity:.72}button[aria-busy=true]{cursor:progress}
+@media(max-width:950px){.panel>.part{padding:16px}.keyboardGrid{grid-auto-rows:clamp(40px,5.4vw,54px)}.tabs button{padding:9px 11px}.status{max-width:355px}.cap{font-size:11px}.cap.compact{font-size:9px}.cap.special.compact{font-size:9px}.footer .spread{flex-wrap:wrap}}
+@media(max-width:760px){.wrap{width:96%}.bar,.mast>.wrap,.under,.part>.spread,.footer .spread{flex-wrap:wrap}.tabs{width:100%;justify-content:space-between;gap:0}.tabs button{padding:9px 10px;font-size:13px;gap:5px}.tabs button svg{height:15px;width:15px}.panel{grid-template-columns:1fr}.panel>.part+.part{border-left:0;border-top:1px solid var(--line)}.footer{position:static}.footer .group{width:100%;gap:5px}.footer button{flex:1;padding:10px 5px;font-size:13px}.mast .sub{display:none}main.wrap{margin-top:12px}.status{max-width:none}.device{font-size:12px}.cap,.cap.compact{font-size:10px}.under{gap:5px}.column{gap:11px}.scroller{padding-bottom:12px}.brand h1{font-size:17px}}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap spread">
+  <div class="row">
+    <span class="logo"><svg viewBox="0 0 24 24"><rect x="1.8" y="5" width="20.4" height="14" rx="3"/><path d="M6 9h.5M9.8 9h.5M13.7 9h.5M17.5 9h.5M6 12h.5M9.8 12h.5M13.7 12h.5M17.5 12h.5M8.5 15h7"/></svg></span>
+    <div class="brand"><h1>KB84 键盘工作台</h1><span class="sub mono">75% &nbsp;·&nbsp; N32H473CEU7</span></div>
+  </div>
+  <div class="row"><span id="device" class="device">离线编辑</span>
+    <button class="primary" id="connect">连接键盘</button>
+    <details id="tools"><summary>配置文件 <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary><div>
+      <button id="export">导出 JSON</button><button id="import">导入 JSON</button>
+      <button id="reset" class="bad">载入默认配置</button>
+    </div></details><input hidden id="json" type="file" accept=".json,application/json">
+  </div>
+</div></header>
+<main class="wrap">
+  <div class="bar spread">
+    <nav class="tabs" aria-label="工作区" id="tabs">
+      <button data-page="keys"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 17.5h7m-3.5-3.5v7"/></svg>键位映射</button>
+      <button data-page="macro"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M4 4l7 7m3-2 6 3-6 3zM4 16v4h5m-5 0 7-7"/></svg>组合宏</button>
+      <button data-page="light"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>RGB 灯效</button>
+      <button data-page="test"><svg viewBox="0 0 24 24"><path d="M3 13h4l3-9 4 16 3-7h4"/></svg>按键检测</button>
+    </nav>
+    <div class="row" id="layers"><span class="sub">编辑层</span><div class="segment"><button id="base">基础层</button><button id="fn">Fn 层</button></div></div>
+    <span class="sub" id="extra" hidden></span>
+  </div>
+  <div class="scroller"><div class="keyboard"><div class="keyboardGrid" id="board" role="group" aria-label="84 键物理布局"></div></div></div>
+  <div class="spread sub under"><span id="hint"></span><div class="group" id="legend"></div></div>
+  <div id="panel" class="panel"></div>
+</main>
+<footer class="footer"><div class="wrap spread">
+  <div class="row"><span id="dirty" class="dirty" hidden></span><p id="status" class="status" role="status" aria-live="polite"></p></div>
+  <div class="group">
+    <button id="read" title="重新读取键盘当前运行的配置">读取键盘</button>
+    <button id="apply" title="临时应用，断电后回到上次保存的配置">临时应用</button>
+    <button class="primary" id="save" title="应用并写入键盘 Flash，断电后保留"><svg viewBox="0 0 24 24"><path d="M5 3h12l4 4v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M8 3v6h8V3M7 21v-7h10v7"/></svg>保存到键盘</button>
+  </div>
+</div></footer>
+<script>
+'use strict';
+// KB84 V1.5: [legend, USB usage or Fn, width in 0.25u, 16*matrix_row + matrix_col].
+const rows=[
+[["Esc",41,4,0],["F1",58,4,1],["F2",59,4,2],["F3",60,4,3],["F4",61,4,4],["F5",62,4,5],["F6",63,4,6],["F7",64,4,7],["F8",65,4,8],["F9",66,4,9],["F10",67,4,10],["F11",68,4,11],["F12",69,4,12],["PrtSc",70,4,13],["ScrLk",71,4,15],["Del",76,4,16]],
+[["` ~",53,4,17],["1",30,4,18],["2",31,4,19],["3",32,4,20],["4",33,4,21],["5",34,4,22],["6",35,4,23],["7",36,4,24],["8",37,4,25],["9",38,4,26],["0",39,4,27],["- _",45,4,28],["= +",46,4,29],["Backspace",42,8,31],["Home",74,4,32]],
+[["Tab",43,6,34],["Q",20,4,35],["W",26,4,36],["E",8,4,37],["R",21,4,38],["T",23,4,39],["Y",28,4,40],["U",24,4,41],["I",12,4,42],["O",18,4,43],["P",19,4,44],["[ {",47,4,45],["] }",48,4,46],["\\ |",49,6,47],["PgUp",75,4,49]],
+[["Caps",57,7,50],["A",4,4,51],["S",22,4,52],["D",7,4,53],["F",9,4,54],["G",10,4,55],["H",11,4,56],["J",13,4,57],["K",14,4,58],["L",15,4,59],["; :",51,4,60],["' \"",52,4,61],["Enter",40,9,63],["PgDn",78,4,65]],
+[["LShift",225,9,66],["Z",29,4,67],["X",27,4,68],["C",6,4,69],["V",25,4,70],["B",5,4,71],["N",17,4,72],["M",16,4,73],[", <",54,4,74],[". >",55,4,75],["/ ?",56,4,77],["RShift",229,7,78],["Up",82,4,81],["End",77,4,82]],
+[["LCtrl",224,5,83],["Win",227,5,84],["LAlt",226,5,85],["Space",44,25,87],["RAlt",230,4,89],["Fn",2,4,90],["RCtrl",228,4,91],["Left",80,4,93],["Down",81,4,94],["Right",79,4,95]]
+];
+
+// LED designators follow the serpentine chains. Protocol colors stay in SW order.
+const ledRef=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,31,30,29,28,27,26,25,24,23,22,21,20,19,18,17,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,60,59,58,57,56,55,54,53,52,51,50,49,48,47,61,62,63,64,65,66,67,68,69,70,71,72,73,74,84,83,82,81,80,79,78,77,76,75];
+const keys=rows.flat(), SIZE=812, magic=132, version=1;
+const filter={vendorId:0x1209,productId:1,usagePage:0xff60,usage:0x61};
+const names={0:'禁用',1:'透传',2:'Fn',208:'灯开关',209:'切灯效',210:'亮度+',211:'亮度−',212:'速度+',213:'速度−'};
+function label(start,list){list.forEach((x,i)=>names[start+i]=x)}
+const range=(start,count)=>Array.from({length:count},(_,i)=>start+i);
+label(4,Array.from('ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890'));
+label(40,['Enter','Esc','Backspace','Tab','Space','-','=','[',']','\\','ISO #',';',"'",'',',','.','/','Caps']);
+names[53]=String.fromCharCode(96);
+label(58,range(1,12).map(i=>'F'+i));
+label(70,['PrtSc','ScrLk','Pause','Insert','Home','PgUp','Del','End','PgDn','→','←','↓','↑','Num','KP /','KP *','KP −','KP +','KP Ent']);
+label(89,Array.from('1234567890.',x=>'KP '+x));
+label(100,['ISO \\','Menu','Power','KP =']);
+label(104,range(13,12).map(i=>'F'+i));
+label(192,range(1,8).map(i=>'M'+i));
+label(224,['LCtrl','LShift','LAlt','Win','RCtrl','RShift','RAlt','RWin']);
+const mods=range(224,8).map(x=>names[x]);
+const cat={
+  '常用':[...range(4,26),...range(30,10),...range(40,10),...range(51,7),...range(224,8)],
+  '功能与导航':[...range(58,25),...range(104,12),101,102],
+  '数字小键盘':[...range(83,17),103,50,100],
+  '宏与灯效':[...range(192,8),...range(208,6)],
+  '特殊':[2,1,0]
+};
+const modes=['关闭','单色常亮','彩虹波浪','呼吸','按键触发','独立键色'];
+const fnMap={Esc:208,Space:209,Up:210,Down:211,Right:212,Left:213};
+function defaults(){
+  const a=new Uint8Array(SIZE);
+  keys.forEach(([s,k],i)=>{a[i]=k;a[i+84]=fnMap[s]??1;a.set([25,180,255],558+i*3)});
+  a.set([2,35,5,25,180,255],552);
+  return a;
+}
+function check(ok,msg){if(!ok)throw Error(msg)}
+function valid(a){
+  check(a instanceof Uint8Array && a.length===SIZE,'配置长度错误');
+  a.subarray(0,168).forEach((k,i)=>check(Object.hasOwn(names,k)&&!(k===1&&i<84),'请检查 SW'+(i%84+1)+' 的键码'));
+  for(let m=0;m<8;m++){
+    let ended=false;
+    for(let i=168+48*m;i<216+48*m;i+=3){
+      check(a[i+1]===0||(a[i+1]>=4&&a[i+1]<=115),'宏 M'+(m+1)+' 含有无效键码');
+      if(!a[i]&&!a[i+1])ended=true;
+      if(ended)check(!a[i]&&!a[i+1]&&!a[i+2],'宏 M'+(m+1)+' 含有无效空步骤');
+    }
+  }
+  check(a[552]<=5&&a[553]<=100&&a[554]>=1&&a[554]<=10,'灯效参数超出范围');
+  check(!a[810]&&!a[811],'保留字段应为 0，请检查固件版本');
+  return a;
+}
+function same(a,b){return !!a&&!!b&&a.length===b.length&&a.every((x,i)=>x===b[i])}
+function profile(a){
+  valid(a);
+  const list=(start,n)=>Array.from(a.slice(start,start+n));
+  return {model:'KB84',version,base:list(0,84),fn:list(84,84),macros:range(0,8).map(m=>range(0,16).map(i=>list(168+48*m+3*i,3)).filter(x=>x[0]||x[1])),light:{mode:a[552],brightness:a[553],speed:a[554],rgb:list(555,3),perKey:range(0,84).map(i=>list(558+i*3,3))}};
+}
+function parseProfile(obj){
+  const array=(x,n)=>{check(Array.isArray(x)&&x.length===n,'配置数组长度错误');return x};
+  check(obj?.model==='KB84'&&obj?.version===version,'请选择 KB84 v1 配置文件');
+  const a=new Uint8Array(SIZE),l=obj.light;
+  function put(p,x,n){
+    check(array(x,n).every(y=>Number.isInteger(y)&&y>=0&&y<=255),'配置值必须为 0–255 的整数');
+    a.set(x,p);
+  }
+  put(0,obj.base,84);put(84,obj.fn,84);
+  array(obj.macros,8).forEach((mac,m)=>{
+    check(Array.isArray(mac)&&mac.length<=16,'每个宏最多包含 16 步');
+    mac.forEach((step,i)=>put(168+48*m+3*i,step,3));
+  });
+  check(l,'配置文件缺少灯效');
+  put(552,[l.mode,l.brightness,l.speed],3);put(555,l.rgb,3);
+  array(l.perKey,84).forEach((rgb,i)=>put(558+i*3,rgb,3));
+  return valid(a);
+}
+const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+function within(operation){
+  let timer;
+  return Promise.race([operation,new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('USB 通信超时，请断开再重新连接')),3000)})]).finally(()=>clearTimeout(timer));
+}
+class KB84 {
+  constructor(dev){this.dev=dev;this.seq=0;this.ready=false}
+  async cmd(cmd,pos=0,n=0,data=null){
+    const b=new Uint8Array(64),q=this.seq=(this.seq+1)&255;
+    b.set([magic,version,cmd,q,pos&255,pos>>8,n,0]);
+    if(data)b.set(data,8);
+    await within(this.dev.sendFeatureReport(0,b));
+    if(cmd===5)await delay(130);
+    const r=await within(this.dev.receiveFeatureReport(0));
+    let a=new Uint8Array(r.buffer,r.byteOffset,r.byteLength);
+    if(a.length===65&&!a[0])a=a.slice(1);
+    check(a.length===64&&a[0]===magic&&a[1]===version&&a[2]===cmd&&a[3]===q,'配置协议或应答序号不符，请重新连接');
+    check(!a[7],'键盘拒绝操作（命令 '+cmd+'，状态 '+a[7]+'）');
+    if(cmd===8)check(a[6]===15 && a[8]===44 && a[9]===3 && (a[10]&128) && !(a[22]&240),'固件没有确认隔离，请使用 RevC。');
+    if(cmd===2)check(a[6]===n&&a[4]===(pos&255)&&a[5]===(pos>>8),'读取配置块不完整');
+    return a.slice(8);
+  }
+  async info(isolate=false){
+    const b=await this.cmd(isolate?8:1);
+    check((b[0]|b[1]<<8)===SIZE,'配置格式与此固件不匹配，未写入');
+    this.ready=true;
+    return {saved:!!(b[2]&1),locks:b[3],bits:b.slice(4,15)};
+  }
+  async read(){
+    await this.info();
+    const a=new Uint8Array(SIZE);
+    for(let i=0;i<SIZE;i+=56){
+      const n=Math.min(56,SIZE-i);
+      a.set((await this.cmd(2,i,n)).slice(0,n),i);
+    }
+    return valid(a);
+  }
+  async write(a,persist){
+    valid(a);check(this.ready,'请先读取键盘');
+    await this.info();
+    await this.cmd(7);
+    for(let i=0;i<SIZE;i+=56){
+      const chunk=a.slice(i,i+56);
+      await this.cmd(3,i,chunk.length,chunk);
+    }
+    await this.cmd(4);
+    check(same(a,await this.read()),'临时配置回读不一致，未保存，请重新读取');
+    if(persist){
+      await this.cmd(5);
+      check((await this.info()).saved,'键盘未确认 Flash 已保存，请重新读取');
+      check(same(a,await this.read()),'保存后运行配置与预期不一致，请重新读取');
+    }
+  }
+}
+if(typeof document!=='undefined')start();
+function start(){
+  const $=id=>document.getElementById(id);
+  const node=(tag,cls='',txt='')=>{const el=document.createElement(tag);el.className=cls;el.textContent=txt;return el};
+  const btn=(text,fn,cls='')=>{const el=node('button',cls,text);el.onclick=fn;return el};
+  const press=(b,yes)=>b.setAttribute('aria-pressed',String(!!yes));
+  const msg=(t,kind='')=>{$('status').textContent=t;if(kind)$('status').dataset.kind=kind;else delete $('status').dataset.kind};
+  const caution=t=>confirm(t);
+  const askReplace=()=>!dirty()||caution('此操作将替换编辑中的配置，是否继续？可先导出 JSON 备份。');
+  const activeIndex=()=>layer*84+sel;
+  const defaultMap=defaults();
+  const dirty=()=>!same(draft,baseline);
+  let draft=defaults(),baseline=draft.slice(),applied=false,port=null,busy=false;
+  let page='keys',layer=0,sel=0,category='常用',query='',slot=0,step=0;
+  let watching=false,seen=new Set(),held=new Set(),lastPressed='—',locks=0;
+  let stopped=false,mutedAt=0;
+  const caps=keys.map(([s,,w],i)=>{
+    const b=btn(s,()=>selectKey(i),'cap');
+    b.style.gridColumn='span '+w;
+    $('board').append(b);return b;
+  });
+  function buttons(){
+    $('connect').textContent=port?'断开连接':'连接键盘';
+    $('device').textContent=mutedAt?'KB84 已隔离':port?'KB84 已连接':'离线编辑';
+    $('device').classList.toggle('on',!!port);
+    $('connect').disabled=busy;
+    $('dirty').hidden=!dirty()&&!applied;
+    $('dirty').textContent=dirty()?'● 待应用':applied?'● 临时配置':'';
+    for(const id of ['apply','save','read'])$(id).disabled=!port||busy||page==='test';
+    $('json').disabled=busy;
+  }
+  function redraw(){
+    buttons();
+    $('board').className='keyboardGrid'+(page==='light'?' lights':page==='test'?' test':'');
+    const map=page==='keys'||page==='macro';
+    $('layers').hidden=!map;$('extra').hidden=map;
+    $('extra').textContent=page==='light'?'双灯链 · 42 + 42 颗 RGB':'物理矩阵 · 6 × 16';
+    Array.from($('tabs').children).forEach(b=>press(b,b.dataset.page===page));
+    press($('base'),!layer);press($('fn'),layer);
+    caps.forEach((b,i)=>{
+      const [legend,k,width,m]=keys[i],j=i+84*layer,code=draft[j],remap=map&&code!==defaultMap[j],inherited=map&&code===1;
+      const title=map?names[inherited?draft[i]:code]:names[k];
+      b.textContent=title;
+      b.title='SW'+(i+1)+' · '+legend+' · R'+(m>>4)+' C'+(m&15)+(map?' · '+(inherited?'透传到 ':'')+title:'');
+      b.setAttribute('aria-label',b.title);
+      b.className=['cap',width>4||i<16||i>73||[45,59,72,73].includes(i)?'special':'',remap?'changed':'',inherited?'inherit':'',title.length>4&&width<=5?'compact':'',held.has(i)?'down':'',seen.has(i)?'seen':''].join(' ');
+      press(b,i===sel&&page!=='test');
+    });
+    $('hint').textContent=page==='keys'?(layer?'按住 Fn 使用本层。深色键继承基础层。':'先选键位，再在下方选择要替换的功能。'):page==='macro'?'编辑宏后，将它绑定到上方选中的键位。':page==='light'?'切换到独立键色后，点击上方按键可逐键调色。':mutedAt?'已隔离。松开所有键并离开检测页即可恢复输入。':'请先连接 RevC 键盘，等待“已隔离”后再按键。';
+    $('legend').replaceChildren();
+    if(map){
+      for(const [text,color] of [['当前选中','#64deb8'],['已改键','#018973']]){
+        const el=node('span','legend',text);el.style.setProperty('--bg',color);$('legend').append(el);
+      }
+      if(!draft.slice(0,84).includes(2))$('legend').append(node('span','warn','基础层未设置 Fn'));
+      else if(layer&&draft[sel]===2)$('legend').append(node('span','warn','此键用于按住 Fn，组合键请选其他位置'));
+    }else if(page==='light')$('legend').append(node('span','','预览为示意色，实板亮度受功耗限制'));
+  }
+  function selectKey(i){
+    sel=i;
+    if(page==='macro'){
+      const x=draft[activeIndex()];
+      if(x>=192&&x<200){slot=x-192;step=0}
+    }
+    render();
+    if(page==='light'&&draft[552]===4)pulse(i);
+  }
+  function render(){
+    redraw();
+    const left=node('section','part column'),right=node('section','part column');
+    $('panel').replaceChildren(left,right);
+    if(page==='keys')mapping(left,right);
+    if(page==='macro')macros(left,right);
+    if(page==='light')lighting(left,right);
+    if(page==='test')testing(left,right);
+  }
+  function info(left){
+    const [s,,,m]=keys[sel];
+    const top=node('div','spread');
+    top.append(node('h2','','物理键 · '+s),node('span','where mono','SW'+(sel+1)));
+    left.append(top,node('div','sub mono','ROW'+(m>>4)+' / COL'+(m&15)+'   ·   LED'+ledRef[sel]));
+  }
+  function mapping(left,right){
+    info(left);
+    const j=activeIndex(),code=draft[j];
+    left.append(node('div','assignment',code===1?'透传 → '+names[draft[sel]]:names[code]));
+    const line=node('div','group');
+    const reset=btn('还原此键',()=>{draft[j]=defaultMap[j];render()},'small');
+    reset.disabled=code===defaultMap[j];
+    line.append(reset);
+    if(code>=192&&code<=199)line.append(btn('编辑宏',()=>{slot=code-192;step=0;page='macro';render()},'small soft'));
+    left.append(line);
+    const header=node('div','spread'),groups=node('div','group filters'),choice=node('div','choices'),input=node('input','search');
+    input.type='search';input.placeholder='搜索键名，如 F12';input.value=query;input.setAttribute('aria-label','搜索键名');
+    function fill(){
+      choice.replaceChildren();
+      const q=query.trim().toLowerCase();
+      const list=q?Object.values(cat).flat().filter(k=>(names[k]+' '+(keys.find(r=>r[1]===k)?.[0]??'')).toLowerCase().includes(q)):cat[category];
+      Array.from(groups.children).forEach(b=>press(b,!q&&b.textContent===category));
+      list.forEach(k=>{
+        if(!layer&&k===1)return;
+        const a=btn(names[k],()=>{draft[j]=k;render()});
+        press(a,k===code);
+        if(k>=192&&k<=199)a.title='宏 '+(k-191);
+        choice.append(a);
+      });
+      if(!choice.childElementCount)choice.append(node('span','sub','没有匹配项，请换个关键词。'));
+    }
+    Object.keys(cat).forEach(name=>groups.append(btn(name,()=>{category=name;input.value=query='';fill()})));
+    input.oninput=()=>{query=input.value;fill()};
+    header.append(groups,input);right.append(header,choice);fill();
+  }
+
+  function macros(left,right){
+    const p=168+48*slot,trips=profile(draft).macros[slot];
+    const update=()=>{
+      draft.fill(0,p,p+48);
+      trips.forEach((t,i)=>draft.set(t,p+3*i));
+      step=Math.max(0,Math.min(step,trips.length-1));
+      render();
+    };
+    const slots=node('div','group');
+    for(let i=0;i<8;i++){
+      const a=btn('M'+(i+1),()=>{slot=i;step=0;render()},'slot small'+(draft[168+48*i]||draft[169+48*i]?' filled':''));
+      press(a,i===slot);slots.append(a);
+    }
+    const lyr=layer?'Fn + ':'';
+    info(left);
+    const j=activeIndex(),bind=btn('将 M'+(slot+1)+' 绑定到 '+lyr+keys[sel][0],()=>{draft[j]=192+slot;render()},'soft');
+    bind.disabled=draft[j]===192+slot||!trips.length;
+    const used=Array.from(draft.slice(0,168),(v,i)=>v===192+slot?(i>83?'Fn + ':'')+keys[i%84][0]:'').filter(Boolean);
+    left.append(slots,bind,node('p','sub',used.length?'已绑定到 '+used.join('、'):'此宏未绑定到任何按键。'));
+    const head=node('div','spread'),toolbar=node('div','group');
+    const add=btn('＋ 添加一步',()=>{step=trips.length;trips.push([0,4,5]);update()},'small');
+    const clear=btn('清空',()=>{if(caution('清空此宏的全部步骤？已绑定的按键将不再触发动作。')){trips.length=0;update()}},'small bad');
+    clear.disabled=!trips.length;add.disabled=trips.length>=16;
+    toolbar.append(add,clear);head.append(node('h2','','M'+(slot+1)+'  ·  '+trips.length+' / 16 步'),toolbar);right.append(head);
+    if(!trips.length){
+      right.append(node('p','sub','添加一步，选择主键和要同时按下的修饰键。松开后等待指定时间再执行下一步。'),node('p','sub','例如将主键设成 C，同时勾选 LCtrl，即可发送复制快捷键。'));
+      return;
+    }
+    step=Math.min(step,trips.length-1);
+    const track=node('div','steps');
+    trips.forEach(([mask,key,wait],i)=>{
+      const parts=mods.filter((s,n)=>mask&(1<<n));
+      if(key)parts.push(names[key]);
+      const b=btn(parts.join(' + '),()=>{step=i;render()});
+      b.append(node('span','','#'+(i+1)+' · '+((wait||1)*10)+' ms'));press(b,i===step);track.append(b);
+    });
+    const edit=node('div','editstep'),boxes=node('div','group mods');
+    const [mask,key,wait]=trips[step],pick=node('select'),num=node('input');
+    pick.setAttribute('aria-label','主键');
+    for(const k of [0,...range(4,112)]){
+      const o=node('option','',k?names[k]:'仅修饰键');o.value=k;o.disabled=!k&&!mask;pick.append(o);
+    }
+    pick.value=key;pick.onchange=()=>{trips[step][1]=+pick.value;update()};
+    num.type='number';num.min='10';num.max='2550';num.step='10';num.value=(wait||1)*10;num.setAttribute('aria-label','松开后等待毫秒数');
+    num.onchange=()=>{const n=+num.value;if(!num.value||n<10||n>2550||n%10){num.value=(wait||1)*10;msg('间隔需为 10 至 2550 毫秒的 10 的倍数','error');return}trips[step][2]=n/10;update()};
+    edit.append(node('strong','','第 '+(step+1)+' 步'),pick,node('span','sub','松开后等待'),num,node('span','sub','ms'));
+    for(const d of [-1,1]){
+      const move=btn(d===1?'后移':'前移',()=>{[trips[step],trips[step+d]]=[trips[step+d],trips[step]];step+=d;update()},'small');
+      move.disabled=!trips[step+d];edit.append(move);
+    }
+    edit.append(btn('删除',()=>{trips.splice(step,1);update()},'small bad'));
+    mods.forEach((s,i)=>{
+      const label=node('label'),b=node('input');b.type='checkbox';b.checked=!!(mask&(1<<i));
+      b.onchange=()=>{const x=mask^(1<<i);if(!x&&!key){b.checked=true;msg('请先选择主键或保留至少一个修饰键','error');return}trips[step][0]=x;update()};
+      label.append(b,document.createTextNode(s));boxes.append(label);
+    });
+    right.append(track,edit,boxes,node('p','sub','仅发送按下与松开组合，不会记录你的实际输入。每步按住 16 毫秒，间隔至少 10 毫秒。'));
+  }
+  const hex=rgb=>'#'+Array.from(rgb,n=>n.toString(16).padStart(2,'0')).join('');
+  const toRgb=h=>h.slice(1).match(/../g).map(x=>parseInt(x,16));
+  let lastPulse=-1,pulseTime=0;
+  function pulse(i){lastPulse=i;pulseTime=performance.now();preview()}
+  function preview(){
+    if(page!=='light'||document.hidden)return;
+    const t=performance.now(),mode=draft[552],brightness=draft[553]/100,phase=Math.floor(t*draft[554]/14);
+    caps.forEach((b,i)=>{
+      const at=mode===5?558+i*3:555;
+      let level=brightness;
+      if(mode===0)level=0;
+      if(mode===3)level*=(Math.min(phase%512,511-phase%512)/255)**2;
+      if(mode===4)level*=i===lastPulse?Math.max(0,1-(t-pulseTime)*draft[554]/1800):0;
+      let rgb=[...draft.slice(at,at+3)];
+      if(mode===2){
+        const m=keys[i][3],hue=(phase+(m&15)*38+(m>>4)*17)%768,n=hue>>8;
+        rgb=[0,0,0];rgb[n]=255-(hue&255);rgb[(n+1)%3]=hue&255;
+      }
+      const c=hex(rgb.map(x=>Math.round(x*Math.sqrt(level))));
+      b.style.setProperty('--led',level?c:'transparent');
+    });
+  }
+  function lighting(left,right){
+    const mode=draft[552],single=mode===5,at=single?558+sel*3:555;
+    left.append(node('h2','','全局灯效'));
+    const select=node('select');
+    select.setAttribute('aria-label','灯效模式');
+    modes.forEach((s,i)=>{const o=node('option','',s);o.value=i;select.append(o)});
+    select.value=mode;
+    select.onchange=()=>{draft[552]=+select.value;render();pulse(sel)};
+    left.append(select);
+    for(const [name,pos,min,max] of [['亮度',553,0,100],['速度',554,1,10]]){
+      const label=node('label','range'),slider=node('input'),value=node('output');
+      slider.type='range';slider.min=min;slider.max=max;slider.value=draft[pos];
+      slider.disabled=mode===0||(pos===554&&![2,3,4].includes(mode));
+      const show=()=>{value.textContent=slider.value+(pos===553?'%':'')};
+      slider.oninput=()=>{draft[pos]=+slider.value;show();buttons();preview()};
+      show();label.append(node('span','sub',name),slider,value);left.append(label);
+    }
+    if(single)info(right);
+    const top=node('div','group');
+    top.append(node('h2','',single?'独立键色':'全局颜色'));
+    if(!single)top.append(btn('编辑独立键色',()=>{draft[552]=5;render()},'small'));
+    right.append(top);
+    if([2,0].includes(mode)){
+      right.append(node('p','sub',mode?'彩虹模式自动变换颜色，切换到单色、呼吸或按键触发即可选择全局颜色。':'灯光已关闭，已编辑的色彩会保留。'));
+    }else{
+      const swatches=node('div','group'),input=node('input','color'),text=node('input','hex');
+      input.type='color';input.setAttribute('aria-label','选择颜色');text.setAttribute('aria-label','十六进制 RGB 颜色');text.maxLength=7;
+      input.value=text.value=hex(draft.slice(at,at+3));
+      const setColor=h=>{
+        if(!/^#[a-f0-9]{6}$/i.test(h)){text.value=input.value;msg('请填写六位十六进制颜色值，例如 #19b4ff','error');return}
+        draft.set(toRgb(h),at);input.value=text.value=h.toLowerCase();
+        Array.from(swatches.children).forEach(b=>b.classList.toggle('chosen',b.title===input.value));
+        pulse(sel);buttons();preview();
+      };
+      input.oninput=()=>setColor(input.value);text.onchange=()=>setColor(text.value.trim());
+      const pick=node('div','group');pick.append(input,text);
+      for(const h of ['#f72d52','#ff761a','#ffcf33','#9ae444','#16ce83','#00e0dd','#19b4ff','#5065ff','#ad54ff','#ff4db0','#ffffff','#000000']){
+        const b=btn('',()=>setColor(h),'swatch');b.title=h;b.setAttribute('aria-label',h);b.style.background=h;
+        b.classList.toggle('chosen',input.value===h);swatches.append(b);
+      }
+      if(single)pick.append(btn('将此色填充全部键',()=>{if(caution('是否替换全部 84 个键的独立颜色？')){for(let i=0;i<84;i++)draft.set(toRgb(input.value),558+i*3);render()}},'small'));
+      if(mode===4)pick.append(btn('预览触发',()=>pulse(sel),'small'));
+      right.append(pick,swatches);
+    }
+    preview();
+  }
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduced)setInterval(()=>{if([2,3,4].includes(draft[552]))preview()},65);
+  function testing(left,right){
+    left.append(node('h2','','已检测 '+seen.size+' / 84'),node('p','sub',mutedAt?'此键盘已暂停向电脑发送按键。':'尚未确认隔离，请勿按键。'));
+    const clear=btn('重新计数',()=>{seen.clear();lastPressed='—';render()},'small');left.append(clear);
+    const pressed=[...held].map(i=>keys[i][0]).join('、')||'—';
+    const unmet=keys.flatMap(([k],i)=>seen.has(i)?[]:[k]);
+    right.append(node('h2','','按下中 · '+pressed),node('p','sub','最近按下 '+lastPressed+'　　锁定灯 '+['Num','Caps','Scroll'].filter((s,i)=>locks&(1<<i)).join(' / ')+(locks&7?'':'无')),
+      node('p','sub',seen.size===84?'84 个物理键都已检测到。':'待测 '+unmet.join('  ')));
+    $('legend').replaceChildren();
+    for(const [s,c] of [['已检测','#70cba8'],['按下中','#ffbb67']]){
+      const el=node('span','legend',s);el.style.setProperty('--bg',c);$('legend').append(el);
+    }
+  }
+  async function poll(){
+    if(!port||watching||page!=='test'||busy||stopped)return;
+    const start=Date.now();
+    if(mutedAt && (start-mutedAt>3500 || start<mutedAt)){
+      mutedAt=0;stopped=true;render();msg('隔离已过期，请停止测试并重新连接。','error');return;
+    }
+    if(document.hidden && start-mutedAt<500)return;
+    watching=true;
+    const dev=port;
+    try{
+      const x=await dev.info(true);
+      if(port!==dev||page!=='test')return;
+      check(Date.now()-start<3000,'隔离确认超时');
+      const first=!mutedAt;mutedAt=start;
+      if(first){render();msg('已隔离 KB84，逐个测试按键即可。','ok')}
+      if(document.hidden)return;
+      const fresh=new Set();
+      for(let i=0;i<84;i++)if(x.bits[i>>3]&(1<<(i&7))){
+        fresh.add(i);seen.add(i);
+        if(!held.has(i))lastPressed=keys[i][0]+' (SW'+(i+1)+')';
+      }
+      if(!same([...fresh],[...held])||x.locks!==locks){
+        held=fresh;locks=x.locks;render();
+      }
+    }catch(e){
+      if(port===dev){mutedAt=0;stopped=true;render();msg('隔离未确认，请停止按键，使用 RevC 重新连接。'+e.message,'error')}
+    }finally{watching=false}
+  }
+  setInterval(poll,32);
+  async function endTest(){
+    if(!port||!mutedAt)return;
+    mutedAt=0;
+    await port.cmd(9);
+    msg('已退出隔离，全部按键松开后恢复输入。');
+  }
+  function changePage(newPage){
+    if(busy||newPage===page)return;
+    const change=()=>{held.clear();page=newPage;stopped=false;render();poll()};
+    if(page==='test'&&port){
+      task('正在退出隔离…',async()=>{try{await endTest()}finally{change()}});
+    }else change();
+  }
+
+  function replace(a){
+    draft=a;step=slot=0;query='';category='常用';applied=false;render();
+  }
+  async function task(label,fn){
+    if(busy)return;
+    busy=true;document.body.classList.add('busy');$('panel').inert=true;$('board').inert=true;
+    buttons();msg(label);
+    try{
+      while(watching)await delay(5);
+      await fn();
+    }catch(e){msg(e.name==='NotAllowedError'?'未授予设备权限，请重新连接。':e.message||'USB 通信失败，请重新连接。','error')}
+    finally{
+      busy=false;document.body.classList.remove('busy');$('panel').inert=false;$('board').inert=false;
+      buttons();
+    }
+  }
+  function detach(){
+    port=null;mutedAt=0;seen.clear();held.clear();lastPressed='—';locks=0;applied=false;render();
+    msg('键盘已断开，当前编辑内容保留在此页面。');
+  }
+  async function connect(){
+    if(port){
+      const d=port.dev;try{await endTest()}finally{detach();await d.close()}return;
+    }
+    check(navigator.hid&&window.isSecureContext,'请用桌面 Chrome 或 Edge 直接打开此文件，或通过 localhost 打开。');
+    const [d]=await navigator.hid.requestDevice({filters:[filter]});
+    if(!d){msg('未选择设备，仍可离线编辑。');return}
+    check(d.vendorId===filter.vendorId&&d.productId===filter.productId&&d.productName==='KB84 N32 Keyboard'&&d.collections.some(c=>c.usagePage===filter.usagePage&&c.usage===filter.usage),'设备名称或用途不匹配，请仅连接 KB84 N32 Keyboard。');
+    try{
+      const dev=new KB84(d);
+      if(!d.opened)await d.open();
+      const a=await dev.read();
+      check(d.opened,'设备已断开');
+      const retain=dirty()&&!same(a,draft)&&!caution('已读取键盘。确定将用键盘配置替换当前草稿，取消则保留草稿。');
+      baseline=a.slice();port=dev;stopped=false;
+      if(!retain)replace(a);else render();
+      msg(retain?'键盘已连接，仍在编辑原草稿。':'已读取键盘的运行配置。可先临时应用，确认后再保存。','ok');
+    }catch(e){
+      if(d.opened)await d.close().catch(()=>{});
+      throw e;
+    }
+  }
+  function upload(persist){
+    if(!port||busy||page==='test')return;
+    if(persist&&!caution('将整个配置写入 KB84 的 Flash，覆盖上次保存的键位、宏和灯效。保存期间请保持 USB 连接。'))return;
+    const dev=port,copy=draft.slice();
+    task(persist?'正在应用并保存到键盘…':'正在临时应用并回读…',async()=>{
+      if(!same(baseline,await dev.read())&&!caution('键盘配置已在其他位置改变。继续将用此页面的完整配置覆盖当前运行配置，是否继续？')){
+        msg('已取消。请先读取键盘，或导出本地草稿。');return;
+      }
+      await dev.write(copy,persist);
+      check(dev===port,'设备已断开，请重新读取配置');
+      baseline=copy;applied=!persist;
+      msg(persist?'已保存，运行配置回读一致。':'临时应用成功，回读一致。断电后将恢复上次保存的配置。','ok');
+    });
+  }
+  $('connect').onclick=()=>task(port?'正在断开连接…':'请在设备列表中选择 KB84 N32 Keyboard…',connect);
+  $('read').onclick=()=>{
+    if(!port||busy||!askReplace())return;
+    const dev=port;
+    task('正在读取键盘…',async()=>{
+      const a=await dev.read();check(dev===port,'设备已断开');
+      baseline=a.slice();replace(a);msg('已读取键盘的运行配置。','ok');
+    });
+  };
+  $('apply').onclick=()=>upload(false);$('save').onclick=()=>upload(true);
+  $('base').onclick=()=>{if(!busy){layer=0;render()}};
+  $('fn').onclick=()=>{if(!busy){layer=1;render()}};
+  $('tabs').onclick=e=>{const tab=e.target.closest('[data-page]');if(tab)changePage(tab.dataset.page)};
+  document.addEventListener('click',e=>{if(!$('tools').contains(e.target)||e.target.tagName==='BUTTON')$('tools').open=false});
+  $('export').onclick=()=>{
+    if(busy)return;
+    const blob=new Blob([JSON.stringify(profile(draft),null,2)],{type:'application/json'});
+    const a=node('a');a.href=URL.createObjectURL(blob);a.download='KB84-'+new Date().toISOString().slice(0,10)+'.json';
+    document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),10000);
+    msg('已生成 JSON 配置文件。');
+  };
+  $('import').onclick=()=>{if(!busy)$('json').click()};
+  $('json').onchange=async()=>{
+    const f=$('json').files[0];$('json').value='';
+    if(!f||busy)return;
+    try{
+      check(f.size<=65536,'配置文件过大，最大 64 KB');
+      const a=parseProfile(JSON.parse(await f.text()));
+      if(!busy&&askReplace()){replace(a);msg('已导入本地草稿。请核对键位和宏，尚未写入键盘。')}
+    }catch(e){msg('导入失败。'+e.message,'error')}
+  };
+  $('reset').onclick=()=>{
+    if(!busy&&askReplace()){replace(defaults());msg('已载入默认配置预览，尚未写入键盘。')}
+  };
+  if(navigator.hid)navigator.hid.addEventListener('disconnect',e=>{if(e.device===port?.dev)detach()});
+  window.addEventListener('pagehide',()=>{if(page==='test'){stopped=true;endTest().catch(()=>{});render()}});
+  window.addEventListener('beforeunload',e=>{if(dirty()||busy){e.preventDefault();e.returnValue=true}});
+  render();
+  msg(navigator.hid&&window.isSecureContext?'连接后先读取键盘。原型共用测试 ID 1209:0001，请选择 KB84 N32 Keyboard。':'可离线编辑。连接键盘请用桌面 Chrome 或 Edge 直接打开此文件。');
+}
+</script>
+</body>
+</html>

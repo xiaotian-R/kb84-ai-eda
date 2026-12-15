@@ -1,0 +1,1792 @@
+{
+  "source_project": "kb84 QMK 键盘",
+  "rows": 6,
+  "cols": 16,
+  "key_count": 84,
+  "key_names_available": false,
+  "note": "Row and column derived exactly from original switch reference designators. No key legends were encoded in switch attributes; key_name left null. Position is schematic drawing position, never PCB placement. New SW1..84 / LED1..84 assigned in row-major order for implementation use. The per-key symbol_uuid, footprint_uuid and footprint_title describe the historical reference schematic cited in source_file. In this project SW1 through SW84 fit HanElectricity CPG151101S11-16 (C41430893), footprint SMD_KEYBOARD-SW.",
+  "original_row_nets": [
+    "ROW0",
+    "ROW1",
+    "ROW2",
+    "ROW3",
+    "ROW4",
+    "ROW5"
+  ],
+  "original_col_nets": [
+    "COL0",
+    "COL1",
+    "COL2",
+    "COL3",
+    "COL4",
+    "COL5",
+    "COL06",
+    "COL7",
+    "COL08",
+    "COL9",
+    "COL10",
+    "COL11",
+    "COL12",
+    "COL13",
+    "COL14",
+    "COL15"
+  ],
+  "normalized_col_nets": [
+    "COL0",
+    "COL1",
+    "COL2",
+    "COL3",
+    "COL4",
+    "COL5",
+    "COL6",
+    "COL7",
+    "COL8",
+    "COL9",
+    "COL10",
+    "COL11",
+    "COL12",
+    "COL13",
+    "COL14",
+    "COL15"
+  ],
+  "row_counts": [
+    15,
+    15,
+    15,
+    14,
+    13,
+    12
+  ],
+  "keys": [
+    {
+      "row": 0,
+      "col": 0,
+      "reference_designator": "SW0R0",
+      "led_reference_designator": "L0R0",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1078,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 227,
+        "y": 1212,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW1",
+      "sequential_led_designator": "LED1"
+    },
+    {
+      "row": 0,
+      "col": 1,
+      "reference_designator": "SW1R0",
+      "led_reference_designator": "L1R0",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 840,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 354,
+        "y": 1212,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW2",
+      "sequential_led_designator": "LED2"
+    },
+    {
+      "row": 0,
+      "col": 2,
+      "reference_designator": "SW2R0",
+      "led_reference_designator": "L2R0",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 847,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 474,
+        "y": 1212,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW3",
+      "sequential_led_designator": "LED3"
+    },
+    {
+      "row": 0,
+      "col": 3,
+      "reference_designator": "SW3R0",
+      "led_reference_designator": "L3R0",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 917,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 594,
+        "y": 1212,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW4",
+      "sequential_led_designator": "LED4"
+    },
+    {
+      "row": 0,
+      "col": 4,
+      "reference_designator": "SW4R0",
+      "led_reference_designator": "L4R0",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 924,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 714,
+        "y": 1212,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW5",
+      "sequential_led_designator": "LED5"
+    },
+    {
+      "row": 0,
+      "col": 5,
+      "reference_designator": "SW5R0",
+      "led_reference_designator": "L5R0",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1001,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 835,
+        "y": 1212,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW6",
+      "sequential_led_designator": "LED6"
+    },
+    {
+      "row": 0,
+      "col": 6,
+      "reference_designator": "SW6R0",
+      "led_reference_designator": "L6R0",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1008,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 954,
+        "y": 1212,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW7",
+      "sequential_led_designator": "LED7"
+    },
+    {
+      "row": 0,
+      "col": 7,
+      "reference_designator": "SW7R0",
+      "led_reference_designator": "L7R0",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1085,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1073,
+        "y": 1212,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW8",
+      "sequential_led_designator": "LED8"
+    },
+    {
+      "row": 0,
+      "col": 8,
+      "reference_designator": "SW8R0",
+      "led_reference_designator": "L8R0",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1092,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1194,
+        "y": 1212,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW9",
+      "sequential_led_designator": "LED9"
+    },
+    {
+      "row": 0,
+      "col": 9,
+      "reference_designator": "SW9R0",
+      "led_reference_designator": "L9R0",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1171,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1311,
+        "y": 1212,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW10",
+      "sequential_led_designator": "LED10"
+    },
+    {
+      "row": 0,
+      "col": 10,
+      "reference_designator": "SW10R0",
+      "led_reference_designator": "L10R0",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1178,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1427,
+        "y": 1212,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW11",
+      "sequential_led_designator": "LED11"
+    },
+    {
+      "row": 0,
+      "col": 11,
+      "reference_designator": "SW11R0",
+      "led_reference_designator": "L11R0",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1255,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1547,
+        "y": 1212,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW12",
+      "sequential_led_designator": "LED12"
+    },
+    {
+      "row": 0,
+      "col": 12,
+      "reference_designator": "SW12R0",
+      "led_reference_designator": "L12R0",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1262,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1667,
+        "y": 1212,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW13",
+      "sequential_led_designator": "LED13"
+    },
+    {
+      "row": 0,
+      "col": 13,
+      "reference_designator": "SW13R0",
+      "led_reference_designator": "L13R0",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1339,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1785,
+        "y": 1212,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW14",
+      "sequential_led_designator": "LED14"
+    },
+    {
+      "row": 0,
+      "col": 15,
+      "reference_designator": "SW15R0",
+      "led_reference_designator": "L15R0",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1346,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 2024,
+        "y": 1212,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW15",
+      "sequential_led_designator": "LED15"
+    },
+    {
+      "row": 1,
+      "col": 0,
+      "reference_designator": "SW0R1",
+      "led_reference_designator": "L0R1",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1164,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 227,
+        "y": 1094,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW16",
+      "sequential_led_designator": "LED16"
+    },
+    {
+      "row": 1,
+      "col": 1,
+      "reference_designator": "SW1R1",
+      "led_reference_designator": "L1R1",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 854,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 354,
+        "y": 1094,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW17",
+      "sequential_led_designator": "LED17"
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "reference_designator": "SW2R1",
+      "led_reference_designator": "L2R1",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 861,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 475,
+        "y": 1094,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW18",
+      "sequential_led_designator": "LED18"
+    },
+    {
+      "row": 1,
+      "col": 3,
+      "reference_designator": "SW3R1",
+      "led_reference_designator": "L3R1",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 931,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 594,
+        "y": 1094,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW19",
+      "sequential_led_designator": "LED19"
+    },
+    {
+      "row": 1,
+      "col": 4,
+      "reference_designator": "SW4R1",
+      "led_reference_designator": "L4R1",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 938,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 714,
+        "y": 1094,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW20",
+      "sequential_led_designator": "LED20"
+    },
+    {
+      "row": 1,
+      "col": 5,
+      "reference_designator": "SW5R1",
+      "led_reference_designator": "L5R1",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1015,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 835,
+        "y": 1094,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW21",
+      "sequential_led_designator": "LED21"
+    },
+    {
+      "row": 1,
+      "col": 6,
+      "reference_designator": "SW6R1",
+      "led_reference_designator": "L6R1",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1022,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 954,
+        "y": 1094,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW22",
+      "sequential_led_designator": "LED22"
+    },
+    {
+      "row": 1,
+      "col": 7,
+      "reference_designator": "SW7R1",
+      "led_reference_designator": "L7R1",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1099,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1074,
+        "y": 1094,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW23",
+      "sequential_led_designator": "LED23"
+    },
+    {
+      "row": 1,
+      "col": 8,
+      "reference_designator": "SW8R1",
+      "led_reference_designator": "L8R1",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1106,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1194,
+        "y": 1094,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW24",
+      "sequential_led_designator": "LED24"
+    },
+    {
+      "row": 1,
+      "col": 9,
+      "reference_designator": "SW9R1",
+      "led_reference_designator": "L9R1",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1185,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1312,
+        "y": 1094,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW25",
+      "sequential_led_designator": "LED25"
+    },
+    {
+      "row": 1,
+      "col": 10,
+      "reference_designator": "SW10R1",
+      "led_reference_designator": "L10R1",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1192,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1429,
+        "y": 1094,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW26",
+      "sequential_led_designator": "LED26"
+    },
+    {
+      "row": 1,
+      "col": 11,
+      "reference_designator": "SW11R1",
+      "led_reference_designator": "L11R1",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1269,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1548,
+        "y": 1094,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW27",
+      "sequential_led_designator": "LED27"
+    },
+    {
+      "row": 1,
+      "col": 12,
+      "reference_designator": "SW12R1",
+      "led_reference_designator": "L12R1",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1276,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1668,
+        "y": 1094,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW28",
+      "sequential_led_designator": "LED28"
+    },
+    {
+      "row": 1,
+      "col": 13,
+      "reference_designator": "SW13R1",
+      "led_reference_designator": "L13R1",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1353,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1787,
+        "y": 1094,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW29",
+      "sequential_led_designator": "LED29"
+    },
+    {
+      "row": 1,
+      "col": 15,
+      "reference_designator": "SW15R1",
+      "led_reference_designator": "L15R1",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1360,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 2025,
+        "y": 1094,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW30",
+      "sequential_led_designator": "LED30"
+    },
+    {
+      "row": 2,
+      "col": 0,
+      "reference_designator": "SW0R2",
+      "led_reference_designator": "L0R2",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 868,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 235,
+        "y": 985,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW31",
+      "sequential_led_designator": "LED31"
+    },
+    {
+      "row": 2,
+      "col": 2,
+      "reference_designator": "SW2R2",
+      "led_reference_designator": "L2R2",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1318,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 474,
+        "y": 985,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW32",
+      "sequential_led_designator": "LED32"
+    },
+    {
+      "row": 2,
+      "col": 3,
+      "reference_designator": "SW3R2",
+      "led_reference_designator": "L3R2",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 945,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 585,
+        "y": 985,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW33",
+      "sequential_led_designator": "LED33"
+    },
+    {
+      "row": 2,
+      "col": 4,
+      "reference_designator": "SW4R2",
+      "led_reference_designator": "L4R2",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 952,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 712,
+        "y": 985,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW34",
+      "sequential_led_designator": "LED34"
+    },
+    {
+      "row": 2,
+      "col": 5,
+      "reference_designator": "SW5R2",
+      "led_reference_designator": "L5R2",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1029,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 832,
+        "y": 985,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW35",
+      "sequential_led_designator": "LED35"
+    },
+    {
+      "row": 2,
+      "col": 6,
+      "reference_designator": "SW6R2",
+      "led_reference_designator": "L6R2",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1036,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 954,
+        "y": 985,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW36",
+      "sequential_led_designator": "LED36"
+    },
+    {
+      "row": 2,
+      "col": 7,
+      "reference_designator": "SW7R2",
+      "led_reference_designator": "L7R2",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1114,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1065,
+        "y": 985,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW37",
+      "sequential_led_designator": "LED37"
+    },
+    {
+      "row": 2,
+      "col": 8,
+      "reference_designator": "SW8R2",
+      "led_reference_designator": "L8R2",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1122,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1185,
+        "y": 985,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW38",
+      "sequential_led_designator": "LED38"
+    },
+    {
+      "row": 2,
+      "col": 9,
+      "reference_designator": "SW9R2",
+      "led_reference_designator": "L9R2",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1199,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1303,
+        "y": 985,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW39",
+      "sequential_led_designator": "LED39"
+    },
+    {
+      "row": 2,
+      "col": 10,
+      "reference_designator": "SW10R2",
+      "led_reference_designator": "L10R2",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1206,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1420,
+        "y": 985,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW40",
+      "sequential_led_designator": "LED40"
+    },
+    {
+      "row": 2,
+      "col": 11,
+      "reference_designator": "SW11R2",
+      "led_reference_designator": "L11R2",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1283,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1540,
+        "y": 985,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW41",
+      "sequential_led_designator": "LED41"
+    },
+    {
+      "row": 2,
+      "col": 12,
+      "reference_designator": "SW12R2",
+      "led_reference_designator": "L12R2",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1463,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1659,
+        "y": 985,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW42",
+      "sequential_led_designator": "LED42"
+    },
+    {
+      "row": 2,
+      "col": 13,
+      "reference_designator": "SW13R2",
+      "led_reference_designator": "L13R2",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1290,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1778,
+        "y": 985,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW43",
+      "sequential_led_designator": "LED43"
+    },
+    {
+      "row": 2,
+      "col": 14,
+      "reference_designator": "SW14R2",
+      "led_reference_designator": "L14R2",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1367,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1905,
+        "y": 985,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW44",
+      "sequential_led_designator": "LED44"
+    },
+    {
+      "row": 2,
+      "col": 15,
+      "reference_designator": "SW15R2",
+      "led_reference_designator": "L15R2",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1374,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 2023,
+        "y": 985,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW45",
+      "sequential_led_designator": "LED45"
+    },
+    {
+      "row": 3,
+      "col": 1,
+      "reference_designator": "SW1R3",
+      "led_reference_designator": "L1R3",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 875,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 354,
+        "y": 877,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW46",
+      "sequential_led_designator": "LED46"
+    },
+    {
+      "row": 3,
+      "col": 2,
+      "reference_designator": "SW2R3",
+      "led_reference_designator": "L2R3",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 882,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 472,
+        "y": 877,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW47",
+      "sequential_led_designator": "LED47"
+    },
+    {
+      "row": 3,
+      "col": 3,
+      "reference_designator": "SW3R3",
+      "led_reference_designator": "L3R3",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 959,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 595,
+        "y": 873,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW48",
+      "sequential_led_designator": "LED48"
+    },
+    {
+      "row": 3,
+      "col": 4,
+      "reference_designator": "SW4R3",
+      "led_reference_designator": "L4R3",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 966,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 715,
+        "y": 873,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW49",
+      "sequential_led_designator": "LED49"
+    },
+    {
+      "row": 3,
+      "col": 5,
+      "reference_designator": "SW5R3",
+      "led_reference_designator": "L5R3",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1043,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 835,
+        "y": 873,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW50",
+      "sequential_led_designator": "LED50"
+    },
+    {
+      "row": 3,
+      "col": 6,
+      "reference_designator": "SW6R3",
+      "led_reference_designator": "L6R3",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1050,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 953,
+        "y": 873,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW51",
+      "sequential_led_designator": "LED51"
+    },
+    {
+      "row": 3,
+      "col": 7,
+      "reference_designator": "SW7R3",
+      "led_reference_designator": "L7R3",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1129,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1076,
+        "y": 873,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW52",
+      "sequential_led_designator": "LED52"
+    },
+    {
+      "row": 3,
+      "col": 8,
+      "reference_designator": "SW8R3",
+      "led_reference_designator": "L8R3",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1136,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1197,
+        "y": 873,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW53",
+      "sequential_led_designator": "LED53"
+    },
+    {
+      "row": 3,
+      "col": 9,
+      "reference_designator": "SW9R3",
+      "led_reference_designator": "L9R3",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1213,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1308,
+        "y": 873,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW54",
+      "sequential_led_designator": "LED54"
+    },
+    {
+      "row": 3,
+      "col": 10,
+      "reference_designator": "SW10R3",
+      "led_reference_designator": "L10R3",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1220,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1425,
+        "y": 873,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW55",
+      "sequential_led_designator": "LED55"
+    },
+    {
+      "row": 3,
+      "col": 11,
+      "reference_designator": "SW11R3",
+      "led_reference_designator": "L11R3",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1297,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1553,
+        "y": 873,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW56",
+      "sequential_led_designator": "LED56"
+    },
+    {
+      "row": 3,
+      "col": 12,
+      "reference_designator": "SW12R3",
+      "led_reference_designator": "L12R3",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1304,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1672,
+        "y": 873,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW57",
+      "sequential_led_designator": "LED57"
+    },
+    {
+      "row": 3,
+      "col": 13,
+      "reference_designator": "SW13R3",
+      "led_reference_designator": "L13R3",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1381,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1791,
+        "y": 873,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW58",
+      "sequential_led_designator": "LED58"
+    },
+    {
+      "row": 3,
+      "col": 15,
+      "reference_designator": "SW15R3",
+      "led_reference_designator": "L15R3",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1388,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 2029,
+        "y": 873,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW59",
+      "sequential_led_designator": "LED59"
+    },
+    {
+      "row": 4,
+      "col": 1,
+      "reference_designator": "SW1R4",
+      "led_reference_designator": "L1R4",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 889,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 349,
+        "y": 758,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW60",
+      "sequential_led_designator": "LED60"
+    },
+    {
+      "row": 4,
+      "col": 2,
+      "reference_designator": "SW2R4",
+      "led_reference_designator": "L2R4",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 896,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 474,
+        "y": 758,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW61",
+      "sequential_led_designator": "LED61"
+    },
+    {
+      "row": 4,
+      "col": 3,
+      "reference_designator": "SW3R4",
+      "led_reference_designator": "L3R4",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 973,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 593,
+        "y": 757,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW62",
+      "sequential_led_designator": "LED62"
+    },
+    {
+      "row": 4,
+      "col": 4,
+      "reference_designator": "SW4R4",
+      "led_reference_designator": "L4R4",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 980,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 719,
+        "y": 757,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW63",
+      "sequential_led_designator": "LED63"
+    },
+    {
+      "row": 4,
+      "col": 5,
+      "reference_designator": "SW5R4",
+      "led_reference_designator": "L5R4",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1057,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 834,
+        "y": 765,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW64",
+      "sequential_led_designator": "LED64"
+    },
+    {
+      "row": 4,
+      "col": 6,
+      "reference_designator": "SW6R4",
+      "led_reference_designator": "L6R4",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1064,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 960,
+        "y": 765,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW65",
+      "sequential_led_designator": "LED65"
+    },
+    {
+      "row": 4,
+      "col": 7,
+      "reference_designator": "SW7R4",
+      "led_reference_designator": "L7R4",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1143,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1074,
+        "y": 760,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW66",
+      "sequential_led_designator": "LED66"
+    },
+    {
+      "row": 4,
+      "col": 8,
+      "reference_designator": "SW8R4",
+      "led_reference_designator": "L8R4",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1150,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1192,
+        "y": 760,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW67",
+      "sequential_led_designator": "LED67"
+    },
+    {
+      "row": 4,
+      "col": 9,
+      "reference_designator": "SW9R4",
+      "led_reference_designator": "L9R4",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1227,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1306,
+        "y": 763,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW68",
+      "sequential_led_designator": "LED68"
+    },
+    {
+      "row": 4,
+      "col": 10,
+      "reference_designator": "SW10R4",
+      "led_reference_designator": "L10R4",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1234,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1423,
+        "y": 763,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW69",
+      "sequential_led_designator": "LED69"
+    },
+    {
+      "row": 4,
+      "col": 11,
+      "reference_designator": "SW11R4",
+      "led_reference_designator": "L11R4",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1311,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1556,
+        "y": 765,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW70",
+      "sequential_led_designator": "LED70"
+    },
+    {
+      "row": 4,
+      "col": 13,
+      "reference_designator": "SW13R4",
+      "led_reference_designator": "L13R4",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1395,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1793,
+        "y": 765,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW71",
+      "sequential_led_designator": "LED71"
+    },
+    {
+      "row": 4,
+      "col": 14,
+      "reference_designator": "SW14R4",
+      "led_reference_designator": "L14R4",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1402,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1913,
+        "y": 765,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW72",
+      "sequential_led_designator": "LED72"
+    },
+    {
+      "row": 5,
+      "col": 1,
+      "reference_designator": "SW1R5",
+      "led_reference_designator": "L1R5",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 903,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 353,
+        "y": 651,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW73",
+      "sequential_led_designator": "LED73"
+    },
+    {
+      "row": 5,
+      "col": 2,
+      "reference_designator": "SW2R5",
+      "led_reference_designator": "L2R5",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 910,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 471,
+        "y": 651,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW74",
+      "sequential_led_designator": "LED74"
+    },
+    {
+      "row": 5,
+      "col": 3,
+      "reference_designator": "SW3R5",
+      "led_reference_designator": "L3R5",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 987,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 593,
+        "y": 651,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW75",
+      "sequential_led_designator": "LED75"
+    },
+    {
+      "row": 5,
+      "col": 4,
+      "reference_designator": "SW4R5",
+      "led_reference_designator": "L4R5",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 994,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 712,
+        "y": 651,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW76",
+      "sequential_led_designator": "LED76"
+    },
+    {
+      "row": 5,
+      "col": 5,
+      "reference_designator": "SW5R5",
+      "led_reference_designator": "L5R5",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1071,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 833,
+        "y": 651,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW77",
+      "sequential_led_designator": "LED77"
+    },
+    {
+      "row": 5,
+      "col": 7,
+      "reference_designator": "SW7R5",
+      "led_reference_designator": "L7R5",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1157,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1074,
+        "y": 651,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW78",
+      "sequential_led_designator": "LED78"
+    },
+    {
+      "row": 5,
+      "col": 9,
+      "reference_designator": "SW9R5",
+      "led_reference_designator": "L9R5",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1241,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1304,
+        "y": 647,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW79",
+      "sequential_led_designator": "LED79"
+    },
+    {
+      "row": 5,
+      "col": 10,
+      "reference_designator": "SW10R5",
+      "led_reference_designator": "L10R5",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1248,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1428,
+        "y": 647,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW80",
+      "sequential_led_designator": "LED80"
+    },
+    {
+      "row": 5,
+      "col": 11,
+      "reference_designator": "SW11R5",
+      "led_reference_designator": "L11R5",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1325,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1550,
+        "y": 649,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW81",
+      "sequential_led_designator": "LED81"
+    },
+    {
+      "row": 5,
+      "col": 13,
+      "reference_designator": "SW13R5",
+      "led_reference_designator": "L13R5",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1332,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1787,
+        "y": 649,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW82",
+      "sequential_led_designator": "LED82"
+    },
+    {
+      "row": 5,
+      "col": 14,
+      "reference_designator": "SW14R5",
+      "led_reference_designator": "L14R5",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1409,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 1907,
+        "y": 648,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW83",
+      "sequential_led_designator": "LED83"
+    },
+    {
+      "row": 5,
+      "col": 15,
+      "reference_designator": "SW15R5",
+      "led_reference_designator": "L15R5",
+      "key_name": null,
+      "source_file": "kb84 QMK 键盘/sch/v1.3/P2.esch2",
+      "source_line": 1416,
+      "symbol_uuid": "fe292556c6ad48f5852b34598974f017",
+      "footprint_uuid": "961f865157c6448ebe8f3611bbbc7bd0",
+      "footprint_title": "Kailh_socket_MX",
+      "schematic_position": {
+        "x": 2024,
+        "y": 648,
+        "rotation": 0,
+        "isMirror": true
+      },
+      "sequential_designator": "SW84",
+      "sequential_led_designator": "LED84"
+    }
+  ],
+  "empty_positions": [
+    {
+      "row": 0,
+      "col": 14
+    },
+    {
+      "row": 1,
+      "col": 14
+    },
+    {
+      "row": 2,
+      "col": 1
+    },
+    {
+      "row": 3,
+      "col": 0
+    },
+    {
+      "row": 3,
+      "col": 14
+    },
+    {
+      "row": 4,
+      "col": 0
+    },
+    {
+      "row": 4,
+      "col": 12
+    },
+    {
+      "row": 4,
+      "col": 15
+    },
+    {
+      "row": 5,
+      "col": 0
+    },
+    {
+      "row": 5,
+      "col": 6
+    },
+    {
+      "row": 5,
+      "col": 8
+    },
+    {
+      "row": 5,
+      "col": 12
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "edaVersion": "4.1.128",
+  "pages": [
+    "P01_USB_INTERFACE",
+    "P02_POWER",
+    "P03_MCU",
+    "P04_KEY_MATRIX",
+    "P05_RGB_CONTROL",
+    "P06_RGB_A",
+    "P07_RGB_B"
+  ],
+  "copperLayers": 4,
+  "schDrc": 0,
+  "pcbDrc": 0,
+  "ratlines": 0,
+  "pcbBoolean": true,
+  "electrical": {
+    "components": 393,
+    "nets": 222,
+    "numberedPins": 1054,
+    "unconnectedNumberedPins": 13
+  }
+}

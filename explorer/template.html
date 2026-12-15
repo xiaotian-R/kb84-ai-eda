@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>KB84 · 从键帽到 PCB</title>
+<style>
+:root{--bg:#101316;--panel:#191e23;--rim:#30383f;--ink:#f2f5f6;--soft:#a5b2bd;--gold:#ffc755;--cyan:#5ff4cf;--lilac:#bfadff;--blue:#6bd1ff;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,'Microsoft YaHei',sans-serif;-webkit-font-smoothing:antialiased}
+button,select{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;border:none;background:transparent}
+button{display:inline-flex;align-items:center;justify-content:center;gap:6px}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px;z-index:3}
+button,select,summary{-webkit-tap-highlight-color:transparent}
+button svg,.icon{width:17px;height:17px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.75}
+h1,h2,p{margin:0}
+h1{font-size:clamp(19px,2.3vw,25px);font-weight:680;line-height:1.27;letter-spacing:.01em}
+h1 span{color:#63717d;font-weight:400;margin:0 8px}
+h2{font-size:14px;letter-spacing:.025em;font-weight:650}
+small{font-size:12px;color:var(--soft)}
+.wrap{width:min(1160px,95%);margin:auto}
+header,.line,.nav,.group,.badge,.stat,.brand,.check,.legend,.foot,.details-bar,.mode{display:flex;align-items:center}
+header{justify-content:space-between;padding:25px 0 23px;gap:10px}
+.brand{gap:14px}
+.brand>svg{width:44px;height:44px;color:var(--cyan);flex:none}
+.meta{font:12px var(--mono);color:var(--soft);letter-spacing:.035em;margin-top:5px}
+.meta b{font-weight:400;color:#62707a;margin:0 7px}
+.check{gap:12px;text-align:right}
+.check strong{font:700 24px/1 var(--mono);letter-spacing:-.07em;color:var(--cyan)}
+.check span{display:flex;align-items:center;gap:5px;color:var(--cyan);font-size:12px}
+.check svg{width:17px;height:17px}
+.nav{justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:12px}
+.group{gap:8px}
+.segment,.picker{display:flex;border:1px solid var(--rim);background:#191e23;border-radius:10px;align-items:stretch;height:40px}
+.segment{padding:3px}
+.segment button{padding:0 17px;font-weight:560;font-size:13px;color:#b2bdc6;border-radius:7px}
+.segment button[aria-pressed=true]{background:#344046;color:#f6ffff;box-shadow:0 1px 3px #0004}
+.segment button[aria-pressed=true] svg{color:var(--cyan)}
+.segment button:hover,.picker button:hover,#walk:hover{color:var(--ink);background-color:#344046}
+.picker>button{width:35px}
+.picker>button:first-child{border-radius:9px 0 0 9px}
+.picker>button:last-child{border-radius:0 9px 9px 0}
+select{border-right:1px solid var(--rim);border-left:1px solid var(--rim);background-color:#21282e;padding:0 6px;font:600 13px var(--mono);width:147px}
+#walk{height:40px;border:1px solid var(--rim);border-radius:10px;background:#1c2329;padding:0 13px;color:#cdd8de;font-size:13px}
+#walk[aria-pressed=true]{color:var(--cyan);border-color:#387a6d}
+.board{background:#1a2025;border:1px solid #36414a;border-radius:18px;overflow:hidden;box-shadow:0 10px 22px #0002}
+.stage{padding:15px 24px 17px;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#64717b #15181b;overscroll-behavior-x:contain}
+.device{position:relative;border-radius:13px;background:linear-gradient(167deg,#39444d 0,#262f39 36%,#323a43);border:1px solid #505d64;box-shadow:0 4px #0e1114,0 8px 10px #090c0f77;padding:0 10px 10px;min-width:665px;container-type:inline-size}
+.rail{display:flex;align-items:center;gap:14px;padding:0 7px;color:#b9c6cc;height:clamp(31px,3.5cqw,42px);font:11px var(--mono);letter-spacing:.075em}
+.rail:before,.rail:after{content:"";border-radius:50%;width:7px;height:7px;box-shadow:inset 0 1px 2px #070b0f,0 1px 1px #7c8a9177;background:#161f25}
+.rail strong{font:italic 900 16px Arial;letter-spacing:-.04em}
+.rail .light{flex:1;height:2px;border-radius:3px;background:linear-gradient(90deg,#5ff4cf,#55c5ff 41%,#a598fa 66%,#ffb560);opacity:.83}
+.keybed{position:relative;aspect-ratio:16/6;background:#0a0f12;border:2px solid #0b1015;border-radius:10px;box-shadow:0 1px 1px #788a9860,inset 0 3px 7px #000}
+.key{--top:#333e48;--edge:#4a5863;--side:#222b33;--type:#edf3f6;--sub:#a2b1bc;--lip:clamp(2px,.47cqw,6px);--gap:clamp(1.4px,.25cqw,3.5px);position:absolute;width:calc(var(--u) * 6.25%);height:calc(100% / 6);padding:var(--gap);border-radius:8px;outline-offset:-2px}
+.key.function{--top:#252e37;--edge:#394751;--side:#182028;--sub:#90a2af}
+.key .cap{position:relative;width:100%;height:calc(100% - var(--lip));margin-bottom:var(--lip);border-radius:clamp(4px,.64cqw,8px);background:linear-gradient(146deg,#ffffff07,#00000009),var(--top);border:1px solid var(--edge);box-shadow:0 var(--lip) 0 -1px var(--side),inset 0 1px 1px #ffffff0c;transition:transform .14s cubic-bezier(.25,.8,.42,1),background-color .17s,box-shadow .17s;display:flex;align-items:center;justify-content:center;gap:3px;flex-direction:column;color:var(--type);font:600 clamp(12px,1.48cqw,17px)/1.05 Arial,sans-serif;overflow:hidden}
+.cap small{font:clamp(9px,1.03cqw,11px)/1 var(--mono);color:var(--sub)}
+.key.long .cap{font-size:clamp(10px,1.19cqw,14px)}
+.key.arrow .cap{font-size:clamp(15px,1.7cqw,21px);line-height:.86}
+.key.row{--top:#1f534b;--edge:#347869;--side:#123a33;--type:#c8fff2;--sub:#8fe4d0}
+.key.col{--top:#4e416d;--edge:#746598;--side:#31274c;--type:#f4ebff;--sub:#cfbdfa}
+.key.ok{--top:#1c4940;--side:#10342b;--type:#cbfff0;--sub:#79e4bf;--edge:#2f6254}
+.key.repeat{--top:#126355;--side:#103a33;--edge:#62efcf;--type:#fff;--sub:#b1ffee}
+.key.a{--top:#203c45;--edge:#335661;--type:#e0feff;--side:#102b33;--sub:#73e4fa}
+.key.b{--top:#3e314f;--edge:#58466e;--type:#f4e4ff;--side:#30213b;--sub:#d0b3f9}
+.key.a .cap,.key.b .cap{padding-bottom:.56cqw}
+@media(max-width:825px){.key.a .cap,.key.b .cap{font-size:11px;gap:1px}.key.a small,.key.b small{font-size:8px}}
+.key[aria-pressed=true]{--top:#ffd276;--edge:#ffe9b5;--type:#281807;--side:#a56622;--sub:#603706}
+.key[aria-pressed=true] .cap{transform:translateY(1px);box-shadow:0 var(--lip) 0 -1px var(--side),0 0 10px #ffbb4560}
+.key:active .cap{transform:translateY(3px)}
+@media (hover:hover){.key:hover .cap{transform:translateY(-2px);filter:brightness(1.17)}}
+#path{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+#path[hidden]{display:none}
+#path .stream{stroke-width:2;stroke-dasharray:3 15;animation:flow 1.55s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-90}}
+.legend{justify-content:space-between;margin:0 25px 14px;gap:6px 16px;flex-wrap:wrap}
+.legend li{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:#cbdae3}
+.dot{width:8px;height:8px;border-radius:2.5px;display:inline-block;flex:none}
+ul{display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px;list-style:none;padding:0;margin:0}
+.cards{display:grid;grid-template-columns:1.57fr 1fr .84fr;gap:12px;margin:14px 0}
+article{background:var(--panel);border:1px solid var(--rim);border-radius:14px;min-width:0;padding:15px 18px;transition:border-color .2s}
+article.active{border-color:#506261}
+.line,.stat,.foot,.details-bar{justify-content:space-between;gap:8px}
+.badge{font:12px var(--mono);gap:4px;color:var(--gold)}
+.diagram{display:block;width:100%;height:97px}
+.diagram text{font-family:var(--mono);font-size:13px;font-weight:600;fill:#e7edef;text-anchor:middle}
+.diagram .sm{font-size:11px;fill:var(--soft);font-weight:400}
+.diagram .col{fill:var(--lilac)}
+.diagram .row{fill:var(--cyan)}
+.wire{fill:none;stroke-width:2;stroke:#718087;stroke-linecap:round;stroke-linejoin:round}
+.wire.hot{stroke:var(--gold)}
+.live{stroke-dasharray:6 11;stroke-width:2;stroke:var(--gold);fill:none;animation:flow 2.3s linear infinite}
+.caption{border-top:1px solid #30383e;padding-top:10px;font-size:12px;color:var(--soft);overflow-wrap:anywhere}
+.stat{height:64px;gap:3px}
+.stat strong{font:600 clamp(18px,2.4vw,27px) var(--mono);letter-spacing:-.05em}
+.stat .suffix{font-size:13px;color:var(--soft);letter-spacing:0}
+.ledline{height:33px;display:grid;grid-template-columns:repeat(42,1fr);gap:2px;padding:0 0 14px;align-items:center}
+.ledline i{height:10px;border-radius:2px;background:#3a454d}
+.ledline i.on{background:var(--lamp);opacity:.6}
+.ledline i.now{opacity:1;background:var(--gold);box-shadow:0 0 7px #ffd059aa;height:18px}
+.flowtext{height:33px;color:var(--soft);font-size:12px;padding-top:1px}
+#tested{color:var(--cyan)}
+#tested .badge{color:var(--cyan)}
+#tested h2{color:var(--ink)}
+#tested .stat{justify-content:flex-start;gap:8px}
+#tested .stat strong{font-size:35px}
+#tested .stat span{align-self:center;color:#d0efe4}
+.summary{display:flex;gap:9px 22px;align-items:center;flex-wrap:wrap;padding:14px 18px;border-top:1px solid var(--rim);color:var(--soft);font-size:12px;background:#14191d}
+.summary strong{font-size:15px;color:var(--gold)}
+.summary b{color:#e0e7ee;margin-left:4px;font:500 13px var(--mono)}
+.summary>span:last-child{margin-left:auto}
+details{border-top:1px solid var(--rim);margin:15px 0 24px;color:var(--soft);font-size:12px;padding:10px 0}
+summary{cursor:pointer;color:#acb9c4;font-size:13px;width:fit-content}
+details p{margin:7px 0}
+details code{overflow-wrap:anywhere;color:#b7c5d2}
+.hash{display:grid;grid-template-columns:minmax(235px,.79fr) 1.5fr;gap:5px 16px}
+.hash code{font-size:11px}
+.foot{display:flex;flex-wrap:wrap;align-items:baseline;color:#a2b0bc;font-size:12px;margin:13px 0}
+.foot strong{font-weight:600;color:#ccdae3}
+.legend .swipe{display:none}
+@media(max-width:1000px){
+ .cards{grid-template-columns:1fr 1fr}
+ .cards article:first-child{grid-column:1/-1}
+ .diagram{max-width:560px;margin:auto}
+ .stage{padding:12px 14px 15px}
+ .legend{margin:0 15px 12px}
+ .group{gap:5px}
+ .segment button{padding:0 10px}
+ .summary>span:last-child{margin-left:0}
+}
+@media(max-width:760px){
+ .wrap{width:94%}
+ header{padding:16px 0}
+ .brand{gap:9px}
+ .brand>svg{width:34px;height:34px}
+ h1{font-size:19px}h1 span{margin:0 3px}
+ .meta{font-size:10px;letter-spacing:0}
+ .meta b{margin:0 3px}
+ .check{display:block}
+ .check strong{font-size:18px}
+ .check span{font-size:11px}
+ .segment,.group{width:100%}
+ .segment button{flex:1;white-space:nowrap;padding:0 3px;font-size:12px}
+ .segment button svg{width:15px}
+ .nav{gap:8px}
+ .picker,.picker select{flex:1;min-width:0}
+ #walk{padding:0 11px}
+ .stage{padding:9px 9px 13px}
+ .legend{margin:0 12px 12px}
+ .device{min-width:700px;padding:0 7px 8px}
+ .legend .swipe{display:inline}
+ .summary{padding:10px 12px;gap:6px 12px}
+ .summary strong{width:100%}
+ .cards{gap:8px;margin:10px 0}
+ article{padding:13px}
+ .hash{grid-template-columns:1fr;gap:5px}
+ .hash code{margin-bottom:8px}
+ .stat{height:52px}
+}
+@media(max-width:540px){
+ .cards{grid-template-columns:1fr}
+ .diagram{height:auto;margin:8px auto}
+ .brand>svg{display:none}
+ .meta{font-size:10px}
+ .flowtext{height:29px}
+ .legend li{font-size:11px}
+ ul{gap:5px 11px}
+ #tested .stat{height:45px}
+ .keybed .key{--gap:1.5px}
+}
+@media(max-width:365px){.meta{letter-spacing:-.45px}h1{font-size:17px}.segment button svg{display:none}}
+@media(min-width:1001px) and (max-height:932px){
+ .wrap{width:min(95%,max(922px,calc(251vh - 980px)))}
+ header{padding:10px 0}
+ .stage{padding:10px 18px 12px}
+ .legend{margin:0 18px 9px}
+ .summary{padding:10px 15px;gap:7px 13px}
+ .cards{margin:10px 0;gap:10px}
+ article{padding:12px 14px}
+ .diagram{height:76px}
+ .stat{height:47px}
+ .ledline,.flowtext{height:29px}
+ .caption{padding-top:8px;font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+      <path d="M5 10Q5 5 10 5H38Q43 5 43 10V38Q43 43 38 43H10Q5 43 5 38Z" stroke="currentColor" stroke-width="2.8"/>
+      <path d="M14 13V35M14 25H21L32 14M21 25L31 35" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="33" cy="13" r="3.5" fill="currentColor"/><circle cx="32" cy="35" r="3.5" fill="currentColor"/>
+    </svg>
+    <div><h1>KB84 <span>/</span> 从键帽到 PCB</h1><div class="meta">AI × 嘉立创 EDA <b>·</b> PCB V1.5 <b>·</b> RevC</div></div>
+  </div>
+  <div class="check"><strong>84 / 84</strong><span><svg viewBox="0 0 24 24" class="icon"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>实测通过</span></div>
+</header>
+<nav class="nav" aria-label="查看方式">
+ <div class="segment" role="group" aria-label="视图">
+  <button type="button" data-mode="matrix" aria-pressed="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9H21M3 15H21M9 3V21M15 3V21"/></svg>矩阵连线</button>
+  <button type="button" data-mode="rgb" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><circle cx="7.5" cy="15" r="6"/><circle cx="16.5" cy="15" r="6"/></svg>RGB 灯链</button>
+  <button type="button" data-mode="test" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="m8 12 3 3 5-6"/></svg>按键实测</button>
+ </div>
+ <div class="group">
+  <div class="picker">
+   <button type="button" title="上一个位号" aria-label="上一个位号" id="prev"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+   <select id="choose" aria-label="按 SW 位号定位"></select>
+   <button type="button" title="下一个位号" aria-label="下一个位号" id="next"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+  </div>
+  <button type="button" id="walk" aria-pressed="false" title="按 SW 位号顺序浏览">
+   <svg viewBox="0 0 24 24"><path id="symbol" d="M6 4L20 12L6 20Z"/></svg><span id="playLabel">自动浏览</span>
+  </button>
+ </div>
+</nav>
+<section class="board" aria-label="KB84 物理键位">
+ <div id="stage" class="stage">
+   <div class="device">
+     <div class="rail"><strong>KB84</strong><div class="light"></div><span>N32H473CEU7</span></div>
+     <div class="keybed" id="bed"><svg id="path" viewBox="0 0 1600 600" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+   </div>
+ </div>
+ <div class="legend"><ul id="labels"></ul><small><span class="swipe">可横滑 · </span><span id="guide"></span></small></div>
+ <div class="summary" aria-live="polite" aria-atomic="true" id="summary">
+  <strong id="identity"></strong><span>键宽<b id="width"></b></span><span>轴心坐标<b id="xy"></b></span>
+  <span>默认动作<b id="act"></b></span><span>固件索引<b id="slot"></b></span>
+ </div>
+</section>
+<noscript>请在启用 JavaScript 的浏览器中打开此离线文件。</noscript>
+<section class="cards" aria-label="所选按键的电气与测试信息">
+ <article id="wiring">
+  <div class="line"><h2>按下时的电流路径</h2><span class="badge" id="address"></span></div>
+  <svg class="diagram" viewBox="0 0 402 88" role="img" id="circuit">
+   <rect x="2" y="16" width="77" height="55" rx="8" fill="#322c44" stroke="#6e6095"/>
+   <rect x="323" y="16" width="77" height="55" rx="8" fill="#193733" stroke="#3b7b6d"/>
+   <text x="40" y="38" id="col" class="col"></text><text x="40" y="56" class="sm" id="pc"></text>
+   <text x="361" y="38" id="row" class="row"></text><text x="361" y="56" class="sm" id="pr"></text>
+   <path class="wire" d="M79 44H134M162 44H246M268 44H323"/>
+   <path class="live" stroke-dashoffset="0" d="M79 44H134M162 44H246M268 44H323"/>
+   <path class="wire hot" d="M135 44H161M246 32V56L267 44Z M268 32V56"/>
+   <circle cx="134" cy="44" r="3.5" fill="#ffc755"/><circle cx="162" cy="44" r="3.5" fill="#ffc755"/>
+   <path d="M99 39L105 44L99 49M294 39L300 44L294 49" stroke="#f2f5f6" stroke-width="2" fill="none"/>
+   <text x="148" y="24" id="sw"></text><text x="256" y="24" id="d"></text>
+   <text x="130" y="64" class="sm">1</text><text x="165" y="64" class="sm">2</text>
+   <text x="242" y="64" class="sm">A</text><text x="272" y="64" class="sm">K</text>
+  </svg>
+  <div class="caption" id="net"></div>
+ </article>
+ <article id="light">
+  <div class="line"><h2>独立灯珠</h2><span class="badge" id="chain"></span></div>
+  <div class="stat"><strong id="led"></strong><span id="position"></span></div>
+  <div class="ledline" id="dots" aria-hidden="true"></div>
+  <div class="caption" id="rgbName"></div>
+ </article>
+ <article id="tested">
+  <div class="line"><h2>实板报告</h2><span id="status" class="badge"></span></div>
+  <div class="stat"><strong id="cycles"></strong><span>次完整按放</span></div>
+  <div class="flowtext" id="total"></div>
+  <div class="caption" id="stamp"></div>
+ </article>
+</section>
+<div class="foot"><span><strong>点选键帽</strong> 查看对应电路与测试记录。自动浏览按 SW 位号排列，原报告未记录按键先后。</span><span>离线查看 · 无需连接设备</span></div>
+<details><summary>数据来源与核对方法</summary>
+ <p>键盘按真实键距和键宽绘制。轴心以 PCB 左上角为原点，X 向右、Y 向下，单位为 mm。电气行列与键帽物理位置可能不同。灯链折线只表示数据串接顺序，颜色用于区分链路。</p>
+ <p id="extra"></p>
+ <p>页面内嵌样板隔离测试报告的逐键结果。每次完整按放均包含按下和释放。结果仅覆盖物理开关，无法说明所有系统快捷键或灯珠的表现。页面不监听键盘输入，不请求设备权限。</p>
+ <p>以下来源路径相对于仓库内的 firmware 目录。每行右侧为原始文件的 SHA-256 摘要。</p>
+ <div id="hashes" class="hash"></div>
+</details>
+</main>
+<script type="application/json" id="dataset">@@KB84@@</script>
+<script id="app">
+'use strict';
+const $ = id => document.getElementById(id);
+const put = (id,value) => { $(id).textContent = value; };
+const {keys,gpio,date,sources} = JSON.parse($('dataset').textContent);
+const modes = [...document.querySelectorAll('[data-mode]')];
+const pretty = {LShift:'左 Shift',RShift:'右 Shift',LCtrl:'左 Ctrl',RCtrl:'右 Ctrl',LAlt:'左 Alt',RAlt:'右 Alt',
+                Space:'空格',Caps:'Caps Lock',Left:'←',Right:'→',Up:'↑',Down:'↓'};
+const capName = {...pretty,LShift:'Shift',RShift:'Shift',LCtrl:'Ctrl',RCtrl:'Ctrl',LAlt:'Alt',RAlt:'Alt',
+                 Space:'Space',Caps:'Caps',Backspace:'Back'};
+const readable = k => pretty[k.key] || k.key;
+const ref = k => 'SW'+k.i;
+const pin = name => gpio[name][0] + ' · ' + gpio[name][1];
+const x = k => (k.x-5.6)/19.05;
+const y = k => (k.y-20)/19.05;
+const px = v => v.toFixed(3);
+let mode = 'matrix', current = 60, timer = null;
+function append(parent,tag,value,cls) {
+  const item = document.createElement(tag);
+  if(cls) item.className = cls;
+  item.textContent = value;
+  parent.appendChild(item);
+  return item;
+}
+function svg(tag,attrs) {
+  const element = document.createElementNS('http://www.w3.org/2000/svg',tag);
+  for(const [name,value] of Object.entries(attrs)) element.setAttribute(name,value);
+  $('path').appendChild(element);
+}
+function choose(index) {
+  pause();
+  select(index);
+}
+const caps = keys.map((k,i) => {
+  const opt = append($('choose'),'option',ref(k)+'  '+readable(k));
+  opt.value = String(i);
+  const button = append($('bed'),'button','','key');
+  button.type='button';
+  button.title = readable(k)+' · '+ref(k)+' · ROW'+k.row+' / COL'+k.col+' · LED'+k.led;
+  button.setAttribute('aria-label',button.title);
+  button.style.left = (x(k)-k.u/2)*6.25+'%';
+  button.style.top = (y(k)-.5)*100/6+'%';
+  button.style.setProperty('--u',k.u);
+  const face = append(button,'span','','cap');
+  const label = capName[k.key] || k.key.split(' ')[0];
+  append(face,'span',label);
+  const sub = append(face,'small','');
+  const mod = k.i<=16 || k.u>1 || k.i>=73 || ['Del','End','Home','PgUp','PgDn'].includes(k.key);
+  const klass = 'key'+(mod?' function':'')+(label.length>3?' long':'')+('←↑→↓'.includes(label)?' arrow':'');
+  button.onclick = () => choose(i);
+  return {button,sub,klass};
+});
+const ticks = Array.from({length:42},()=>append($('dots'),'i',''));
+const total = keys.reduce((n,k)=>n+k.cycles,0);
+put('total','全板 '+keys.length+' 键 · 共 '+total+' 次');
+put('stamp',date+' 导出');
+for(const [name,hash] of Object.entries(sources)) {
+  append($('hashes'),'span',name);
+  append($('hashes'),'code',hash);
+}
+function wiring(k) {
+  const r='ROW'+k.row, c='COL'+k.col;
+  put('identity',ref(k)+'  /  '+readable(k));
+  put('width',k.u+' U');
+  put('xy',px(k.x)+' , '+px(k.y)+' mm');
+  put('act',k.code);
+  put('slot','matrix_pos['+(k.i-1)+'] = '+(16*k.row+k.col));
+  put('col',c); put('row',r); put('pc',pin(c)); put('pr',pin(r));
+  put('sw',ref(k)); put('d','D'+k.i);
+  put('address','P04 · '+c+' → '+r);
+  put('net','U1 第 '+gpio[c][1]+'、'+gpio[r][1]+' 脚  ·  '+ref(k)+'.2 与 D'+k.i+'.2 同网 '+k.wire);
+  $('circuit').setAttribute('aria-label',c+' 经 '+ref(k)+' 和 D'+k.i+' 到 '+r);
+  const a = k.chain==='A', signal = a?'RGB_DATA1':'RGB_DATA2';
+  const colour = a?'var(--blue)':'var(--lilac)';
+  $('chain').style.color = colour;
+  put('chain','P0'+(a?'6':'7')+' · '+k.chain+' 链');
+  put('led','LED'+k.led);
+  put('position','第 '+k.ordinal+' / 42 颗');
+  $('dots').style.setProperty('--lamp',colour);
+  ticks.forEach((tick,i)=>{ tick.className = i===k.ordinal-1?'now':i<k.ordinal-1?'on':''; });
+  put('rgbName',gpio[signal][0]+' → U6 → '+(a?'R213':'R214')+' → LED'+(a?'1':'43')+
+      (k.ordinal===1?'':(k.ordinal===2?' → ':' … ')+'LED'+k.led));
+  put('status','✓ '+k.result);
+  put('cycles',k.cycles);
+  put('extra',ref(k)+' 对应默认动作 '+k.code+'（固件动作值 '+k.action+'）。'+
+      c+' 接 U1 第 '+gpio[c][1]+' 脚，'+r+' 接 U1 第 '+gpio[r][1]+' 脚。'+
+      '灯珠位于 ('+px(k.lx)+', '+px(k.ly)+')，旁路电容为 '+k.cap+'，控制信号 '+signal+
+      ' 从 U1 第 '+gpio[signal][1]+' 脚引出。固件 led_index['+(k.i-1)+'] = '+(k.led-1)+'。');
+}
+function drawPath(k) {
+  $('path').replaceChildren();
+  $('path').hidden = mode!=='rgb';
+  if(mode!=='rgb')return;
+  for(const name of ['A','B']){
+    const series=keys.filter(item=>item.chain===name).sort((a,b)=>a.ordinal-b.ordinal);
+    const color = name==='A'?'#69dcff':'#d6afff';
+    const coord = d=>[100*x(d),100*y(d)+29];
+    const points=[];
+    series.forEach((d,i)=>{
+      const [cx,cy]=coord(d);
+      if(i>0 && d.y!==series[i-1].y) {
+        const [,oy]=coord(series[i-1]);
+        const gutter=cx<800?3:1597;
+        points.push([gutter,oy],[gutter,cy]);
+      }
+      points.push([cx,cy]);
+    });
+    const path=points.map(p=>p.join(',')).join(' ');
+    const attrs={points:path,fill:'none','stroke-linecap':'round','stroke-linejoin':'round'};
+    svg('polyline',{...attrs,stroke:'#06121c','stroke-width':5});
+    svg('polyline',{...attrs,stroke:color,'stroke-width':2});
+    svg('polyline',{...attrs,stroke:'#ffffff',class:'stream'});
+    for(const d of series) {
+      const [cx,cy]=coord(d), active=k.i===d.i;
+      svg('circle',{cx,cy,r:active?8:4,stroke:'#101316','stroke-width':2,fill:active?'#ffc755':color});
+    }
+  }
+}
+function legend(k) {
+  const matrix = [['#73e2c9','同一行 ROW'+k.row],['#bfadff','同一列 COL'+k.col]];
+  const rgb = [['#6bd1ff','A 链 1–42'],['#d0b3f9','B 链 43–84']];
+  const test = [['#63bfaa','按放 1 次'],['#62fbcf','按放 2 次']];
+  const items = [['#ffc755','选中'],...(mode==='matrix'?matrix:mode==='rgb'?rgb:test)];
+  $('labels').replaceChildren();
+  for(const [color,label] of items){
+    const item=append($('labels'),'li','');
+    append(item,'span','','dot').style.background=color;
+    append(item,'span',label);
+  }
+  put('guide',{matrix:'6 行 × 16 列 · 84 个开关',rgb:'折线表示灯珠串接次序',test:'2026.12.14 · 隔离测试报告'}[mode]);
+}
+function select(index) {
+  current = (index+keys.length)%keys.length;
+  const k=keys[current];
+  $('choose').value=String(current);
+  modes.forEach(btn=>btn.setAttribute('aria-pressed',String(mode===btn.dataset.mode)));
+  for(const [key,id] of Object.entries({matrix:'wiring',rgb:'light',test:'tested'}))
+    $(id).className=mode===key?'active':'';
+  caps.forEach(({button,sub,klass},i)=>{
+    const d=keys[i];
+    button.setAttribute('aria-pressed',String(i===current));
+    if(mode==='matrix') {
+      button.className=klass+(d.row===k.row?' row':d.col===k.col?' col':'');
+      sub.textContent=ref(d);
+    } else if(mode==='rgb') {
+      button.className=klass+' '+d.chain.toLowerCase();
+      sub.textContent='L'+d.led;
+    } else {
+      button.className=klass+' '+(d.cycles>1?'repeat':'ok');
+      sub.textContent=d.cycles+' 次';
+    }
+  });
+  wiring(k);legend(k);drawPath(k);
+  const scroller=$('stage');
+  const key=caps[current].button.getBoundingClientRect();
+  const rect=scroller.getBoundingClientRect();
+  if(key.right>rect.right-6 || key.left<rect.left+6) {
+    const left=scroller.scrollLeft+(key.left+key.right-rect.left-rect.right)/2;
+    scroller.scrollTo({left,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  }
+}
+function pause() {
+  if(timer!==null)clearInterval(timer);
+  timer=null;
+  $('walk').setAttribute('aria-pressed','false');
+  $('symbol').setAttribute('d','M6 4L20 12L6 20Z');
+  put('playLabel','自动浏览');
+  $('summary').setAttribute('aria-live','polite');
+}
+$('walk').onclick=()=>{
+  if(timer!==null){pause();return;}
+  $('walk').setAttribute('aria-pressed','true');
+  $('symbol').setAttribute('d','M8 5V19M16 5V19');
+  $('summary').setAttribute('aria-live','off');
+  put('playLabel','暂停浏览');
+  let remaining=keys.length;
+  timer=setInterval(()=>{
+    select(current+1);
+    if(--remaining===0)pause();
+  },1100);
+};
+$('prev').onclick=()=>choose(current-1);
+$('next').onclick=()=>choose(current+1);
+$('choose').onchange=()=>choose(Number($('choose').value));
+for(const btn of modes)btn.onclick=()=>{mode=btn.dataset.mode;select(current);};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();});
+select(current);
+</script>
+</body>
+</html>

@@ -1,0 +1,6358 @@
+{
+  "components": [
+    {
+      "ref": "J1",
+      "page": "P01_USB_INTERFACE",
+      "pins": {
+        "1": "USB_SHIELD",
+        "2": "USB_SHIELD",
+        "3": "USB_SHIELD",
+        "4": "USB_SHIELD",
+        "A12": "GND",
+        "A9": "VBUS_RAW",
+        "A8": null,
+        "A7": "USB_DM_ESD",
+        "A6": "USB_DP_ESD",
+        "A5": "USB_CC1",
+        "A4": "VBUS_RAW",
+        "A1": "GND",
+        "B12": "GND",
+        "B9": "VBUS_RAW",
+        "B8": null,
+        "B7": "USB_DM_ESD",
+        "B6": "USB_DP_ESD",
+        "B5": "USB_CC2",
+        "B4": "VBUS_RAW",
+        "B1": "GND"
+      },
+      "value": "KH-TYPE-C-16P",
+      "mpn": "KH-TYPE-C-16P",
+      "footprint": "USB-C-SMD_KH-TYPE-C-16P",
+      "manufacturer": "kinghelm(金航标)",
+      "supplier": "LCSC",
+      "supplierPart": "C709357"
+    },
+    {
+      "ref": "U2",
+      "page": "P01_USB_INTERFACE",
+      "pins": {
+        "1": "USB_DP_ESD",
+        "2": "GND",
+        "3": "USB_DM_ESD",
+        "4": "USB_DM_ESD",
+        "5": "VBUS_RAW",
+        "6": "USB_DP_ESD"
+      },
+      "value": "USBLC6-2SC6",
+      "mpn": "USBLC6-2SC6",
+      "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+      "manufacturer": "ST(意法半导体)",
+      "supplier": "LCSC",
+      "supplierPart": "C7519"
+    },
+    {
+      "ref": "R201",
+      "page": "P01_USB_INTERFACE",
+      "pins": {
+        "1": "USB_CC1",
+        "2": "GND"
+      },
+      "value": "5.1k",
+      "mpn": "0603WAF5101T5E",
+      "footprint": "R0603",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "supplier": "LCSC",
+      "supplierPart": "C23186"
+    },
+    {
+      "ref": "R202",
+      "page": "P01_USB_INTERFACE",
+      "pins": {
+        "1": "USB_CC2",
+        "2": "GND"
+      },
+      "value": "5.1k",
+      "mpn": "0603WAF5101T5E",
+      "footprint": "R0603",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "supplier": "LCSC",
+      "supplierPart": "C23186"
+    },
+    {
+      "ref": "R203",
+      "page": "P01_USB_INTERFACE",
+      "pins": {
+        "1": "USB_SHIELD",
+        "2": "GND"
+      },
+      "value": "0",
+      "mpn": "0603WAF0000T5E",
+      "footprint": "R0603",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "supplier": "LCSC",
+      "supplierPart": "C21189"
+    },
+    {
+      "ref": "R204",
+      "page": "P01_USB_INTERFACE",
+      "pins": {
+        "1": "USB_DP_ESD",
+        "2": "USB_DP_MCU"
+      },
+      "value": "0",
+      "mpn": "0603WAF0000T5E",
+      "footprint": "R0603",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "supplier": "LCSC",
+      "supplierPart": "C21189"
+    },
+    {
+      "ref": "R205",
+      "page": "P01_USB_INTERFACE",
+      "pins": {
+        "1": "USB_DM_ESD",
+        "2": "USB_DM_MCU"
+      },
+      "value": "0",
+      "mpn": "0603WAF0000T5E",
+      "footprint": "R0603",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "supplier": "LCSC",
+      "supplierPart": "C21189"
+    },
+    {
+      "ref": "U3",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "VBUS_RAW",
+        "2": "GND",
+        "3": "VBUS_RAW",
+        "4": "USB_PWR_FAULT_N",
+        "5": "USB_ILIM",
+        "6": "5V_SYS"
+      },
+      "value": "TPS2553DBVR",
+      "mpn": "TPS2553DBVR",
+      "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+      "manufacturer": "TI(德州仪器)",
+      "supplier": "LCSC",
+      "supplierPart": "C55266"
+    },
+    {
+      "ref": "U4",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "5V_SYS",
+        "2": "GND",
+        "3": "5V_SYS",
+        "4": null,
+        "5": "+3V3"
+      },
+      "value": "TLV75533PDBVR",
+      "mpn": "TLV75533PDBVR",
+      "footprint": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+      "manufacturer": "TI(德州仪器)",
+      "supplier": "LCSC",
+      "supplierPart": "C404027"
+    },
+    {
+      "ref": "U5",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "5V_SYS",
+        "2": "GND",
+        "3": "LED_PWR_EN",
+        "4": "LED_CT",
+        "5": "LED_QOD",
+        "6": "5V_LED"
+      },
+      "value": "TPS22918DBVR",
+      "mpn": "TPS22918DBVR",
+      "footprint": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR",
+      "manufacturer": "TI(德州仪器)",
+      "supplier": "LCSC",
+      "supplierPart": "C131941"
+    },
+    {
+      "ref": "C201",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "VBUS_RAW",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "C202",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "VBUS_RAW",
+        "2": "GND"
+      },
+      "value": "1u",
+      "mpn": "0603B105K160CT",
+      "footprint": "C0603",
+      "manufacturer": "Walsin(华新科)",
+      "supplier": "LCSC",
+      "supplierPart": "C108463"
+    },
+    {
+      "ref": "C203",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "5V_SYS",
+        "2": "GND"
+      },
+      "value": "1u",
+      "mpn": "0603B105K160CT",
+      "footprint": "C0603",
+      "manufacturer": "Walsin(华新科)",
+      "supplier": "LCSC",
+      "supplierPart": "C108463"
+    },
+    {
+      "ref": "C204",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "5V_SYS",
+        "2": "GND"
+      },
+      "value": "2.2u",
+      "mpn": "TCC0603X7R225K160CT",
+      "footprint": "C0603",
+      "manufacturer": "CCTC(三环)",
+      "supplier": "LCSC",
+      "supplierPart": "C5360821"
+    },
+    {
+      "ref": "C205",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "value": "4.7u",
+      "mpn": "TCC0603X7R475K160CT",
+      "footprint": "C0603",
+      "manufacturer": "CCTC(三环)",
+      "supplier": "LCSC",
+      "supplierPart": "C48543608"
+    },
+    {
+      "ref": "C206",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "5V_SYS",
+        "2": "GND"
+      },
+      "value": "1u",
+      "mpn": "0603B105K160CT",
+      "footprint": "C0603",
+      "manufacturer": "Walsin(华新科)",
+      "supplier": "LCSC",
+      "supplierPart": "C108463"
+    },
+    {
+      "ref": "C207",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "LED_CT",
+        "2": "GND"
+      },
+      "value": "2.2n",
+      "mpn": "0603CG222J500NT",
+      "footprint": "C0603",
+      "manufacturer": "FH(风华)",
+      "supplier": "LCSC",
+      "supplierPart": "C2991172"
+    },
+    {
+      "ref": "C208",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "22u",
+      "mpn": "TCC0805X5R226M100FT",
+      "footprint": "C0805",
+      "manufacturer": "CCTC(三环)",
+      "supplier": "LCSC",
+      "supplierPart": "C380338"
+    },
+    {
+      "ref": "C209",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "22u",
+      "mpn": "TCC0805X5R226M100FT",
+      "footprint": "C0805",
+      "manufacturer": "CCTC(三环)",
+      "supplier": "LCSC",
+      "supplierPart": "C380338"
+    },
+    {
+      "ref": "R206",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "USB_ILIM",
+        "2": "GND"
+      },
+      "value": "60.4k",
+      "mpn": "0603WAF6042T5E",
+      "footprint": "R0603",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "supplier": "LCSC",
+      "supplierPart": "C23089"
+    },
+    {
+      "ref": "R207",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "USB_PWR_FAULT_N",
+        "2": "+3V3"
+      },
+      "value": "10k",
+      "mpn": "RC0603FR-0710KL",
+      "footprint": "R0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C98220"
+    },
+    {
+      "ref": "R208",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "LED_PWR_EN",
+        "2": "GND"
+      },
+      "value": "100k",
+      "mpn": "0603WAF1003T5E",
+      "footprint": "R0603",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "supplier": "LCSC",
+      "supplierPart": "C25803"
+    },
+    {
+      "ref": "R209",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "LED_QOD",
+        "2": "5V_LED"
+      },
+      "value": "100",
+      "mpn": "0603WAF1000T5E",
+      "footprint": "R0603",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "supplier": "LCSC",
+      "supplierPart": "C22775"
+    },
+    {
+      "ref": "U1",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "+3V3",
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": "HSE_IN",
+        "6": "HSE_OUT",
+        "7": "NRST",
+        "8": "ROW0",
+        "9": "ROW1",
+        "10": "ROW2",
+        "11": "ROW3",
+        "12": "ROW4",
+        "13": "ROW5",
+        "14": "COL0",
+        "15": "RGB_DATA1",
+        "16": "COL13",
+        "17": "COL2",
+        "18": "COL3",
+        "19": "COL4",
+        "20": "+3V3_A",
+        "21": "+3V3_A",
+        "22": "COL8",
+        "23": "+3V3",
+        "24": "COL9",
+        "25": "COL10",
+        "26": "COL11",
+        "27": "COL12",
+        "28": "RGB_DATA2",
+        "29": "LED_OE_N",
+        "30": "COL1",
+        "31": "UART1_TX",
+        "32": "UART1_RX",
+        "33": "USB_DM_MCU",
+        "34": "USB_DP_MCU",
+        "35": "+3V3",
+        "36": "SWDIO",
+        "37": "SWCLK",
+        "38": null,
+        "39": "COL14",
+        "40": "COL15",
+        "41": null,
+        "42": null,
+        "43": "COL5",
+        "44": "COL6",
+        "45": "COL7",
+        "46": "BOOT0",
+        "47": "LED_PWR_EN",
+        "48": "+3V3",
+        "49": "GND"
+      },
+      "value": "N32H473CEU7",
+      "mpn": "N32H473CEU7",
+      "footprint": "UQFN-48_L7.0-W7.0-P0.50-BL-EP5.6",
+      "manufacturer": "Nations(国民技术)",
+      "supplier": "LCSC",
+      "supplierPart": "C55638834"
+    },
+    {
+      "ref": "C101",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "C102",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "C103",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "C104",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "value": "4.7u",
+      "mpn": "TCC0603X7R475K160CT",
+      "footprint": "C0603",
+      "manufacturer": "CCTC(三环)",
+      "supplier": "LCSC",
+      "supplierPart": "C48543608"
+    },
+    {
+      "ref": "C105",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "C106",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "+3V3_A",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "C107",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "+3V3_A",
+        "2": "GND"
+      },
+      "value": "2.2u",
+      "mpn": "TCC0603X7R225K160CT",
+      "footprint": "C0603",
+      "manufacturer": "CCTC(三环)",
+      "supplier": "LCSC",
+      "supplierPart": "C5360821"
+    },
+    {
+      "ref": "C108",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "+3V3_A",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "C109",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "+3V3_A",
+        "2": "GND"
+      },
+      "value": "2.2u",
+      "mpn": "TCC0603X7R225K160CT",
+      "footprint": "C0603",
+      "manufacturer": "CCTC(三环)",
+      "supplier": "LCSC",
+      "supplierPart": "C5360821"
+    },
+    {
+      "ref": "R101",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "+3V3",
+        "2": "+3V3_A"
+      },
+      "value": "0",
+      "mpn": "0603WAF0000T5E",
+      "footprint": "R0603",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "supplier": "LCSC",
+      "supplierPart": "C21189"
+    },
+    {
+      "ref": "R102",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "HSE_XOUT",
+        "2": "HSE_OUT"
+      },
+      "value": "0",
+      "mpn": "0603WAF0000T5E",
+      "footprint": "R0603",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "supplier": "LCSC",
+      "supplierPart": "C21189"
+    },
+    {
+      "ref": "R103",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "+3V3",
+        "2": "NRST"
+      },
+      "value": "10k",
+      "mpn": "RC0603FR-0710KL",
+      "footprint": "R0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C98220"
+    },
+    {
+      "ref": "R104",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "BOOT0",
+        "2": "GND"
+      },
+      "value": "10k",
+      "mpn": "RC0603FR-0710KL",
+      "footprint": "R0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C98220"
+    },
+    {
+      "ref": "X1",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "HSE_IN",
+        "2": "GND",
+        "3": "HSE_XOUT",
+        "4": "GND"
+      },
+      "value": "8MHz / CL12pF",
+      "mpn": "L538S080L11L",
+      "footprint": "CRYSTAL-SMD_4P-L5.0-W3.2-BL-1",
+      "manufacturer": "Lucki(蓝晶)",
+      "supplier": "LCSC",
+      "supplierPart": "C5917268"
+    },
+    {
+      "ref": "C110",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "HSE_IN",
+        "2": "GND"
+      },
+      "value": "18p",
+      "mpn": "CL10C180JB8NNNC",
+      "footprint": "C0603",
+      "manufacturer": "SAMSUNG(三星)",
+      "supplier": "LCSC",
+      "supplierPart": "C1647"
+    },
+    {
+      "ref": "C111",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "HSE_XOUT",
+        "2": "GND"
+      },
+      "value": "18p",
+      "mpn": "CL10C180JB8NNNC",
+      "footprint": "C0603",
+      "manufacturer": "SAMSUNG(三星)",
+      "supplier": "LCSC",
+      "supplierPart": "C1647"
+    },
+    {
+      "ref": "C112",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "NRST",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "SW_RST",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "NRST",
+        "2": "GND"
+      },
+      "value": "K2-1107ST-A4DW-06",
+      "mpn": "K2-1107ST-A4DW-06",
+      "footprint": "KEY-SMD_L6.2-W3.6-LS8.0_K2-1107ST-A4SW-06",
+      "manufacturer": "韩国韩荣",
+      "supplier": "LCSC",
+      "supplierPart": "C118141"
+    },
+    {
+      "ref": "SW_BOOT",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "+3V3",
+        "2": "BOOT0"
+      },
+      "value": "K2-1107ST-A4DW-06",
+      "mpn": "K2-1107ST-A4DW-06",
+      "footprint": "KEY-SMD_L6.2-W3.6-LS8.0_K2-1107ST-A4SW-06",
+      "manufacturer": "韩国韩荣",
+      "supplier": "LCSC",
+      "supplierPart": "C118141"
+    },
+    {
+      "ref": "J2",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "+3V3",
+        "2": "SWDIO",
+        "3": "GND",
+        "4": "SWCLK",
+        "5": "NRST",
+        "6": "GND"
+      },
+      "value": "SWD 1x6",
+      "mpn": "HX PZ2.54-1x6P ZZ",
+      "footprint": "HDR-TH_6P-P2.54-V-M",
+      "manufacturer": "hanxia(韩下)",
+      "supplier": "LCSC",
+      "supplierPart": "C32713272"
+    },
+    {
+      "ref": "J3",
+      "page": "P03_MCU",
+      "pins": {
+        "1": "GND",
+        "2": "UART1_TX",
+        "3": "UART1_RX",
+        "4": "+3V3"
+      },
+      "value": "UART BOOT 1x4",
+      "mpn": "PZ2.54-1x4-11.2",
+      "footprint": "HDR-TH_4P-P2.54-V-M",
+      "manufacturer": "ZHOURI(洲日)",
+      "supplier": "LCSC",
+      "supplierPart": "C29779969"
+    },
+    {
+      "ref": "U6",
+      "page": "P05_RGB_CONTROL",
+      "pins": {
+        "1": "LED_OE_N",
+        "2": "RGB_DATA1",
+        "3": "RGB_A_DATA_BUF",
+        "4": "LED_OE_N",
+        "5": "RGB_DATA2",
+        "6": "RGB_B_DATA_BUF",
+        "7": "GND",
+        "8": null,
+        "9": "GND",
+        "10": "+3V3",
+        "11": null,
+        "12": "GND",
+        "13": "+3V3",
+        "14": "5V_LED"
+      },
+      "value": "SN74LV4T125PWR",
+      "mpn": "SN74LV4T125PWR",
+      "footprint": "TSSOP-14_L5.0-W4.4-P0.65-LS6.4-BL",
+      "manufacturer": "TI(德州仪器)",
+      "supplier": "LCSC",
+      "supplierPart": "C90755"
+    },
+    {
+      "ref": "R210",
+      "page": "P05_RGB_CONTROL",
+      "pins": {
+        "1": "LED_OE_N",
+        "2": "+3V3"
+      },
+      "value": "10k",
+      "mpn": "RC0603FR-0710KL",
+      "footprint": "R0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C98220"
+    },
+    {
+      "ref": "R211",
+      "page": "P05_RGB_CONTROL",
+      "pins": {
+        "1": "RGB_DATA1",
+        "2": "GND"
+      },
+      "value": "100k",
+      "mpn": "0603WAF1003T5E",
+      "footprint": "R0603",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "supplier": "LCSC",
+      "supplierPart": "C25803"
+    },
+    {
+      "ref": "R212",
+      "page": "P05_RGB_CONTROL",
+      "pins": {
+        "1": "RGB_DATA2",
+        "2": "GND"
+      },
+      "value": "100k",
+      "mpn": "0603WAF1003T5E",
+      "footprint": "R0603",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "supplier": "LCSC",
+      "supplierPart": "C25803"
+    },
+    {
+      "ref": "R213",
+      "page": "P05_RGB_CONTROL",
+      "pins": {
+        "1": "RGB_A_DATA_BUF",
+        "2": "RGB_A_DIN"
+      },
+      "value": "33",
+      "mpn": "0603WAF330JT5E",
+      "footprint": "R0603",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "supplier": "LCSC",
+      "supplierPart": "C23140"
+    },
+    {
+      "ref": "R214",
+      "page": "P05_RGB_CONTROL",
+      "pins": {
+        "1": "RGB_B_DATA_BUF",
+        "2": "RGB_B_DIN"
+      },
+      "value": "33",
+      "mpn": "0603WAF330JT5E",
+      "footprint": "R0603",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "supplier": "LCSC",
+      "supplierPart": "C23140"
+    },
+    {
+      "ref": "R215",
+      "page": "P05_RGB_CONTROL",
+      "pins": {
+        "1": "RGB_A_DIN",
+        "2": "GND"
+      },
+      "value": "100k",
+      "mpn": "0603WAF1003T5E",
+      "footprint": "R0603",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "supplier": "LCSC",
+      "supplierPart": "C25803"
+    },
+    {
+      "ref": "R216",
+      "page": "P05_RGB_CONTROL",
+      "pins": {
+        "1": "RGB_B_DIN",
+        "2": "GND"
+      },
+      "value": "100k",
+      "mpn": "0603WAF1003T5E",
+      "footprint": "R0603",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "supplier": "LCSC",
+      "supplierPart": "C25803"
+    },
+    {
+      "ref": "C210",
+      "page": "P05_RGB_CONTROL",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "SW1",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL0",
+        "2": "KEY_001"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D1",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW0",
+        "2": "KEY_001"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW2",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL1",
+        "2": "KEY_002"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D2",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW0",
+        "2": "KEY_002"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW3",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL2",
+        "2": "KEY_003"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D3",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW0",
+        "2": "KEY_003"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW4",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL3",
+        "2": "KEY_004"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D4",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW0",
+        "2": "KEY_004"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW5",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL4",
+        "2": "KEY_005"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D5",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW0",
+        "2": "KEY_005"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW6",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL5",
+        "2": "KEY_006"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D6",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW0",
+        "2": "KEY_006"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW7",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL6",
+        "2": "KEY_007"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D7",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW0",
+        "2": "KEY_007"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW8",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL7",
+        "2": "KEY_008"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D8",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW0",
+        "2": "KEY_008"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW9",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL8",
+        "2": "KEY_009"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D9",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW0",
+        "2": "KEY_009"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW10",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL9",
+        "2": "KEY_010"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D10",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW0",
+        "2": "KEY_010"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW11",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL10",
+        "2": "KEY_011"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D11",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW0",
+        "2": "KEY_011"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW12",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL11",
+        "2": "KEY_012"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D12",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW0",
+        "2": "KEY_012"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW13",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL12",
+        "2": "KEY_013"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D13",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW0",
+        "2": "KEY_013"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW14",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL13",
+        "2": "KEY_014"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D14",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW0",
+        "2": "KEY_014"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW15",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL15",
+        "2": "KEY_015"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D15",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW0",
+        "2": "KEY_015"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW16",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL0",
+        "2": "KEY_016"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D16",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW1",
+        "2": "KEY_016"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW17",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL1",
+        "2": "KEY_017"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D17",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW1",
+        "2": "KEY_017"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW18",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL2",
+        "2": "KEY_018"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D18",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW1",
+        "2": "KEY_018"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW19",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL3",
+        "2": "KEY_019"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D19",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW1",
+        "2": "KEY_019"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW20",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL4",
+        "2": "KEY_020"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D20",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW1",
+        "2": "KEY_020"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW21",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL5",
+        "2": "KEY_021"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D21",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW1",
+        "2": "KEY_021"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW22",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL6",
+        "2": "KEY_022"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D22",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW1",
+        "2": "KEY_022"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW23",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL7",
+        "2": "KEY_023"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D23",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW1",
+        "2": "KEY_023"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW24",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL8",
+        "2": "KEY_024"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D24",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW1",
+        "2": "KEY_024"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW25",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL9",
+        "2": "KEY_025"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D25",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW1",
+        "2": "KEY_025"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW26",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL10",
+        "2": "KEY_026"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D26",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW1",
+        "2": "KEY_026"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW27",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL11",
+        "2": "KEY_027"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D27",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW1",
+        "2": "KEY_027"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW28",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL12",
+        "2": "KEY_028"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D28",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW1",
+        "2": "KEY_028"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW29",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL13",
+        "2": "KEY_029"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D29",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW1",
+        "2": "KEY_029"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW30",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL15",
+        "2": "KEY_030"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D30",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW1",
+        "2": "KEY_030"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW31",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL0",
+        "2": "KEY_031"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D31",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW2",
+        "2": "KEY_031"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW32",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL2",
+        "2": "KEY_032"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D32",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW2",
+        "2": "KEY_032"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW33",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL3",
+        "2": "KEY_033"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D33",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW2",
+        "2": "KEY_033"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW34",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL4",
+        "2": "KEY_034"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D34",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW2",
+        "2": "KEY_034"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW35",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL5",
+        "2": "KEY_035"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D35",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW2",
+        "2": "KEY_035"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW36",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL6",
+        "2": "KEY_036"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D36",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW2",
+        "2": "KEY_036"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW37",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL7",
+        "2": "KEY_037"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D37",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW2",
+        "2": "KEY_037"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW38",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL8",
+        "2": "KEY_038"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D38",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW2",
+        "2": "KEY_038"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW39",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL9",
+        "2": "KEY_039"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D39",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW2",
+        "2": "KEY_039"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW40",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL10",
+        "2": "KEY_040"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D40",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW2",
+        "2": "KEY_040"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW41",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL11",
+        "2": "KEY_041"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D41",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW2",
+        "2": "KEY_041"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW42",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL12",
+        "2": "KEY_042"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D42",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW2",
+        "2": "KEY_042"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW43",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL13",
+        "2": "KEY_043"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D43",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW2",
+        "2": "KEY_043"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW44",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL14",
+        "2": "KEY_044"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D44",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW2",
+        "2": "KEY_044"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW45",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL15",
+        "2": "KEY_045"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D45",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW2",
+        "2": "KEY_045"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW46",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL1",
+        "2": "KEY_046"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D46",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW3",
+        "2": "KEY_046"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW47",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL2",
+        "2": "KEY_047"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D47",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW3",
+        "2": "KEY_047"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW48",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL3",
+        "2": "KEY_048"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D48",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW3",
+        "2": "KEY_048"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW49",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL4",
+        "2": "KEY_049"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D49",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW3",
+        "2": "KEY_049"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW50",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL5",
+        "2": "KEY_050"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D50",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW3",
+        "2": "KEY_050"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW51",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL6",
+        "2": "KEY_051"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D51",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW3",
+        "2": "KEY_051"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW52",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL7",
+        "2": "KEY_052"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D52",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW3",
+        "2": "KEY_052"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW53",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL8",
+        "2": "KEY_053"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D53",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW3",
+        "2": "KEY_053"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW54",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL9",
+        "2": "KEY_054"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D54",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW3",
+        "2": "KEY_054"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW55",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL10",
+        "2": "KEY_055"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D55",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW3",
+        "2": "KEY_055"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW56",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL11",
+        "2": "KEY_056"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D56",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW3",
+        "2": "KEY_056"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW57",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL12",
+        "2": "KEY_057"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D57",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW3",
+        "2": "KEY_057"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW58",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL13",
+        "2": "KEY_058"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D58",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW3",
+        "2": "KEY_058"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW59",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL15",
+        "2": "KEY_059"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D59",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW3",
+        "2": "KEY_059"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW60",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL1",
+        "2": "KEY_060"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D60",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW4",
+        "2": "KEY_060"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW61",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL2",
+        "2": "KEY_061"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D61",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW4",
+        "2": "KEY_061"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW62",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL3",
+        "2": "KEY_062"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D62",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW4",
+        "2": "KEY_062"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW63",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL4",
+        "2": "KEY_063"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D63",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW4",
+        "2": "KEY_063"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW64",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL5",
+        "2": "KEY_064"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D64",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW4",
+        "2": "KEY_064"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW65",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL6",
+        "2": "KEY_065"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D65",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW4",
+        "2": "KEY_065"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW66",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL7",
+        "2": "KEY_066"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D66",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW4",
+        "2": "KEY_066"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW67",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL8",
+        "2": "KEY_067"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D67",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW4",
+        "2": "KEY_067"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW68",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL9",
+        "2": "KEY_068"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D68",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW4",
+        "2": "KEY_068"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW69",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL10",
+        "2": "KEY_069"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D69",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW4",
+        "2": "KEY_069"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW70",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL11",
+        "2": "KEY_070"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D70",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW4",
+        "2": "KEY_070"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW71",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL13",
+        "2": "KEY_071"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D71",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW4",
+        "2": "KEY_071"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW72",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL14",
+        "2": "KEY_072"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D72",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW4",
+        "2": "KEY_072"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW73",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL1",
+        "2": "KEY_073"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D73",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW5",
+        "2": "KEY_073"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW74",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL2",
+        "2": "KEY_074"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D74",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW5",
+        "2": "KEY_074"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW75",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL3",
+        "2": "KEY_075"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D75",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW5",
+        "2": "KEY_075"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW76",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL4",
+        "2": "KEY_076"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D76",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW5",
+        "2": "KEY_076"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW77",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL5",
+        "2": "KEY_077"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D77",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW5",
+        "2": "KEY_077"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW78",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL7",
+        "2": "KEY_078"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D78",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW5",
+        "2": "KEY_078"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW79",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL9",
+        "2": "KEY_079"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D79",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW5",
+        "2": "KEY_079"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW80",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL10",
+        "2": "KEY_080"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D80",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW5",
+        "2": "KEY_080"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW81",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL11",
+        "2": "KEY_081"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D81",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW5",
+        "2": "KEY_081"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW82",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL13",
+        "2": "KEY_082"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D82",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW5",
+        "2": "KEY_082"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW83",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL14",
+        "2": "KEY_083"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D83",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW5",
+        "2": "KEY_083"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "SW84",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "COL15",
+        "2": "KEY_084"
+      },
+      "value": "CPG151101S11-16",
+      "mpn": "CPG151101S11-16",
+      "footprint": "SMD_KEYBOARD-SW",
+      "manufacturer": "HanElectricity(瀚源)",
+      "supplier": "LCSC",
+      "supplierPart": "C41430893"
+    },
+    {
+      "ref": "D84",
+      "page": "P04_KEY_MATRIX",
+      "pins": {
+        "1": "ROW5",
+        "2": "KEY_084"
+      },
+      "value": "1N4148W",
+      "mpn": "1N4148W",
+      "footprint": "SOD-123F_L2.7-W1.6-LS3.8-RD",
+      "manufacturer": "ST(先科)",
+      "supplier": "LCSC",
+      "supplierPart": "C81598"
+    },
+    {
+      "ref": "LED1",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_DIN",
+        "4": "5V_LED",
+        "1": "RGB_A_01_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C301",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED2",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_01_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_02_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C302",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED3",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_02_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_03_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C303",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED4",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_03_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_04_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C304",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED5",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_04_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_05_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C305",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED6",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_05_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_06_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C306",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED7",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_06_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_07_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C307",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED8",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_07_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_08_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C308",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED9",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_08_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_09_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C309",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED10",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_09_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_10_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C310",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED11",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_10_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_11_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C311",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED12",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_11_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_12_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C312",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED13",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_12_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_13_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C313",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED14",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_13_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_14_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C314",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED15",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_14_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_15_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C315",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED16",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_15_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_16_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C316",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED17",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_16_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_17_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C317",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED18",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_17_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_18_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C318",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED19",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_18_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_19_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C319",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED20",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_19_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_20_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C320",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED21",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_20_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_21_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C321",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED22",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_21_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_22_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C322",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED23",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_22_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_23_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C323",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED24",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_23_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_24_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C324",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED25",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_24_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_25_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C325",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED26",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_25_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_26_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C326",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED27",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_26_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_27_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C327",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED28",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_27_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_28_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C328",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED29",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_28_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_29_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C329",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED30",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_29_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_30_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C330",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED31",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_30_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_31_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C331",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED32",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_31_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_32_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C332",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED33",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_32_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_33_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C333",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED34",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_33_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_34_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C334",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED35",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_34_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_35_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C335",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED36",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_35_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_36_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C336",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED37",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_36_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_37_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C337",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED38",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_37_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_38_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C338",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED39",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_38_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_39_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C339",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED40",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_39_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_40_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C340",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED41",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_40_DO",
+        "4": "5V_LED",
+        "1": "RGB_A_41_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C341",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED42",
+      "page": "P06_RGB_A",
+      "pins": {
+        "3": "RGB_A_41_DO",
+        "4": "5V_LED",
+        "1": null,
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C342",
+      "page": "P06_RGB_A",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED43",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_DIN",
+        "4": "5V_LED",
+        "1": "RGB_B_01_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C343",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED44",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_01_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_02_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C344",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED45",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_02_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_03_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C345",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED46",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_03_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_04_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C346",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED47",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_04_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_05_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C347",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED48",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_05_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_06_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C348",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED49",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_06_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_07_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C349",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED50",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_07_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_08_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C350",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED51",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_08_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_09_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C351",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED52",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_09_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_10_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C352",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED53",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_10_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_11_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C353",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED54",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_11_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_12_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C354",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED55",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_12_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_13_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C355",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED56",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_13_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_14_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C356",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED57",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_14_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_15_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C357",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED58",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_15_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_16_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C358",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED59",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_16_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_17_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C359",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED60",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_17_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_18_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C360",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED61",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_18_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_19_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C361",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED62",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_19_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_20_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C362",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED63",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_20_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_21_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C363",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED64",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_21_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_22_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C364",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED65",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_22_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_23_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C365",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED66",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_23_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_24_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C366",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED67",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_24_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_25_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C367",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED68",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_25_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_26_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C368",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED69",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_26_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_27_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C369",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED70",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_27_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_28_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C370",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED71",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_28_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_29_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C371",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED72",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_29_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_30_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C372",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED73",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_30_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_31_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C373",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED74",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_31_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_32_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C374",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED75",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_32_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_33_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C375",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED76",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_33_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_34_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C376",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED77",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_34_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_35_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C377",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED78",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_35_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_36_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C378",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED79",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_36_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_37_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C379",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED80",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_37_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_38_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C380",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED81",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_38_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_39_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C381",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED82",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_39_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_40_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C382",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED83",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_40_DO",
+        "4": "5V_LED",
+        "1": "RGB_B_41_DO",
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C383",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "LED84",
+      "page": "P07_RGB_B",
+      "pins": {
+        "3": "RGB_B_41_DO",
+        "4": "5V_LED",
+        "1": null,
+        "2": "GND"
+      },
+      "value": "XL-1515RGBC-2812B",
+      "mpn": "XL-1515RGBC-2812B",
+      "footprint": "LED-ARRAY-SMD_4P-L1.6-W1.5-P0.85-TL",
+      "manufacturer": "XINGLIGHT(成兴光)",
+      "supplier": "LCSC",
+      "supplierPart": "C48586673"
+    },
+    {
+      "ref": "C384",
+      "page": "P07_RGB_B",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "C211",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "5V_LED",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "C212",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "5V_SYS",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    },
+    {
+      "ref": "C213",
+      "page": "P02_POWER",
+      "pins": {
+        "1": "+3V3",
+        "2": "GND"
+      },
+      "value": "100n",
+      "mpn": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "manufacturer": "YAGEO(国巨)",
+      "supplier": "LCSC",
+      "supplierPart": "C14663"
+    }
+  ],
+  "pages": [
+    {
+      "name": "P01_USB_INTERFACE",
+      "title": "USB-C interface / CC termination / ESD protection",
+      "width": 1600,
+      "height": 950,
+      "ports": [
+        {
+          "net": "VBUS_RAW",
+          "at": [
+            1400,
+            160
+          ]
+        },
+        {
+          "net": "GND",
+          "at": [
+            1400,
+            820
+          ]
+        },
+        {
+          "net": "USB_DP_MCU",
+          "at": [
+            1400,
+            400
+          ]
+        },
+        {
+          "net": "USB_DM_MCU",
+          "at": [
+            1400,
+            460
+          ]
+        }
+      ]
+    },
+    {
+      "name": "P02_POWER",
+      "title": "USB supply / 3.3V regulator / RGB power switch",
+      "width": 1650,
+      "height": 1120,
+      "ports": [
+        {
+          "net": "VBUS_RAW",
+          "at": [
+            100,
+            180
+          ]
+        },
+        {
+          "net": "+3V3",
+          "at": [
+            1450,
+            120
+          ]
+        },
+        {
+          "net": "5V_LED",
+          "at": [
+            1450,
+            740
+          ]
+        },
+        {
+          "net": "LED_PWR_EN",
+          "at": [
+            100,
+            760
+          ]
+        },
+        {
+          "net": "GND",
+          "at": [
+            1550,
+            1000
+          ]
+        }
+      ]
+    },
+    {
+      "name": "P03_MCU",
+      "title": "N32H473CEU7 / local decoupling / crystal / SWD / recovery",
+      "width": 1600,
+      "height": 1100,
+      "ports": [
+        {
+          "net": "+3V3",
+          "at": [
+            150,
+            150
+          ]
+        },
+        {
+          "net": "GND",
+          "at": [
+            1400,
+            970
+          ]
+        },
+        {
+          "net": "ROW0",
+          "at": [
+            580,
+            455
+          ]
+        },
+        {
+          "net": "ROW1",
+          "at": [
+            580,
+            465
+          ]
+        },
+        {
+          "net": "ROW2",
+          "at": [
+            580,
+            475
+          ]
+        },
+        {
+          "net": "ROW3",
+          "at": [
+            580,
+            485
+          ]
+        },
+        {
+          "net": "ROW4",
+          "at": [
+            580,
+            495
+          ]
+        },
+        {
+          "net": "ROW5",
+          "at": [
+            580,
+            505
+          ]
+        },
+        {
+          "net": "COL0",
+          "at": [
+            580,
+            515
+          ]
+        },
+        {
+          "net": "RGB_DATA1",
+          "at": [
+            580,
+            525
+          ]
+        },
+        {
+          "net": "COL13",
+          "at": [
+            580,
+            535
+          ]
+        },
+        {
+          "net": "COL2",
+          "at": [
+            580,
+            545
+          ]
+        },
+        {
+          "net": "COL3",
+          "at": [
+            580,
+            555
+          ]
+        },
+        {
+          "net": "COL4",
+          "at": [
+            580,
+            565
+          ]
+        },
+        {
+          "net": "COL8",
+          "at": [
+            580,
+            595
+          ]
+        },
+        {
+          "net": "COL9",
+          "at": [
+            580,
+            615
+          ]
+        },
+        {
+          "net": "COL10",
+          "at": [
+            960,
+            615
+          ]
+        },
+        {
+          "net": "COL11",
+          "at": [
+            960,
+            605
+          ]
+        },
+        {
+          "net": "COL12",
+          "at": [
+            960,
+            595
+          ]
+        },
+        {
+          "net": "RGB_DATA2",
+          "at": [
+            960,
+            585
+          ]
+        },
+        {
+          "net": "LED_OE_N",
+          "at": [
+            960,
+            575
+          ]
+        },
+        {
+          "net": "COL1",
+          "at": [
+            960,
+            565
+          ]
+        },
+        {
+          "net": "USB_DM_MCU",
+          "at": [
+            960,
+            535
+          ]
+        },
+        {
+          "net": "USB_DP_MCU",
+          "at": [
+            960,
+            525
+          ]
+        },
+        {
+          "net": "COL14",
+          "at": [
+            960,
+            475
+          ]
+        },
+        {
+          "net": "COL15",
+          "at": [
+            960,
+            465
+          ]
+        },
+        {
+          "net": "COL5",
+          "at": [
+            960,
+            435
+          ]
+        },
+        {
+          "net": "COL6",
+          "at": [
+            960,
+            425
+          ]
+        },
+        {
+          "net": "COL7",
+          "at": [
+            960,
+            415
+          ]
+        },
+        {
+          "net": "LED_PWR_EN",
+          "at": [
+            960,
+            395
+          ]
+        }
+      ]
+    },
+    {
+      "name": "P04_KEY_MATRIX",
+      "title": "84-key matrix / 6 rows x 16 columns / MX hot-swap",
+      "width": 1650,
+      "height": 1335,
+      "ports": [
+        {
+          "net": "COL0",
+          "at": [
+            140,
+            135
+          ]
+        },
+        {
+          "net": "COL1",
+          "at": [
+            230,
+            135
+          ]
+        },
+        {
+          "net": "COL2",
+          "at": [
+            320,
+            135
+          ]
+        },
+        {
+          "net": "COL3",
+          "at": [
+            410,
+            135
+          ]
+        },
+        {
+          "net": "COL4",
+          "at": [
+            500,
+            135
+          ]
+        },
+        {
+          "net": "COL5",
+          "at": [
+            590,
+            135
+          ]
+        },
+        {
+          "net": "COL6",
+          "at": [
+            680,
+            135
+          ]
+        },
+        {
+          "net": "COL7",
+          "at": [
+            770,
+            135
+          ]
+        },
+        {
+          "net": "COL8",
+          "at": [
+            860,
+            135
+          ]
+        },
+        {
+          "net": "COL9",
+          "at": [
+            950,
+            135
+          ]
+        },
+        {
+          "net": "COL10",
+          "at": [
+            1040,
+            135
+          ]
+        },
+        {
+          "net": "COL11",
+          "at": [
+            1130,
+            135
+          ]
+        },
+        {
+          "net": "COL12",
+          "at": [
+            1220,
+            135
+          ]
+        },
+        {
+          "net": "COL13",
+          "at": [
+            1310,
+            135
+          ]
+        },
+        {
+          "net": "COL14",
+          "at": [
+            1400,
+            135
+          ]
+        },
+        {
+          "net": "COL15",
+          "at": [
+            1490,
+            135
+          ]
+        },
+        {
+          "net": "ROW0",
+          "at": [
+            65,
+            350
+          ]
+        },
+        {
+          "net": "ROW1",
+          "at": [
+            65,
+            515
+          ]
+        },
+        {
+          "net": "ROW2",
+          "at": [
+            65,
+            680
+          ]
+        },
+        {
+          "net": "ROW3",
+          "at": [
+            65,
+            845
+          ]
+        },
+        {
+          "net": "ROW4",
+          "at": [
+            65,
+            1010
+          ]
+        },
+        {
+          "net": "ROW5",
+          "at": [
+            65,
+            1175
+          ]
+        }
+      ]
+    },
+    {
+      "name": "P05_RGB_CONTROL",
+      "title": "RGB 3.3V-to-5V level conversion / two independent data chains",
+      "width": 1500,
+      "height": 850,
+      "ports": [
+        {
+          "net": "+3V3",
+          "at": [
+            150,
+            100
+          ]
+        },
+        {
+          "net": "5V_LED",
+          "at": [
+            1200,
+            150
+          ]
+        },
+        {
+          "net": "LED_OE_N",
+          "at": [
+            150,
+            200
+          ]
+        },
+        {
+          "net": "RGB_DATA1",
+          "at": [
+            150,
+            300
+          ]
+        },
+        {
+          "net": "RGB_DATA2",
+          "at": [
+            150,
+            520
+          ]
+        },
+        {
+          "net": "RGB_A_DIN",
+          "at": [
+            1350,
+            300
+          ]
+        },
+        {
+          "net": "RGB_B_DIN",
+          "at": [
+            1350,
+            550
+          ]
+        },
+        {
+          "net": "GND",
+          "at": [
+            1450,
+            700
+          ]
+        }
+      ]
+    },
+    {
+      "name": "P06_RGB_A",
+      "title": "Per-key RGB A / 42 XL-1515RGBC-2812B LEDs in one serial chain",
+      "width": 1650,
+      "height": 1400,
+      "ports": [
+        {
+          "net": "5V_LED",
+          "at": [
+            50,
+            145
+          ]
+        },
+        {
+          "net": "GND",
+          "at": [
+            1580,
+            145
+          ]
+        },
+        {
+          "net": "RGB_A_DIN",
+          "at": [
+            80,
+            200
+          ]
+        }
+      ]
+    },
+    {
+      "name": "P07_RGB_B",
+      "title": "Per-key RGB B / 42 XL-1515RGBC-2812B LEDs in one serial chain",
+      "width": 1650,
+      "height": 1400,
+      "ports": [
+        {
+          "net": "5V_LED",
+          "at": [
+            50,
+            145
+          ]
+        },
+        {
+          "net": "GND",
+          "at": [
+            1580,
+            145
+          ]
+        },
+        {
+          "net": "RGB_B_DIN",
+          "at": [
+            80,
+            200
+          ]
+        }
+      ]
+    }
+  ],
+  "source": "Original library symbols, electric connection at PIN origin; same-page connections use physical wires only"
+}

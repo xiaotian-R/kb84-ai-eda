@@ -1,0 +1,126 @@
+{
+  "name": "N32H473_KB84_PCB_V1_5",
+  "owner_uuid": "ef0740cfed8157538ff9dfc7eca78454",
+  "creator_uuid": "ef0740cfed8157538ff9dfc7eca78454",
+  "created_at": "2026-11-30 16:22:10",
+  "updated_at": "2026-12-01",
+  "modifier_uuid": "ef0740cfed8157538ff9dfc7eca78454",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "d2d7f3aab8a9ce61",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "16f3d6952d059efb": {
+        "uuid": "16f3d6952d059efb",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "150ed0aa4c9f9c4c": {
+        "uuid": "150ed0aa4c9f9c4c",
+        "name": "Keyboard",
+        "board": "16f3d6952d059efb",
+        "source": "",
+        "version": "1796089758997",
+        "updateTime": 1796089758997
+      }
+    },
+    "sheets": {
+      "d2d7f3aab8a9ce61": {
+        "uuid": "d2d7f3aab8a9ce61",
+        "title": "P01_USB_INTERFACE",
+        "schematic_uuid": "150ed0aa4c9f9c4c",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796027514836",
+        "updateTime": 1796027514836
+      },
+      "f8f058db720d5ea0": {
+        "uuid": "f8f058db720d5ea0",
+        "title": "P02_POWER",
+        "schematic_uuid": "150ed0aa4c9f9c4c",
+        "zIndex": 2,
+        "source": "",
+        "version": "1796027514847",
+        "updateTime": 1796027514847
+      },
+      "0289355e6500e3f9": {
+        "uuid": "0289355e6500e3f9",
+        "title": "P03_MCU",
+        "schematic_uuid": "150ed0aa4c9f9c4c",
+        "zIndex": 3,
+        "source": "",
+        "version": "1796089758997",
+        "updateTime": 1796089758997
+      },
+      "026d63cb9c39316f": {
+        "uuid": "026d63cb9c39316f",
+        "title": "P04_KEY_MATRIX",
+        "schematic_uuid": "150ed0aa4c9f9c4c",
+        "zIndex": 4,
+        "source": "",
+        "version": "1796027514901",
+        "updateTime": 1796027514901
+      },
+      "b75bed19998a7fa5": {
+        "uuid": "b75bed19998a7fa5",
+        "title": "P05_RGB_CONTROL",
+        "schematic_uuid": "150ed0aa4c9f9c4c",
+        "zIndex": 5,
+        "source": "",
+        "version": "1796027514934",
+        "updateTime": 1796027514934
+      },
+      "cd1a6e9a19c3e754": {
+        "uuid": "cd1a6e9a19c3e754",
+        "title": "P06_RGB_A",
+        "schematic_uuid": "150ed0aa4c9f9c4c",
+        "zIndex": 6,
+        "source": "",
+        "version": "1796027514955",
+        "updateTime": 1796027514955
+      },
+      "d492e777e96fbfd2": {
+        "uuid": "d492e777e96fbfd2",
+        "title": "P07_RGB_B",
+        "schematic_uuid": "150ed0aa4c9f9c4c",
+        "zIndex": 7,
+        "source": "",
+        "version": "1796027514989",
+        "updateTime": 1796027514989
+      }
+    },
+    "pcbs": {
+      "8bf9f6eb056cf9d0": {
+        "uuid": "8bf9f6eb056cf9d0",
+        "title": "PCB1",
+        "board": "16f3d6952d059efb",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796130789772",
+        "updateTime": 1796130789772
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "ef0740cfed8157538ff9dfc7eca78454"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "d2d7f3aab8a9ce61",
+    "settings": {}
+  }
+}

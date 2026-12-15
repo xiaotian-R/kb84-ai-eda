@@ -1,0 +1,547 @@
+{
+  "note": "Original saved rule configuration with native values; retain native fields as given, including source rule-template label. The physical board has four copper layers.",
+  "rules": [
+    {
+      "id": "RULE_TEMPLATE",
+      "type": "RULE_TEMPLATE",
+      "value": {
+        "name": "JLCPCB Capability(Two Layers Board)"
+      }
+    },
+    {
+      "id": "[\"RULE\",\"SAFE\",\"copperThickness1oz\"]",
+      "type": "RULE",
+      "value": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "isForAll": "ALL",
+          "safeSpacing": [
+            {
+              "layerId": 1,
+              "isOpen": true,
+              "content": [
+                [
+                  4.0157
+                ],
+                [
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  10,
+                  10,
+                  10,
+                  10,
+                  10,
+                  10,
+                  10,
+                  10
+                ],
+                [
+                  11.811,
+                  6,
+                  6,
+                  6,
+                  6,
+                  6,
+                  6,
+                  10,
+                  6
+                ],
+                [
+                  6,
+                  6,
+                  6,
+                  6,
+                  6,
+                  6,
+                  6,
+                  10,
+                  11.811,
+                  6
+                ],
+                [
+                  6,
+                  6,
+                  6,
+                  6,
+                  6,
+                  6,
+                  6,
+                  10,
+                  6,
+                  6,
+                  6
+                ],
+                [
+                  11.8,
+                  11.8,
+                  11.8,
+                  11.8,
+                  11.8,
+                  11.8,
+                  11.8,
+                  10,
+                  11.8,
+                  11.8,
+                  11.8
+                ],
+                [
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929,
+                  10,
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929
+                ]
+              ],
+              "columnNames": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"SAFE\",\"copperThickness2oz\"]",
+      "type": "RULE",
+      "value": {
+        "ruleState": "NORMAL",
+        "ruleContext": {
+          "unit": "mm",
+          "isForAll": "ALL",
+          "safeSpacing": [
+            {
+              "layerId": 1,
+              "isOpen": true,
+              "content": [
+                [
+                  7.9921
+                ],
+                [
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  10,
+                  10,
+                  10,
+                  10,
+                  10,
+                  10,
+                  10,
+                  10
+                ],
+                [
+                  11.811,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  10,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  10,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  5.9843,
+                  10,
+                  5.9843,
+                  5.9843,
+                  5.9843
+                ],
+                [
+                  11.811,
+                  11.811,
+                  11.811,
+                  11.811,
+                  11.811,
+                  11.811,
+                  11.811,
+                  10,
+                  11.811,
+                  11.811,
+                  11.811
+                ],
+                [
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929,
+                  10,
+                  6.929,
+                  6.929,
+                  6.929,
+                  6.929
+                ]
+              ],
+              "columnNames": []
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"OTHER\",\"otherClearance\"]",
+      "type": "RULE",
+      "value": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "deviceClearance": 0,
+          "thru2SmdClearance": 0,
+          "holeClearance": 11.811
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"CREEPAGE\",\"creepage\"]",
+      "type": "RULE",
+      "value": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "creepageDistance": 0,
+          "ignoreLayer": true
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"TRACK\",\"copperThickness1oz\"]",
+      "type": "RULE",
+      "value": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "track": {
+            "isOpen": true,
+            "content": [
+              {
+                "layerId": 1,
+                "stroMin": 5,
+                "stroDef": 10,
+                "stroMax": 100
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"TRACK\",\"copperThickness2oz\"]",
+      "type": "RULE",
+      "value": {
+        "ruleState": "NORMAL",
+        "ruleContext": {
+          "unit": "mm",
+          "track": {
+            "isOpen": true,
+            "content": [
+              {
+                "layerId": 1,
+                "stroMin": 7.9921,
+                "stroDef": 10,
+                "stroMax": 100
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"NET_LENGTH\",\"netLength\"]",
+      "type": "RULE",
+      "value": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "netLenMin": 0,
+          "netLenMax": 0
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"NET_LENGTH_TOLERANCE\",\"netLengthTolerance\"]",
+      "type": "RULE",
+      "value": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "netLengthTolerance": 1000
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"DIFFER_ENTAIL\",\"differentialPair\"]",
+      "type": "RULE",
+      "value": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "stroWidth": {
+            "isOpen": true,
+            "content": [
+              {
+                "layerId": 1,
+                "stroMin": 5,
+                "stroMax": 100,
+                "stroDef": 10
+              }
+            ]
+          },
+          "spacing": {
+            "isOpen": true,
+            "content": [
+              {
+                "layerId": 1,
+                "spacMin": 6,
+                "spacDef": 6
+              }
+            ]
+          },
+          "differPairLenTolerMax": 10,
+          "toleranceUnit": "mm"
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"BLIND\",\"blindVia\"]",
+      "type": "RULE",
+      "value": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "blinds": {
+            "content": []
+          }
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"RADIUS\",\"viaSize\"]",
+      "type": "RULE",
+      "value": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "minRadius": 10.826772,
+          "defRadius": 11.811024,
+          "maxRadius": 39.370079,
+          "minInner": 4.92126,
+          "defInner": 5.905512,
+          "maxInner": 19.685039
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"PLANE\",\"innerPlane\"]",
+      "type": "RULE",
+      "value": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "mulPad": {
+            "isOpen": true,
+            "content": [
+              {
+                "layerId": 1,
+                "connType": "DIVERGENCE",
+                "spoSpac": 10,
+                "spoWidth": 10,
+                "spoAng": 90
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"COPPER\",\"copperRegion\"]",
+      "type": "RULE",
+      "value": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "sglPad": {
+            "isOpen": true,
+            "content": [
+              {
+                "layerId": 1,
+                "connType": "DIVERGENCE",
+                "spoSpac": 10,
+                "spoWidth": 10,
+                "spoAng": 90
+              }
+            ]
+          },
+          "mulPad": {
+            "isOpen": true,
+            "content": [
+              {
+                "layerId": 1,
+                "connType": "DIVERGENCE",
+                "spoSpac": 10,
+                "spoWidth": 10,
+                "spoAng": 90
+              }
+            ]
+          },
+          "track": {
+            "isOpen": true,
+            "content": [
+              {
+                "layerId": 1,
+                "connType": "DIRECT"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"PASTE\",\"pasteMaskExpansion\"]",
+      "type": "RULE",
+      "value": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "padTopExpan": 0,
+          "padBotExpan": 0,
+          "testPointTopExpan": -1000,
+          "testPointBotExpan": -1000
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"SOLDER\",\"solderMaskExpansion\"]",
+      "type": "RULE",
+      "value": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "unit": "mm",
+          "padTopExpan": 2,
+          "padBotExpan": 2,
+          "viaTopExpan": -1000,
+          "viaBotExpan": -1000,
+          "testPointTopExpan": 2,
+          "testPointBotExpan": 2
+        }
+      }
+    },
+    {
+      "id": "[\"RULE\",\"AUTO_ROUTER\",\"Common\"]",
+      "type": "RULE",
+      "value": {
+        "ruleState": "DEFAULT",
+        "ruleContext": {
+          "routingCorner": "L45",
+          "isKeep": 1,
+          "viaQuantity": "LESS",
+          "routingEffectPriority": "COMPLETION_FIRST",
+          "layers": [
+            1,
+            2,
+            12
+          ],
+          "ignoreNets": []
+        }
+      }
+    }
+  ]
+}

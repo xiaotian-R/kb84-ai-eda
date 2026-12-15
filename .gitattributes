@@ -1,0 +1,24 @@
+# Keep hashes, UTF-16 exports, mixed EDA line endings and firmware bytes stable across hosts.
+* -text
+*.md diff
+*.c diff
+*.h diff
+*.py diff
+*.js diff
+*.mjs diff
+*.html diff
+*.mp4 binary
+*.gif binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.zip binary
+*.elf binary
+*.bin binary
+*.epcb2 -diff
+*.esch2 -diff
+*.epcb2 linguist-generated=true
+*.esch2 linguist-generated=true
+*.hex linguist-generated=true
+explorer/index.html linguist-generated=true
+firmware/kb84/gui/*.html linguist-generated=false

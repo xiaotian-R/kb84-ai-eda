@@ -1,0 +1,45 @@
+{
+  "sourceArchiveSha256": "f430302b1c5c85c8d42aed992e4eb7936dc7a484683a4c1fe5dba370e1afaa2a",
+  "projectFiles": {
+    "BOM.csv": "42c802debb671fb56ed7346e7b2ff226ac19a35701e8ff0761e8cb08cc858680",
+    "matrix_layout.json": "7a1c4931e5d70032e80a114a434e0f2b3543237c294f92181d16257382f82265",
+    "N32H473_KB84_PCB_V1_5.eprj3": "7ec541f7169e8933a92d863030456e2297209f0f2899e25d5632ad8a141fd6b0",
+    "netlist.json": "4d9c9088d6b08cdf66823de5f3776f4d3693e4b9eb69f8bb673b4abfae882b60",
+    "pcb/PCB1.epcb2": "8805912fc023358a7435ecc25ac76e2e53324968b2dc8419fc07405f2180e842",
+    "sch/Keyboard/Keyboard.ecfg": "bdc676af9d8ac65896fc67068c9d09671d102e7c864ed4c4051905d8234298c7",
+    "sch/Keyboard/Keyboard.evar": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sch/Keyboard/P01_USB_INTERFACE.esch2": "4afc0e5dba43ef24f6eedf54cce0e4a6b1e134864cb108516046f408e2b7c282",
+    "sch/Keyboard/P02_POWER.esch2": "14bcec8855f7e67f0b0cb5ea1c202b65b249217f3c47774be92c986a70fda6ad",
+    "sch/Keyboard/P03_MCU.esch2": "fcf5f9bdf6f89ece9cd8b8187d56ebc3418ee1c8c159b85322cb79d454b60f07",
+    "sch/Keyboard/P04_KEY_MATRIX.esch2": "cda16b0afda213ee037f16fcf4608134118a412e49c07ee9235a0523e9611e8f",
+    "sch/Keyboard/P05_RGB_CONTROL.esch2": "f043497753a045671f1d344f9344ced9ac68392c5c0cdefc2d3f9b09405b46b6",
+    "sch/Keyboard/P06_RGB_A.esch2": "4299aaa6f69cbf3d5216d46367d6920fb76e01da836db3c5159ec9967183ae3c",
+    "sch/Keyboard/P07_RGB_B.esch2": "f3e8cf860991fc69604b96630515a08db7595dbe58ac42bce3ddb667c992acf8"
+  },
+  "changedMetadata": {
+    "matrix_layout.json": [
+      "source_project",
+      "keys[*].source_file"
+    ],
+    "N32H473_KB84_PCB_V1_5.eprj3": [
+      "owner_uuid",
+      "creator_uuid",
+      "modifier_uuid",
+      "profile.owner.uuid"
+    ]
+  },
+  "unchangedFiles": [
+    "BOM.csv",
+    "netlist.json",
+    "pcb/PCB1.epcb2",
+    "sch/Keyboard/Keyboard.ecfg",
+    "sch/Keyboard/Keyboard.evar",
+    "sch/Keyboard/P01_USB_INTERFACE.esch2",
+    "sch/Keyboard/P02_POWER.esch2",
+    "sch/Keyboard/P03_MCU.esch2",
+    "sch/Keyboard/P04_KEY_MATRIX.esch2",
+    "sch/Keyboard/P05_RGB_CONTROL.esch2",
+    "sch/Keyboard/P06_RGB_A.esch2",
+    "sch/Keyboard/P07_RGB_B.esch2"
+  ]
+}

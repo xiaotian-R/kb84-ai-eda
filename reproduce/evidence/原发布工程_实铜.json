@@ -1,0 +1,64 @@
+{
+  "pcbSha256": "8805912fc023358a7435ecc25ac76e2e53324968b2dc8419fc07405f2180e842",
+  "tracks": 5330,
+  "bendViolations": 0,
+  "below135WithinTolerance": 0,
+  "unresolvedContacts": 0,
+  "centerCounts": {
+    "CENTERED_TRACK": 1015,
+    "MERGED_PAD_CENTERED": 4,
+    "NO_CONNECT": 13,
+    "VIA_PAD_CONTACT_ANCHORED": 4
+  },
+  "directContacts": [
+    [
+      "SW42",
+      "1"
+    ],
+    [
+      "U1",
+      "49"
+    ],
+    [
+      "U3",
+      "2"
+    ],
+    [
+      "U5",
+      "2"
+    ]
+  ],
+  "ordinaryOffCenter": 0,
+  "passiveCrossings": 0,
+  "socketAndButtonCrossings": 0,
+  "socketAndButtonsInspected": 86,
+  "connectedNamedNets": 222,
+  "ledAndDecouplingPairs": 84,
+  "exposedPadVias": 9,
+  "planesPassed": true,
+  "crystal": {
+    "passed": true,
+    "envelopeBoundsMm": [
+      133.4000436896,
+      11.449927493799999,
+      138.9999562896,
+      15.150072493799998
+    ],
+    "topHseNets": [
+      "$7N32",
+      "$7N33",
+      "$7N34"
+    ],
+    "l2ReferenceTargetAreaMm2": 20.649804829537143,
+    "l2RawMissingAreaMm2": 0.0,
+    "l2MissingBeyondDocumentedCurveSagMm2": 0.0,
+    "curveSagAllowanceMm": 0.0002,
+    "l3SavedPourOverlapMm2": 0.0,
+    "l3Keepouts": [
+      "0504ce89c504ffb1"
+    ],
+    "issues": []
+  },
+  "sourceUnchanged": true,
+  "pass": true
+}

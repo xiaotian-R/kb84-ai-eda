@@ -1,0 +1,2735 @@
+{
+  "coordinates": "All *Mm positions in millimetres, top view origin top-left, +X right +Y down. Native record paths are MIL and +Y up; a separate sheet contains every switch hole.",
+  "outlineMm": {
+    "width": 316,
+    "height": 140,
+    "cornerRadius": 3
+  },
+  "keyPitchMm": 19.05,
+  "mountingHoles": [
+    {
+      "centerMm": [
+        3.5,
+        4.0
+      ],
+      "diameterMm": 2.2
+    },
+    {
+      "centerMm": [
+        100.0,
+        4.0
+      ],
+      "diameterMm": 2.2
+    },
+    {
+      "centerMm": [
+        312.5,
+        4.0
+      ],
+      "diameterMm": 2.2
+    },
+    {
+      "centerMm": [
+        3.5,
+        70.0
+      ],
+      "diameterMm": 2.2
+    },
+    {
+      "centerMm": [
+        312.5,
+        70.0
+      ],
+      "diameterMm": 2.2
+    },
+    {
+      "centerMm": [
+        3.5,
+        136.0
+      ],
+      "diameterMm": 2.2
+    },
+    {
+      "centerMm": [
+        215.15,
+        136.0
+      ],
+      "diameterMm": 2.2
+    },
+    {
+      "centerMm": [
+        312.5,
+        136.0
+      ],
+      "diameterMm": 2.2
+    }
+  ],
+  "stabilizerHoles": [
+    {
+      "centerMm": [
+        260.4,
+        41.575
+      ],
+      "diameterMm": 3.05
+    },
+    {
+      "centerMm": [
+        260.4,
+        56.815
+      ],
+      "diameterMm": 4.0
+    },
+    {
+      "centerMm": [
+        284.2,
+        41.575
+      ],
+      "diameterMm": 3.05
+    },
+    {
+      "centerMm": [
+        284.2,
+        56.815
+      ],
+      "diameterMm": 4.0
+    },
+    {
+      "centerMm": [
+        258.01875,
+        79.675
+      ],
+      "diameterMm": 3.05
+    },
+    {
+      "centerMm": [
+        258.01875,
+        94.915
+      ],
+      "diameterMm": 4.0
+    },
+    {
+      "centerMm": [
+        281.81875,
+        79.675
+      ],
+      "diameterMm": 3.05
+    },
+    {
+      "centerMm": [
+        281.81875,
+        94.915
+      ],
+      "diameterMm": 4.0
+    },
+    {
+      "centerMm": [
+        15.13125,
+        98.725
+      ],
+      "diameterMm": 3.05
+    },
+    {
+      "centerMm": [
+        15.13125,
+        113.965
+      ],
+      "diameterMm": 4.0
+    },
+    {
+      "centerMm": [
+        38.93125,
+        98.725
+      ],
+      "diameterMm": 3.05
+    },
+    {
+      "centerMm": [
+        38.93125,
+        113.965
+      ],
+      "diameterMm": 4.0
+    },
+    {
+      "centerMm": [
+        86.56875,
+        117.775
+      ],
+      "diameterMm": 3.05
+    },
+    {
+      "centerMm": [
+        86.56875,
+        133.015
+      ],
+      "diameterMm": 4.0
+    },
+    {
+      "centerMm": [
+        186.56875,
+        117.775
+      ],
+      "diameterMm": 3.05
+    },
+    {
+      "centerMm": [
+        186.56875,
+        133.015
+      ],
+      "diameterMm": 4.0
+    }
+  ],
+  "fiducialLands": [
+    {
+      "label": "FID1_1",
+      "centerMm": [
+        8.0,
+        8.0
+      ],
+      "layerId": 1,
+      "net": "",
+      "padType": "ELLIPSE",
+      "widthMm": 1.0,
+      "heightMm": 1.0
+    },
+    {
+      "label": "FID1_2",
+      "centerMm": [
+        8.0,
+        8.0
+      ],
+      "layerId": 2,
+      "net": "",
+      "padType": "ELLIPSE",
+      "widthMm": 1.0,
+      "heightMm": 1.0
+    },
+    {
+      "label": "FID2_1",
+      "centerMm": [
+        308.0,
+        8.0
+      ],
+      "layerId": 1,
+      "net": "",
+      "padType": "ELLIPSE",
+      "widthMm": 1.0,
+      "heightMm": 1.0
+    },
+    {
+      "label": "FID2_2",
+      "centerMm": [
+        308.0,
+        8.0
+      ],
+      "layerId": 2,
+      "net": "",
+      "padType": "ELLIPSE",
+      "widthMm": 1.0,
+      "heightMm": 1.0
+    },
+    {
+      "label": "FID3_1",
+      "centerMm": [
+        308.0,
+        132.0
+      ],
+      "layerId": 1,
+      "net": "",
+      "padType": "ELLIPSE",
+      "widthMm": 1.0,
+      "heightMm": 1.0
+    },
+    {
+      "label": "FID3_2",
+      "centerMm": [
+        308.0,
+        132.0
+      ],
+      "layerId": 2,
+      "net": "",
+      "padType": "ELLIPSE",
+      "widthMm": 1.0,
+      "heightMm": 1.0
+    }
+  ],
+  "testPads": [
+    {
+      "label": "TP_VBUS",
+      "centerMm": [
+        167.0,
+        16.5
+      ],
+      "layerId": 1,
+      "net": "VBUS_RAW",
+      "padType": "ELLIPSE",
+      "widthMm": 1.2,
+      "heightMm": 1.2
+    },
+    {
+      "label": "TP_5V_SYS",
+      "centerMm": [
+        174.0,
+        16.5
+      ],
+      "layerId": 1,
+      "net": "5V_SYS",
+      "padType": "ELLIPSE",
+      "widthMm": 1.2,
+      "heightMm": 1.2
+    },
+    {
+      "label": "TP_3V3",
+      "centerMm": [
+        181.0,
+        16.5
+      ],
+      "layerId": 1,
+      "net": "+3V3",
+      "padType": "ELLIPSE",
+      "widthMm": 1.2,
+      "heightMm": 1.2
+    },
+    {
+      "label": "TP_5V_LED",
+      "centerMm": [
+        188.0,
+        16.5
+      ],
+      "layerId": 1,
+      "net": "5V_LED",
+      "padType": "ELLIPSE",
+      "widthMm": 1.2,
+      "heightMm": 1.2
+    },
+    {
+      "label": "TP_GND",
+      "centerMm": [
+        195.0,
+        16.5
+      ],
+      "layerId": 1,
+      "net": "GND",
+      "padType": "ELLIPSE",
+      "widthMm": 1.2,
+      "heightMm": 1.2
+    }
+  ],
+  "layerNumberMap": {
+    "1": "L1 Top",
+    "15": "L2 GND",
+    "16": "L3 5V_LED and signal bridges",
+    "2": "L4 Bottom"
+  },
+  "nativeDesignStack": [
+    {
+      "id": 3,
+      "material": null,
+      "thickness": 0,
+      "permittivity": null,
+      "lossTangent": null,
+      "isKeepIsland": true,
+      "zIndex": 1
+    },
+    {
+      "id": 7,
+      "material": null,
+      "thickness": 0,
+      "permittivity": null,
+      "lossTangent": null,
+      "isKeepIsland": true,
+      "zIndex": 2
+    },
+    {
+      "id": 5,
+      "material": "",
+      "thickness": 0.394,
+      "permittivity": 3.3,
+      "lossTangent": 0.02,
+      "isKeepIsland": true,
+      "zIndex": 3
+    },
+    {
+      "id": 6,
+      "material": "",
+      "thickness": 0.394,
+      "permittivity": 3.3,
+      "lossTangent": 0.02,
+      "isKeepIsland": true,
+      "zIndex": 10000
+    },
+    {
+      "id": 8,
+      "material": null,
+      "thickness": 0,
+      "permittivity": null,
+      "lossTangent": null,
+      "isKeepIsland": true,
+      "zIndex": 10001
+    },
+    {
+      "id": 4,
+      "material": null,
+      "thickness": 0,
+      "permittivity": null,
+      "lossTangent": null,
+      "isKeepIsland": true,
+      "zIndex": 10002
+    },
+    {
+      "id": 1,
+      "material": "Copper",
+      "thickness": 1.377953,
+      "permittivity": 0,
+      "lossTangent": 0,
+      "isKeepIsland": false,
+      "zIndex": 1000
+    },
+    {
+      "id": 361,
+      "material": "7628",
+      "thickness": 8.283465,
+      "permittivity": 4.4,
+      "lossTangent": 0.02,
+      "isKeepIsland": false,
+      "zIndex": 1001
+    },
+    {
+      "id": 15,
+      "material": "Copper",
+      "thickness": 0.598425,
+      "permittivity": 0,
+      "lossTangent": 0,
+      "isKeepIsland": false,
+      "zIndex": 2000
+    },
+    {
+      "id": 362,
+      "material": "FR4 core",
+      "thickness": 41.929134,
+      "permittivity": 4.6,
+      "lossTangent": 0.02,
+      "isKeepIsland": false,
+      "zIndex": 2001
+    },
+    {
+      "id": 16,
+      "material": "Copper",
+      "thickness": 0.598425,
+      "permittivity": 0,
+      "lossTangent": 0,
+      "isKeepIsland": false,
+      "zIndex": 3000
+    },
+    {
+      "id": 363,
+      "material": "7628",
+      "thickness": 8.283465,
+      "permittivity": 4.4,
+      "lossTangent": 0.02,
+      "isKeepIsland": false,
+      "zIndex": 3001
+    },
+    {
+      "id": 2,
+      "material": "Copper",
+      "thickness": 1.377953,
+      "permittivity": 0,
+      "lossTangent": 0,
+      "isKeepIsland": false,
+      "zIndex": 9000
+    }
+  ],
+  "stackThicknessFieldUnit": "mil",
+  "boardKeepoutsNativeMilYUp": [
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          137.795276,
+          -157.480315,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          137.795276,
+          -157.480315,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          137.795276,
+          -157.480315,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          137.795276,
+          -157.480315,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          3937.007874,
+          -157.480315,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          3937.007874,
+          -157.480315,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          3937.007874,
+          -157.480315,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          3937.007874,
+          -157.480315,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          12303.149606,
+          -157.480315,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          12303.149606,
+          -157.480315,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          12303.149606,
+          -157.480315,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          12303.149606,
+          -157.480315,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          137.795276,
+          -2755.905512,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          137.795276,
+          -2755.905512,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          137.795276,
+          -2755.905512,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          137.795276,
+          -2755.905512,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          12303.149606,
+          -2755.905512,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          12303.149606,
+          -2755.905512,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          12303.149606,
+          -2755.905512,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          12303.149606,
+          -2755.905512,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          137.795276,
+          -5354.330709,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          137.795276,
+          -5354.330709,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          137.795276,
+          -5354.330709,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          137.795276,
+          -5354.330709,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          8470.472441,
+          -5354.330709,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          8470.472441,
+          -5354.330709,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          8470.472441,
+          -5354.330709,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          8470.472441,
+          -5354.330709,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          12303.149606,
+          -5354.330709,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          12303.149606,
+          -5354.330709,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          12303.149606,
+          -5354.330709,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "COMPONENT",
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          12303.149606,
+          -5354.330709,
+          118.110236
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          10251.968504,
+          -1636.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          10251.968504,
+          -1636.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          10251.968504,
+          -1636.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          10251.968504,
+          -1636.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          10251.968504,
+          -2236.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          10251.968504,
+          -2236.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          10251.968504,
+          -2236.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          10251.968504,
+          -2236.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          11188.976378,
+          -1636.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          11188.976378,
+          -1636.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          11188.976378,
+          -1636.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          11188.976378,
+          -1636.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          11188.976378,
+          -2236.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          11188.976378,
+          -2236.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          11188.976378,
+          -2236.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          11188.976378,
+          -2236.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER"
+      ],
+      "path": [
+        [
+          "R",
+          10212.598425,
+          -2197.440945,
+          1015.748031,
+          78.740157,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          10158.218504,
+          -3136.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          10158.218504,
+          -3136.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          10158.218504,
+          -3136.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          10158.218504,
+          -3136.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          10158.218504,
+          -3736.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          10158.218504,
+          -3736.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          10158.218504,
+          -3736.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          10158.218504,
+          -3736.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          11095.226378,
+          -3136.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          11095.226378,
+          -3136.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          11095.226378,
+          -3136.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          11095.226378,
+          -3136.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          11095.226378,
+          -3736.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          11095.226378,
+          -3736.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          11095.226378,
+          -3736.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          11095.226378,
+          -3736.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER"
+      ],
+      "path": [
+        [
+          "R",
+          10118.848425,
+          -3697.440945,
+          1015.748031,
+          78.740157,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          595.718504,
+          -3886.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          595.718504,
+          -3886.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          595.718504,
+          -3886.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          595.718504,
+          -3886.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          595.718504,
+          -4486.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          595.718504,
+          -4486.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          595.718504,
+          -4486.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          595.718504,
+          -4486.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          1532.726378,
+          -3886.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          1532.726378,
+          -3886.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          1532.726378,
+          -3886.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          1532.726378,
+          -3886.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          1532.726378,
+          -4486.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          1532.726378,
+          -4486.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          1532.726378,
+          -4486.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          1532.726378,
+          -4486.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER"
+      ],
+      "path": [
+        [
+          "R",
+          556.348425,
+          -4447.440945,
+          1015.748031,
+          78.740157,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          3408.218504,
+          -4636.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          3408.218504,
+          -4636.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          3408.218504,
+          -4636.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          3408.218504,
+          -4636.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          3408.218504,
+          -5236.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          3408.218504,
+          -5236.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          3408.218504,
+          -5236.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          3408.218504,
+          -5236.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          7345.226378,
+          -4636.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          7345.226378,
+          -4636.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          7345.226378,
+          -4636.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          7345.226378,
+          -4636.811024,
+          79.724409
+        ]
+      ]
+    },
+    {
+      "layerId": 1,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          7345.226378,
+          -5236.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          7345.226378,
+          -5236.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 15,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          7345.226378,
+          -5236.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "CIRCLE",
+          7345.226378,
+          -5236.811024,
+          98.425197
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "VIA",
+        "TRACK",
+        "FILL",
+        "COPPER"
+      ],
+      "path": [
+        [
+          "R",
+          3368.848425,
+          -5197.440945,
+          4015.748031,
+          78.740157,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "layerId": 16,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "TRACK",
+        "COPPER",
+        "PLANE"
+      ],
+      "path": [
+        [
+          "R",
+          5251.968503937008,
+          -450.7834645669291,
+          220.47244094488167,
+          145.67716535433073,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "layerId": 2,
+      "name": "PROHIBIT",
+      "regionType": "PROHIBIT",
+      "prohibitType": [
+        "TRACK"
+      ],
+      "path": [
+        [
+          "R",
+          5251.968503937008,
+          -450.7834645669291,
+          220.47244094488167,
+          145.67716535433073,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "u1EPviaPatternMm": [
+    {
+      "centerMm": [
+        144.50000000119996,
+        13.000000009599999
+      ],
+      "diameterMm": 0.5999999937999999,
+      "drillMm": 0.3000000096
+    },
+    {
+      "centerMm": [
+        147.49999999559998,
+        13.000000009599999
+      ],
+      "diameterMm": 0.5999999937999999,
+      "drillMm": 0.3000000096
+    },
+    {
+      "centerMm": [
+        145.99999999839997,
+        14.500000006799999
+      ],
+      "diameterMm": 0.5999999937999999,
+      "drillMm": 0.3000000096
+    },
+    {
+      "centerMm": [
+        145.99999999839997,
+        11.5000000124
+      ],
+      "diameterMm": 0.5999999937999999,
+      "drillMm": 0.3000000096
+    },
+    {
+      "centerMm": [
+        147.5,
+        14.5
+      ],
+      "diameterMm": 0.5999999937999999,
+      "drillMm": 0.3000000096
+    },
+    {
+      "centerMm": [
+        144.7,
+        14.299999999999999
+      ],
+      "diameterMm": 0.5999999937999999,
+      "drillMm": 0.3000000096
+    },
+    {
+      "centerMm": [
+        146.1,
+        12.9
+      ],
+      "diameterMm": 0.5999999937999999,
+      "drillMm": 0.3000000096
+    },
+    {
+      "centerMm": [
+        144.65,
+        11.45
+      ],
+      "diameterMm": 0.5999999937999999,
+      "drillMm": 0.3000000096
+    },
+    {
+      "centerMm": [
+        147.6,
+        11.3
+      ],
+      "diameterMm": 0.5999999937999999,
+      "drillMm": 0.3000000096
+    }
+  ],
+  "usbBuiltInMechanicalFeaturesCAM_Y_UP": {
+    "PTH": [
+      {
+        "ref": "J1",
+        "recordId": "e64",
+        "pad": "3",
+        "centerMm": [
+          162.3200320014,
+          -1.9849425884000003
+        ],
+        "diameterMm": 0.5999987999999999,
+        "lengthMm": 1.3999972,
+        "endsMm": [
+          [
+            162.3200320014,
+            -1.5849433884000002
+          ],
+          [
+            162.3200320014,
+            -2.3849417884000004
+          ]
+        ],
+        "kind": "pad"
+      },
+      {
+        "ref": "J1",
+        "recordId": "e65",
+        "pad": "4",
+        "centerMm": [
+          153.6799680014,
+          -1.9849425883999987
+        ],
+        "diameterMm": 0.5999987999999999,
+        "lengthMm": 1.3999972,
+        "endsMm": [
+          [
+            153.6799680014,
+            -1.5849433883999986
+          ],
+          [
+            153.6799680014,
+            -2.384941788399999
+          ]
+        ],
+        "kind": "pad"
+      },
+      {
+        "ref": "J1",
+        "recordId": "e66",
+        "pad": "2",
+        "centerMm": [
+          153.6799680014,
+          -6.165020588399999
+        ],
+        "diameterMm": 0.5999987999999999,
+        "lengthMm": 1.6999966,
+        "endsMm": [
+          [
+            153.6799680014,
+            -5.615021688399999
+          ],
+          [
+            153.6799680014,
+            -6.715019488399999
+          ]
+        ],
+        "kind": "pad"
+      },
+      {
+        "ref": "J1",
+        "recordId": "e67",
+        "pad": "1",
+        "centerMm": [
+          162.3200320014,
+          -6.1650205884
+        ],
+        "diameterMm": 0.5999987999999999,
+        "lengthMm": 1.6999966,
+        "endsMm": [
+          [
+            162.3200320014,
+            -5.6150216884
+          ],
+          [
+            162.3200320014,
+            -6.7150194884
+          ]
+        ],
+        "kind": "pad"
+      }
+    ],
+    "NPTH": [
+      {
+        "ref": "J1",
+        "recordId": "e62",
+        "centerMm": [
+          160.89001200139998,
+          -5.634922588399999
+        ],
+        "diameterMm": 0.700024,
+        "lengthMm": 0.700024,
+        "endsMm": [
+          [
+            160.89001200139998,
+            -5.634922588399999
+          ],
+          [
+            160.89001200139998,
+            -5.634922588399999
+          ]
+        ],
+        "kind": "multi_fill_cutout"
+      },
+      {
+        "ref": "J1",
+        "recordId": "e63",
+        "centerMm": [
+          155.10998800139998,
+          -5.634922588399999
+        ],
+        "diameterMm": 0.700024,
+        "lengthMm": 0.700024,
+        "endsMm": [
+          [
+            155.10998800139998,
+            -5.634922588399999
+          ],
+          [
+            155.10998800139998,
+            -5.634922588399999
+          ]
+        ],
+        "kind": "multi_fill_cutout"
+      }
+    ]
+  }
+}

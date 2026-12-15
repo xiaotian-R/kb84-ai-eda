@@ -1,0 +1,836 @@
+{
+  "saved_angles.json": {
+    "status": "PASS_NO_RIGHT_OR_ACUTE_TWO_ARM_TURNS",
+    "sourceSha256": "8805912fc023358a7435ecc25ac76e2e53324968b2dc8419fc07405f2180e842",
+    "method": {
+      "numericContactToleranceMm": 1e-05,
+      "angleToleranceDeg": 0.05,
+      "interiorAngleDefinition": "Angle between two outward physical rays; 180 means straight, 135 means a 45-degree path deflection.",
+      "branchPolicy": "A degree>=3 node is not assigned an arbitrary incoming/outgoing route. Its arm angles are reported separately.",
+      "overlapPolicy": "Same-direction coincident rays collapse. Native LINE start/end has no electrical travel direction; collinear overlap alone cannot prove physical backtracking.",
+      "anchorPolicy": "Same-net pad/via copper envelopes are reported separately; they are not silently counted as acceptable bends.",
+      "limits": [
+        "FILL/POURED are copper areas, not an ordered trace path; their polygon corners are not track-turn violations.",
+        "Copper-only offset contacts have no unique centreline node and require the separate review list.",
+        "No native DRC, impedance or manufacturing approval is inferred from an angle pass."
+      ]
+    },
+    "summary": {
+      "tracks": 5330,
+      "activeCopperLayers": [
+        1,
+        2,
+        15,
+        16
+      ],
+      "trueTwoArmViolations": 0,
+      "unanchoredObtuseBendsBelow135": 0,
+      "branchNodes": 232,
+      "embeddedTurns": 1991,
+      "acceptableBends": 1853,
+      "straightNodes": 94,
+      "collinearOverlapPairs": 109,
+      "legacySameDirectionPairs": 110,
+      "copperOnlyContactPairs": 2749,
+      "unanchoredOffsetContactsRequiringReview": 0,
+      "tinySegments": 0,
+      "unsupported": 0
+    }
+  },
+  "saved_centers.json": {
+    "status": "PASS",
+    "sourceSha256": "8805912fc023358a7435ecc25ac76e2e53324968b2dc8419fc07405f2180e842",
+    "toleranceMm": 0.003,
+    "afterCounts": {
+      "CENTERED_TRACK": 1015,
+      "MERGED_PAD_CENTERED": 4,
+      "NO_CONNECT": 13,
+      "VIA_PAD_CONTACT_ANCHORED": 4
+    },
+    "fixedAnchorOrNoTerminalExceptions": [
+      {
+        "ref": "SW42",
+        "numbers": [
+          "1"
+        ],
+        "ids": [
+          "b645003fd7aef0b7e21"
+        ],
+        "net": "COL12",
+        "layer": 2,
+        "center": [
+          221.2399040014,
+          62.54500000499999
+        ],
+        "merged": false,
+        "state": "VIA_PAD_CONTACT_ANCHORED",
+        "contactIds": [
+          "4dc49db7d87a114b"
+        ],
+        "reason": "Existing same-net via/pad copper contact is not moved or given a redundant center stub."
+      },
+      {
+        "ref": "U1",
+        "numbers": [
+          "49"
+        ],
+        "ids": [
+          "003f41c8d9fbd471e55"
+        ],
+        "net": "GND",
+        "layer": 1,
+        "center": [
+          145.99999999839997,
+          13.000000009599999
+        ],
+        "merged": false,
+        "state": "VIA_PAD_CONTACT_ANCHORED",
+        "contactIds": [
+          "be95cb165e8bd3c7",
+          "97c7eb33a1ac5f5a",
+          "5ff0fa50efa955a1",
+          "96225dca71b1b2c0",
+          "1bf747ba7386e4dd",
+          "076c0f69554267e4",
+          "951a6c488dba946a",
+          "1d2c269e7b31e8eb",
+          "e6934d3fc2f40cd4"
+        ],
+        "reason": "Existing same-net via/pad copper contact is not moved or given a redundant center stub."
+      },
+      {
+        "ref": "U3",
+        "numbers": [
+          "2"
+        ],
+        "ids": [
+          "a7aeb2c47606bcffe8"
+        ],
+        "net": "GND",
+        "layer": 1,
+        "center": [
+          169.649990011,
+          8.000000001999998
+        ],
+        "merged": false,
+        "state": "VIA_PAD_CONTACT_ANCHORED",
+        "contactIds": [
+          "7d480b49425a94bc"
+        ],
+        "reason": "Existing same-net via/pad copper contact is not moved or given a redundant center stub."
+      },
+      {
+        "ref": "U5",
+        "numbers": [
+          "2"
+        ],
+        "ids": [
+          "6456333da49a1e5be8"
+        ],
+        "net": "GND",
+        "layer": 1,
+        "center": [
+          187.6499900028,
+          8.000000001999998
+        ],
+        "merged": false,
+        "state": "VIA_PAD_CONTACT_ANCHORED",
+        "contactIds": [
+          "3701b4d4275cb705"
+        ],
+        "reason": "Existing same-net via/pad copper contact is not moved or given a redundant center stub."
+      }
+    ],
+    "limits": [
+      "PASS describes safety of the applied local edits; allTargetsCentered and centerExitCoverage separately report residual constraints.",
+      "Via-pad contacts and coincident branch endpoints remain anchored; no redundant center stub is forced.",
+      "OFFSET_THROUGH_TRACK and geometrically constrained terminals require explicit review if exact centerline departure is mandatory.",
+      "No SPICE/current-density simulation, native repour or full-board DRC occurs here. Final native and CAM checks remain required."
+    ]
+  },
+  "new_cam_audit.json": {
+    "status": "PASS",
+    "pcbSha256": "8805912fc023358a7435ecc25ac76e2e53324968b2dc8419fc07405f2180e842",
+    "scope": "V1_5_NEW_POWER_FILL_LED_FLASH_EP_DRILL_ACTUAL_CAM",
+    "powerCopperGroups": [
+      {
+        "group": "U3 VIN",
+        "net": "VBUS_RAW",
+        "actualFillRegions": [
+          {
+            "nativeFillId": "c54d6562bf5b1719",
+            "objectIndex": 3,
+            "areaMm2": 3.604080273550005,
+            "maxGeometryErrorMm": 6.404186986015894e-06
+          }
+        ],
+        "actualPadFlashes": [
+          {
+            "refPin": "U3.1",
+            "objectIndex": 617,
+            "primitiveTypes": [
+              "Rectangle"
+            ],
+            "centerMmYUp": [
+              169.64999,
+              -7.05004
+            ],
+            "boundsMmYUp": [
+              169.09999,
+              -7.35004,
+              170.19999,
+              -6.75004
+            ],
+            "maxGeometryErrorMm": 1.263615857935962e-06
+          },
+          {
+            "refPin": "C202.1",
+            "objectIndex": 305,
+            "primitiveTypes": [
+              "Rectangle"
+            ],
+            "centerMmYUp": [
+              168.70002,
+              -7.05
+            ],
+            "boundsMmYUp": [
+              168.30002,
+              -7.5,
+              169.10002,
+              -6.6
+            ],
+            "maxGeometryErrorMm": 4.875551895924689e-06
+          }
+        ],
+        "singleActualCopperComponent": true,
+        "connectedAreaMm2": 3.605931624967369
+      },
+      {
+        "group": "U3 VOUT / U4 VIN",
+        "net": "$6N2",
+        "actualFillRegions": [
+          {
+            "nativeFillId": "7e3eb8ee2d8ac286",
+            "objectIndex": 1,
+            "areaMm2": 12.947207579350014,
+            "maxGeometryErrorMm": 6.645469873313694e-06
+          },
+          {
+            "nativeFillId": "7a7f2ddc1ff70629",
+            "objectIndex": 0,
+            "areaMm2": 3.4744880542499934,
+            "maxGeometryErrorMm": 6.808257863985627e-06
+          }
+        ],
+        "actualPadFlashes": [
+          {
+            "refPin": "U3.6",
+            "objectIndex": 618,
+            "primitiveTypes": [
+              "Rectangle"
+            ],
+            "centerMmYUp": [
+              172.35000999999997,
+              -7.05004
+            ],
+            "boundsMmYUp": [
+              171.80001,
+              -7.35004,
+              172.90001,
+              -6.75004
+            ],
+            "maxGeometryErrorMm": 1.263615857935962e-06
+          },
+          {
+            "refPin": "C203.1",
+            "objectIndex": 307,
+            "primitiveTypes": [
+              "Rectangle"
+            ],
+            "centerMmYUp": [
+              173.29998,
+              -7.05
+            ],
+            "boundsMmYUp": [
+              172.89998,
+              -7.5,
+              173.69998,
+              -6.6
+            ],
+            "maxGeometryErrorMm": 4.87889314486953e-06
+          },
+          {
+            "refPin": "C212.1",
+            "objectIndex": 813,
+            "primitiveTypes": [
+              "Rectangle"
+            ],
+            "centerMmYUp": [
+              172.35000000000002,
+              -4.90002
+            ],
+            "boundsMmYUp": [
+              171.9,
+              -5.30002,
+              172.79999999999998,
+              -4.500019999999999
+            ],
+            "maxGeometryErrorMm": 4.88364617522955e-06
+          },
+          {
+            "refPin": "C204.1",
+            "objectIndex": 309,
+            "primitiveTypes": [
+              "Rectangle"
+            ],
+            "centerMmYUp": [
+              177.50002,
+              -7.05
+            ],
+            "boundsMmYUp": [
+              177.10002,
+              -7.5,
+              177.90002,
+              -6.6
+            ],
+            "maxGeometryErrorMm": 4.8777138614015005e-06
+          },
+          {
+            "refPin": "U4.1",
+            "objectIndex": 625,
+            "primitiveTypes": [
+              "Rectangle"
+            ],
+            "centerMmYUp": [
+              178.67989999999998,
+              -7.05004
+            ],
+            "boundsMmYUp": [
+              178.1299,
+              -7.35004,
+              179.22990000000001,
+              -6.75004
+            ],
+            "maxGeometryErrorMm": 2.179008406262588e-06
+          }
+        ],
+        "singleActualCopperComponent": true,
+        "connectedAreaMm2": 16.44490751265002
+      },
+      {
+        "group": "U4 VOUT",
+        "net": "+3V3",
+        "actualFillRegions": [
+          {
+            "nativeFillId": "f6766ac8997e444c",
+            "objectIndex": 5,
+            "areaMm2": 9.443888678799985,
+            "maxGeometryErrorMm": 5.149256335547592e-06
+          }
+        ],
+        "actualPadFlashes": [
+          {
+            "refPin": "U4.5",
+            "objectIndex": 621,
+            "primitiveTypes": [
+              "Rectangle"
+            ],
+            "centerMmYUp": [
+              181.2801,
+              -7.05004
+            ],
+            "boundsMmYUp": [
+              180.7301,
+              -7.35004,
+              181.83010000000002,
+              -6.75004
+            ],
+            "maxGeometryErrorMm": 2.1901593065831104e-06
+          },
+          {
+            "refPin": "C205.1",
+            "objectIndex": 311,
+            "primitiveTypes": [
+              "Rectangle"
+            ],
+            "centerMmYUp": [
+              182.49998,
+              -7.05
+            ],
+            "boundsMmYUp": [
+              182.09998,
+              -7.5,
+              182.89998,
+              -6.6
+            ],
+            "maxGeometryErrorMm": 4.8891138288142325e-06
+          },
+          {
+            "refPin": "C213.1",
+            "objectIndex": 811,
+            "primitiveTypes": [
+              "Rectangle"
+            ],
+            "centerMmYUp": [
+              181.28,
+              -4.90002
+            ],
+            "boundsMmYUp": [
+              180.83,
+              -5.30002,
+              181.73,
+              -4.500019999999999
+            ],
+            "maxGeometryErrorMm": 4.88364617522955e-06
+          }
+        ],
+        "singleActualCopperComponent": true,
+        "connectedAreaMm2": 9.443888678799986
+      },
+      {
+        "group": "U5 VIN",
+        "net": "$6N2",
+        "actualFillRegions": [
+          {
+            "nativeFillId": "923de64e006578ff",
+            "objectIndex": 2,
+            "areaMm2": 3.614872985500004,
+            "maxGeometryErrorMm": 6.108700665174007e-06
+          }
+        ],
+        "actualPadFlashes": [
+          {
+            "refPin": "U5.1",
+            "objectIndex": 628,
+            "primitiveTypes": [
+              "Rectangle"
+            ],
+            "centerMmYUp": [
+              187.64999,
+              -7.05004
+            ],
+            "boundsMmYUp": [
+              187.09999,
+              -7.35004,
+              188.19999,
+              -6.75004
+            ],
+            "maxGeometryErrorMm": 1.256412274742652e-06
+          },
+          {
+            "refPin": "C206.1",
+            "objectIndex": 313,
+            "primitiveTypes": [
+              "Rectangle"
+            ],
+            "centerMmYUp": [
+              186.70002,
+              -7.05
+            ],
+            "boundsMmYUp": [
+              186.30002,
+              -7.5,
+              187.10002,
+              -6.6
+            ],
+            "maxGeometryErrorMm": 4.892455378232442e-06
+          }
+        ],
+        "singleActualCopperComponent": true,
+        "connectedAreaMm2": 3.616724336917366
+      },
+      {
+        "group": "U5 VOUT",
+        "net": "5V_LED",
+        "actualFillRegions": [
+          {
+            "nativeFillId": "cbc7b9cee1ef8c49",
+            "objectIndex": 4,
+            "areaMm2": 14.012702620599988,
+            "maxGeometryErrorMm": 5.475572734357578e-06
+          }
+        ],
+        "actualPadFlashes": [
+          {
+            "refPin": "U5.6",
+            "objectIndex": 629,
+            "primitiveTypes": [
+              "Rectangle"
+            ],
+            "centerMmYUp": [
+              190.35001,
+              -7.05004
+            ],
+            "boundsMmYUp": [
+              189.80001,
+              -7.35004,
+              190.90001,
+              -6.75004
+            ],
+            "maxGeometryErrorMm": 1.2564122996894482e-06
+          },
+          {
+            "refPin": "C208.1",
+            "objectIndex": 807,
+            "primitiveTypes": [
+              "Rectangle"
+            ],
+            "centerMmYUp": [
+              192.85,
+              -6.05
+            ],
+            "boundsMmYUp": [
+              192.174995,
+              -6.755,
+              193.525005,
+              -5.345
+            ],
+            "maxGeometryErrorMm": 4.39999999990448e-06
+          },
+          {
+            "refPin": "C209.1",
+            "objectIndex": 809,
+            "primitiveTypes": [
+              "Rectangle"
+            ],
+            "centerMmYUp": [
+              194.64999999999998,
+              -6.05
+            ],
+            "boundsMmYUp": [
+              193.974995,
+              -6.755,
+              195.325005,
+              -5.345
+            ],
+            "maxGeometryErrorMm": 4.39999999990448e-06
+          },
+          {
+            "refPin": "C211.1",
+            "objectIndex": 815,
+            "primitiveTypes": [
+              "Rectangle"
+            ],
+            "centerMmYUp": [
+              196.45,
+              -6.050000000000001
+            ],
+            "boundsMmYUp": [
+              196.0,
+              -6.45,
+              196.89999999999998,
+              -5.6499999999999995
+            ],
+            "maxGeometryErrorMm": 1.2041594394971052e-06
+          }
+        ],
+        "singleActualCopperComponent": true,
+        "connectedAreaMm2": 14.012702620599988
+      }
+    ],
+    "capacitorPhysicalOrder": [
+      {
+        "output": "U3.6",
+        "values": {
+          "C203": "1u",
+          "C212": "100n"
+        },
+        "padCenterDistancesMm": {
+          "C203": 0.9499700008421679,
+          "C212": 2.150020000023256
+        },
+        "allBulkBefore100n": true,
+        "meaning": "Physical proximity/order only; all capacitors remain electrically parallel."
+      },
+      {
+        "output": "U4.5",
+        "values": {
+          "C205": "4.7u",
+          "C213": "100n"
+        },
+        "padCenterDistancesMm": {
+          "C205": 1.2198800006557913,
+          "C213": 2.1500200023255602
+        },
+        "allBulkBefore100n": true,
+        "meaning": "Physical proximity/order only; all capacitors remain electrically parallel."
+      },
+      {
+        "output": "U5.6",
+        "values": {
+          "C208": "22u",
+          "C209": "22u",
+          "C211": "100n"
+        },
+        "padCenterDistancesMm": {
+          "C208": 2.692587974737313,
+          "C209": 4.414747331580804,
+          "C211": 6.181420387071235
+        },
+        "allBulkBefore100n": true,
+        "meaning": "Physical proximity/order only; all capacitors remain electrically parallel."
+      }
+    ],
+    "led9SupplyBridge": {
+      "widthMil": 32,
+      "lengthMm": 1.7210537238846406,
+      "bottomCopperVerified": true,
+      "platedDrillMm": 0.3,
+      "centerMmYDown": [
+        166.87508800140026,
+        37.09959477999989
+      ]
+    },
+    "u1EpPlatedDrills": {
+      "expectedCount": 9,
+      "actualCount": 9,
+      "matchedCount": 9,
+      "maxErrorMm": 1.2502802596401579e-08,
+      "pairs": [
+        {
+          "expected": {
+            "ref": "PCB",
+            "recordId": "076c0f69554267e4",
+            "centerMm": [
+              144.50000000119996,
+              -13.000000009599999
+            ],
+            "diameterMm": 0.3000000096,
+            "lengthMm": 0.3000000096,
+            "endsMm": [
+              [
+                144.50000000119996,
+                -13.000000009599999
+              ],
+              [
+                144.50000000119996,
+                -13.000000009599999
+              ]
+            ],
+            "kind": "via"
+          },
+          "actualIndex": 0,
+          "maxErrorMm": 9.674703929272147e-09
+        },
+        {
+          "expected": {
+            "ref": "PCB",
+            "recordId": "1bf747ba7386e4dd",
+            "centerMm": [
+              147.49999999559998,
+              -13.000000009599999
+            ],
+            "diameterMm": 0.3000000096,
+            "lengthMm": 0.3000000096,
+            "endsMm": [
+              [
+                147.49999999559998,
+                -13.000000009599999
+              ],
+              [
+                147.49999999559998,
+                -13.000000009599999
+              ]
+            ],
+            "kind": "via"
+          },
+          "actualIndex": 1,
+          "maxErrorMm": 1.0560311166443642e-08
+        },
+        {
+          "expected": {
+            "ref": "PCB",
+            "recordId": "e6934d3fc2f40cd4",
+            "centerMm": [
+              145.99999999839997,
+              -14.500000006799999
+            ],
+            "diameterMm": 0.3000000096,
+            "lengthMm": 0.3000000096,
+            "endsMm": [
+              [
+                145.99999999839997,
+                -14.500000006799999
+              ],
+              [
+                145.99999999839997,
+                -14.500000006799999
+              ]
+            ],
+            "kind": "via"
+          },
+          "actualIndex": 2,
+          "maxErrorMm": 9.600000017151444e-09
+        },
+        {
+          "expected": {
+            "ref": "PCB",
+            "recordId": "5ff0fa50efa955a1",
+            "centerMm": [
+              145.99999999839997,
+              -11.5000000124
+            ],
+            "diameterMm": 0.3000000096,
+            "lengthMm": 0.3000000096,
+            "endsMm": [
+              [
+                145.99999999839997,
+                -11.5000000124
+              ],
+              [
+                145.99999999839997,
+                -11.5000000124
+              ]
+            ],
+            "kind": "via"
+          },
+          "actualIndex": 3,
+          "maxErrorMm": 1.2502802596401579e-08
+        },
+        {
+          "expected": {
+            "ref": "PCB",
+            "recordId": "1d2c269e7b31e8eb",
+            "centerMm": [
+              147.5,
+              -14.5
+            ],
+            "diameterMm": 0.3000000096,
+            "lengthMm": 0.3000000096,
+            "endsMm": [
+              [
+                147.5,
+                -14.5
+              ],
+              [
+                147.5,
+                -14.5
+              ]
+            ],
+            "kind": "via"
+          },
+          "actualIndex": 4,
+          "maxErrorMm": 9.600000017151444e-09
+        },
+        {
+          "expected": {
+            "ref": "PCB",
+            "recordId": "951a6c488dba946a",
+            "centerMm": [
+              144.7,
+              -14.299999999999999
+            ],
+            "diameterMm": 0.3000000096,
+            "lengthMm": 0.3000000096,
+            "endsMm": [
+              [
+                144.7,
+                -14.299999999999999
+              ],
+              [
+                144.7,
+                -14.299999999999999
+              ]
+            ],
+            "kind": "via"
+          },
+          "actualIndex": 5,
+          "maxErrorMm": 9.600000017151444e-09
+        },
+        {
+          "expected": {
+            "ref": "PCB",
+            "recordId": "96225dca71b1b2c0",
+            "centerMm": [
+              146.1,
+              -12.9
+            ],
+            "diameterMm": 0.3000000096,
+            "lengthMm": 0.3000000096,
+            "endsMm": [
+              [
+                146.1,
+                -12.9
+              ],
+              [
+                146.1,
+                -12.9
+              ]
+            ],
+            "kind": "via"
+          },
+          "actualIndex": 6,
+          "maxErrorMm": 9.600000017151444e-09
+        },
+        {
+          "expected": {
+            "ref": "PCB",
+            "recordId": "97c7eb33a1ac5f5a",
+            "centerMm": [
+              144.65,
+              -11.45
+            ],
+            "diameterMm": 0.3000000096,
+            "lengthMm": 0.3000000096,
+            "endsMm": [
+              [
+                144.65,
+                -11.45
+              ],
+              [
+                144.65,
+                -11.45
+              ]
+            ],
+            "kind": "via"
+          },
+          "actualIndex": 7,
+          "maxErrorMm": 9.600000017151444e-09
+        },
+        {
+          "expected": {
+            "ref": "PCB",
+            "recordId": "be95cb165e8bd3c7",
+            "centerMm": [
+              147.6,
+              -11.3
+            ],
+            "diameterMm": 0.3000000096,
+            "lengthMm": 0.3000000096,
+            "endsMm": [
+              [
+                147.6,
+                -11.3
+              ],
+              [
+                147.6,
+                -11.3
+              ]
+            ],
+            "kind": "via"
+          },
+          "actualIndex": 8,
+          "maxErrorMm": 9.600000017151444e-09
+        }
+      ],
+      "primaryFile": "Drill_PTH_Through.DRL",
+      "fileSha256": "453940a12a5996cda482b604e7bb9746bdc71ad3c242753d4884156afdb00c02",
+      "parserWarnings": [
+        "<unknown>:25 \"G90\": G90 header statement found after end of header"
+      ],
+      "toleranceMm": 0.00051,
+      "epBoundsMmYUp": [
+        143.2000055984,
+        -15.799994409599998,
+        148.79999439839997,
+        -10.2000056096
+      ],
+      "allNativeEpViasGrounded": true
+    },
+    "limits": [
+      "Finite source/export geometry correspondence, not a whole-board copper-net or factory DFM audit.",
+      "Power order means actual pad proximity and a shared copper Region; capacitors are not in series.",
+      "No solder-mask, paste, via tenting, filled/capped via or assembly-process inference is made."
+    ]
+  }
+}

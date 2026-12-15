@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+kb84/build/
+kb84/backups/
+led1/*.elf
+led1/*.bin
+tools/jlink/Devices/
+*.FLM
+*.dll
+JLink_tool_adds_Nations_chip_*.zip
