@@ -106,6 +106,12 @@ def check_archive(path, digest, roots):
                 continue
             require(name in expected, f"{path.name}: unexpected file {name}")
             source = expected.pop(name)
+            # The live guide evolves. Pin the archived copy to the original v1.0.0 tag.
+            if path.name == "KB84-reproduce-v1.0.0.zip" and name == "reproduce/README.md":
+                require(info.file_size == 10428 and hashlib.sha256(archive.read(info)).hexdigest()
+                        == "0e058d8972e8d4f64f3e15dbb2bdb05a7dad44eb3b3e6beb760e81ddcc0ef7a6",
+                        "The archived reproduction guide differs from v1.0.0")
+                continue
             require(info.file_size == source.stat().st_size, f"{path.name}: size mismatch for {name}")
             # Check bytes and CRC without ever extracting a download onto the filesystem.
             with source.open("rb") as local, archive.open(info) as member:
@@ -149,7 +155,7 @@ def main():
     hashes = checksums()
     for filename, roots in ARCHIVES.items():
         check_archive(RELEASE / filename, hashes[filename], roots)
-    print("PASS  5/5 downloads match the checkout. No network, EDA or hardware access.")
+    print("PASS  5/5 downloads verified, including the original v1.0.0 reproduction guide.")
 
 
 if __name__ == "__main__":
