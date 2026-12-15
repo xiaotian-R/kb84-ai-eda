@@ -1,4 +1,4 @@
-"""Check the five KB84 v1.0.0 downloads against this checkout. Python 3.10+, offline."""
+"""Check the independent design brief and five v1.0.0 downloads. Python 3.10+, offline."""
 from __future__ import annotations
 
 import argparse
@@ -19,7 +19,7 @@ ARCHIVES = {
     "KB84-EDA-v1.0.0.zip": ("hardware", "docs/KB84-v1.5.pdf", "docs/native-check.json", "verification"),
     "KB84-firmware-RevC.zip": ("firmware",),
     "KB84-manufacturing-v1.5.zip": ("manufacturing", "verification"),
-    "KB84-reproduce-v1.0.0.zip": ("reproduce",),
+    "KB84-reproduce-v1.0.0.zip": ("replay-v1.5",),
     "KB84-explorer-v1.0.0.zip": ("explorer",),
 }
 LICENSES = ("LICENSE.md", "licenses/CC-BY-4.0.txt", "licenses/CERN-OHL-P-2.0.txt", "licenses/MIT.txt")
@@ -96,6 +96,10 @@ def check_archive(path, digest, roots):
             f"Invalid archive: {path.name}")
     require(sha256(path) == digest, f"SHA-256 mismatch: {path.name}")
     expected = files_for(roots)
+    # v1.0.0 used reproduce/ for what is now the isolated V1.5 replay data.
+    if path.name == "KB84-reproduce-v1.0.0.zip":
+        expected = {name.replace("replay-v1.5/", "reproduce/", 1): src
+                    for name, src in expected.items()}
     directories = {parent.as_posix() for file in expected for parent in Path(file).parents}
     seen = set()
     with zipfile.ZipFile(path) as archive:
@@ -106,12 +110,6 @@ def check_archive(path, digest, roots):
                 continue
             require(name in expected, f"{path.name}: unexpected file {name}")
             source = expected.pop(name)
-            # The live guide evolves. Pin the archived copy to the original v1.0.0 tag.
-            if path.name == "KB84-reproduce-v1.0.0.zip" and name == "reproduce/README.md":
-                require(info.file_size == 10428 and hashlib.sha256(archive.read(info)).hexdigest()
-                        == "0e058d8972e8d4f64f3e15dbb2bdb05a7dad44eb3b3e6beb760e81ddcc0ef7a6",
-                        "The archived reproduction guide differs from v1.0.0")
-                continue
             require(info.file_size == source.stat().st_size, f"{path.name}: size mismatch for {name}")
             # Check bytes and CRC without ever extracting a download onto the filesystem.
             with source.open("rb") as local, archive.open(info) as member:
@@ -146,7 +144,8 @@ def main():
     env = dict(os.environ, PYTHONUTF8="1", PYTHONDONTWRITEBYTECODE="1")
     env.pop("PYTHONOPTIMIZE", None)
     for args in (
-        ("reproduce/tools/check_inputs.py", "--released", "hardware/N32H473_KB84_PCB_V1_5"),
+        ("tools/design_brief.py", "--check"),
+        ("replay-v1.5/tools/check_inputs.py", "--released", "hardware/N32H473_KB84_PCB_V1_5"),
         ("firmware/check.py",),
         ("explorer/build.py", "--check"),
     ):
