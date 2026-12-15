@@ -8,11 +8,11 @@ KB84 是一把紧凑型 75% 有线键盘。84 个热插拔键位，每键一颗 
 
 这个项目记录了 AI 怎么参与一块真实电路板的开发。人提出需求、审图、测量和逐键按压。AI 组织电路与布局数据、调用嘉立创 EDA、编写固件和测试工具。每一步都留有可以拿来对照的文件，从引脚表一直到测试报告。
 
-## 只给 AI 一份产品需求
+## 让 AI 从空工程开始设计
 
-[下载独立需求包](https://raw.githubusercontent.com/xiaotian-R/kb84-ai-eda/main/releases/KB84-from-scratch.zip) · [三步开始新会话](reproduce/README.md)
+[下载独立复现包](https://raw.githubusercontent.com/xiaotian-R/kb84-ai-eda/main/releases/KB84-from-scratch.zip) · [三步开始新会话](reproduce/README.md)
 
-包里只有产品需求和首条任务消息。人指定主控、MX 热插拔座、RGB 灯珠，AI 自主决定电路、引脚、选型、分页、板框、层数和走线。请在仓库外的空目录开始，保存新设计和检验结果后再与下方样板对照。
+复现包包含快速开始、需求与设计规范、实现步骤和通用工具。人指定主控、MX 热插拔座和 RGB 灯珠，AI 自主决定其余选型、电路、引脚、分页、板框、层数和走线。请在仓库外的空目录开始，保存新设计和检验结果后再与下方样板对照。
 
 ## 先点一下右方向键
 
@@ -32,7 +32,7 @@ KB84 是一把紧凑型 75% 有线键盘。84 个热插拔键位，每键一颗 
 
 | 想做什么 | 阅读 | 下载 |
 | --- | --- | --- |
-| 让 AI 从空工程自主设计 | [产品需求及首条任务消息](reproduce/README.md) | [独立需求包](https://raw.githubusercontent.com/xiaotian-R/kb84-ai-eda/main/releases/KB84-from-scratch.zip) |
+| 让 AI 从空工程自主设计 | [产品需求及首条任务消息](reproduce/README.md) | [独立复现包](https://raw.githubusercontent.com/xiaotian-R/kb84-ai-eda/main/releases/KB84-from-scratch.zip) |
 | 查看已制板的 V1.5 | [开发过程](docs/process.md) · [基于原设计的复建与重放](replay-v1.5/README.md) | [V1.5 参考数据与检查脚本](releases/v1.0.0/KB84-reproduce-v1.0.0.zip) |
 | 修改原理图或走线 | [七页图纸导览](hardware/README.md) · [13 项改版记录](verification/13项PCB改版验证.md) | [嘉立创 EDA 专业版工程](releases/v1.0.0/KB84-EDA-v1.0.0.zip) |
 | 制板和贴装 | [生产文件怎么选](manufacturing/README.md) · [键位与灯号映射](manufacturing/键位与灯号映射.csv) | [Gerber、BOM、CPL](releases/v1.0.0/KB84-manufacturing-v1.5.zip) |
@@ -74,7 +74,7 @@ python -X utf8 -B tools/verify_release.py
 node explorer/test.mjs
 ~~~
 
-前者检查独立需求包、14 个公开工程文件、键位与灯链、历史回读和五份下载包。后者依次点选 84 键并核对三种视图。安装[完整工具链](firmware/README.md)后可运行 `python -B firmware/check.py --all` 重新编译并比对三种镜像。
+前者检查独立复现包、14 个公开工程文件、键位与灯链、历史回读和五份下载包。后者依次点选 84 键并核对三种视图。安装[完整工具链](firmware/README.md)后可运行 `python -B firmware/check.py --all` 重新编译并比对三种镜像。
 
 [历史验证记录](verification/README.md)适用于 V1.5 样板和配套 RevC 固件。新的自主设计尚未完成端到端验证，接线或灯序改变后需适配固件并重新实测。
 

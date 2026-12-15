@@ -9,6 +9,6 @@
 
 检查基准版本时，在仓库根目录运行 `python -X utf8 -B tools/verify_release.py` 和 `node explorer/test.mjs`。前者专门检查 v1.0.0 快照，开发中改变文件会让一致性检查报告差异。开发请另建分支，按[固件说明](firmware/README.md)或[交互演示说明](explorer/README.md)运行分项测试，并在变更说明中列出差异。已发布的标签和下载附件保持原样。
 
-维护独立需求包时，编辑 `reproduce/产品需求.md` 或 `reproduce/README.md` 中的首条任务消息，运行 `python -X utf8 -B tools/design_brief.py` 重建 ZIP。只打包需求和提示词，保留 V1.5 的资料与历史发布包原样。v1.0.0 授权表中的 `reproduce/` 目录现归档在 `replay-v1.5/`，授权范围不变。
+维护独立复现包时，编辑 [reproduce/](reproduce/README.md) 下的需求、规范、实现步骤或工具。新增文件需明确列入 `tools/design_brief.py`。运行 `python -X utf8 -B tools/design_brief.py` 重建 ZIP，加 `--check` 可在临时目录解压并运行离线检查。请勿加入已完成的电路、工程数据、日志、库缓存和历史验收值。v1.0.0 授权表中的 `reproduce/` 目录现归档在 `replay-v1.5/`，授权范围不变。
 
 提交前请确认自己有权按相应[许可证](LICENSE.md)分享贡献。
